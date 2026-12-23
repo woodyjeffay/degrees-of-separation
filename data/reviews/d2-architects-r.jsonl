@@ -1,0 +1,4 @@
+{"a": "walter-gropius", "b": "wassily-kandinsky", "verdict": "keep", "why": "Read against the cited passage, which describes the meeting."}
+{"a": "le-corbusier", "b": "walter-gropius", "verdict": "change", "why": "The archive dates the photograph 1931.", "kind": "date", "set": {"start": 1931, "end": 1931}}
+{"a": "francois-mitterrand", "b": "i-m-pei", "verdict": "change", "why": "The interview does not say where they met.", "kind": "place", "set": {"place": "Place not recorded"}}
+{"a": "i-m-pei", "b": "jacqueline-kennedy", "verdict": "keep", "why": "Read against the cited passage, which describes the meeting."}

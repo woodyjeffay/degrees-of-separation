@@ -19,19 +19,6 @@ const chunk = <T>(xs: T[], n: number) => Array.from({ length: Math.ceil(xs.lengt
 const prefix = process.argv[2] ?? ''
 const people = (load().people as any[]).filter(p => p.file.startsWith(prefix))
 const todo = [...new Set(people.map(p => p.wiki))].filter(t => t && !wikidata[t])
-const qids = new Map<string, string>()
-// One request at a time: Wikimedia rate-limits parallel calls.
-for (const titles of chunk(todo, 50)) {
-  const r = await get(`https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageprops&ppprop=wikibase_item&titles=${encodeURIComponent(titles.join('|'))}`)
-  const alias = new Map<string, string>()
-  for (const x of [...(r.query.normalized ?? []), ...(r.query.redirects ?? [])]) alias.set(x.from, x.to)
-  const byTitle = new Map(Object.values<any>(r.query.pages).map(p => [p.title, p.pageprops?.wikibase_item]))
-  for (const t of titles) {
-    let x = t
-    while (alias.has(x)) x = alias.get(x)!
-    if (byTitle.get(x)) qids.set(t, byTitle.get(x))
-  }
-}
 // Saved after every batch, so a run that is cut short can carry on where it stopped.
 function save() {
   if (prefix) return
@@ -42,15 +29,41 @@ const years = (claims: any[] = []) => claims.filter(c => c.rank !== 'deprecated'
   const v = c.mainsnak.datavalue?.value
   return v && v.precision >= 7 ? [+v.time.slice(0, v.time.indexOf('-', 1))] : []
 })
-for (const part of chunk([...qids], 50)) {
-  const r = await get(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${part.map(p => p[1]).join('|')}`)
-  for (const [title, qid] of part) {
-    const c = r.entities[qid]?.claims ?? {}
-    wikidata[title] = {
-      qid, born: years(c.P569), died: years(c.P570),
-      human: (c.P31 ?? []).some((x: any) => x.mainsnak.datavalue?.value?.id === 'Q5'),
-    } satisfies WikidataRow
+const row = (entity: any): WikidataRow => {
+  const c = entity.claims ?? {}
+  return {
+    qid: entity.id, born: years(c.P569), died: years(c.P570),
+    human: (c.P31 ?? []).some((x: any) => x.mainsnak.datavalue?.value?.id === 'Q5'),
   }
+}
+const entities = async (query: string): Promise<any[]> =>
+  Object.values((await get(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&${query}`)).entities)
+
+// One request at a time: Wikimedia rate-limits parallel calls.
+// Wikidata finds most people by their exact Wikipedia title.
+for (const titles of chunk(todo, 50)) {
+  for (const e of await entities(`props=claims|sitelinks&sitefilter=enwiki&sites=enwiki&titles=${encodeURIComponent(titles.join('|'))}`)) {
+    const title = e.sitelinks?.enwiki?.title
+    if (titles.includes(title)) wikidata[title] = row(e)
+  }
+  save()
+}
+// The rest are redirects, which only Wikipedia can follow.
+const qids = new Map<string, string>()
+for (const titles of chunk(todo.filter(t => !wikidata[t]), 50)) {
+  const r = await get(`https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageprops&ppprop=wikibase_item&titles=${encodeURIComponent(titles.join('|'))}`)
+  const alias = new Map<string, string>()
+  for (const x of [...(r.query.normalized ?? []), ...(r.query.redirects ?? [])]) alias.set(x.from, x.to)
+  const byTitle = new Map(Object.values<any>(r.query.pages).map(p => [p.title, p.pageprops?.wikibase_item]))
+  for (const t of titles) {
+    let x = t
+    while (alias.has(x)) x = alias.get(x)!
+    if (byTitle.get(x)) qids.set(t, byTitle.get(x))
+  }
+}
+for (const part of chunk([...qids], 50)) {
+  const found = new Map((await entities(`props=claims&ids=${[...new Set(part.map(p => p[1]))].join('|')}`)).map(e => [e.id, e]))
+  for (const [title, qid] of part) if (found.has(qid)) wikidata[title] = row(found.get(qid))
   save()
 }
 
