@@ -33,3 +33,16 @@ Read docs/RESEARCH.md first for the rule and the grades. Then, for each link:
 Use `change` when better evidence or wording saves the link, and check that evidence in the same way. Use `remove` when you cannot save it. When in doubt, downgrade or remove.
 
 Do not edit the link files. Do not wave links through: open every page.
+
+## When you review a batch
+
+You are given a link file and usually a range of lines in it.
+
+- Write one verdict per link to `data/reviews/<name you were given>.jsonl` and any new sources to `data/sources/<same name>.jsonl`, with source ids that start with your prefix plus `r` and your part letter (`b6ra-…`). Edit nothing else. Do not run `apply-reviews.ts`, and do not commit.
+- **A date the researcher supplied must be supported.** If the cited passage gives no year, find a source for it, widen it honestly with `circa`, or remove the link. A range must cover the meeting, not the friendship.
+- A letter about someone, a shared membership or a shared credit shows no meeting. Remove it unless something better turns up.
+- The place must come from the source too. If it does not, use a wider place or "Place not recorded".
+- If you change the source, make sure the new one supports every detail that stays.
+- Load web search with ToolSearch `select:WebSearch`. Its written summaries are unreliable: trust only pages you open.
+- At the end, check that your file parses, covers every link in your range exactly once, and that changed terms are found by the evidence tool.
+- Report in under 200 words: counts, every removal and downgrade with the reason, the weakest links kept, and anyone left without a link.
