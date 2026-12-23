@@ -18,7 +18,7 @@ export function About() {
     <div className="about">
       <section id="rule">
         <h2>What counts as meeting</h2>
-        <p>Two people are linked only if they were in each other’s presence and dealt with each other. Letters don’t count. Nor does living in the same city, being alive at the same time, or being related to someone you may never have met. Everyone here has died.</p>
+        <p>Two people are linked only if they were in each other’s presence and dealt with each other. Letters don’t count. Nor does living in the same city, being alive at the same time, or being related to someone you may never have met. For people alive today, a video call or a part in the same film is not enough either.</p>
         <dl>
           <dt>Documented ({count('documented')})</dt>
           <dd>A reliable source describes the meeting, or a relationship that could not happen at a distance, such as tutor and pupil.</dd>

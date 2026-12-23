@@ -1,6 +1,6 @@
 # Same Room
 
-Choose two people from history and see the shortest chain of people who met in person, with the evidence for every meeting.
+Choose two well-known people, living or dead, and see the shortest chain of people who met in person, with the evidence for every meeting.
 
 **Live site: https://in-the-same-room.vercel.app**
 
@@ -10,7 +10,7 @@ Choose two people from history and see the shortest chain of people who met in p
 
 Two people are linked only if they were in each other's presence and interacted.
 Letters, a shared city, overlapping lives, and family ties between people who may never have met do not count.
-Everyone in the data has died.
+For living people, a video call, a part in the same film or a place in the same crowd is not enough. Only public or professional meetings are recorded, or ones a participant has described publicly.
 
 | Grade | Meaning |
 | --- | --- |
@@ -23,7 +23,7 @@ The fewest links always wins. The grade only decides between chains of equal len
 ## How links are made and checked
 
 1. **Research.** AI agents, each covering a region and period, looked for meetings. The rule: open the source and read the passage first, then write the link in your own words. See [docs/RESEARCH.md](docs/RESEARCH.md).
-2. **Automatic checks.** `src/lib/validate.ts` rejects meetings outside either person's life, impossible lifespans, a year 0, missing fields, and Wikipedia or Wikidata used as a source. An early source written more than 150 years after the event must be graded disputed. Life dates are compared with Wikidata.
+2. **Automatic checks.** `src/lib/validate.ts` rejects meetings outside either person's life, impossible lifespans, a year 0, missing fields, and Wikipedia or Wikidata used as a source. An early source written more than 150 years after the event must be graded disputed. Life dates are compared with Wikidata, and so is whether someone is still alive. Fan sites and gossip sites are refused as sources.
 3. **Citation check.** `npm run verify` reopens every cited page and looks for the stored search terms close together. This shows that the passage exists, not that it is true. Three links cite recent books by their publisher or library page, which does not show the text, so this step skips them.
 4. **Disproof pass.** A second agent, which had not written the link, reopened the source and tried to break the claim. See [docs/REVIEW.md](docs/REVIEW.md). Every verdict is in `data/reviews/`.
 5. **Audit.** 50 links were drawn at random after all of that and read against their sources one by one. Every result is in `data/audit.json`.
@@ -91,7 +91,7 @@ Mostly free editions of the original texts, plus older scholarly reference works
 - [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu) and other scholarly sites
 
 Every link names its own source and links to the page. Text from sources is not copied here: explanations are our own, and `terms` hold only a few words each.
-Sites that refuse automated reading were not used.
+Sites that refuse automated reading were not used. The fetch tool checks each site's robots.txt and stops if it turns away automated readers in general or Claude by name (`scripts/robots.ts`). This rules out many large news sites, so the best-known report of a modern meeting is often not the one cited.
 
 ## Built with
 

@@ -2,6 +2,9 @@ import { useEffect, useId, useRef, useState } from 'react'
 import { lifespan, search } from '../lib/format.ts'
 import type { Person } from '../lib/types.ts'
 
+/** Drawing every name at once is slow on a phone, and nobody scrolls through thousands. */
+const MOST = 80
+
 interface Props { label: string; people: Person[]; value: Person; onChange: (id: string) => void }
 
 export function PersonPicker({ label, people, value, onChange }: Props) {
@@ -11,7 +14,8 @@ export function PersonPicker({ label, people, value, onChange }: Props) {
   const [active, setActive] = useState(0)
   const list = useRef<HTMLUListElement>(null)
   const input = useRef<HTMLInputElement>(null)
-  const found = open ? search(people, text) : []
+  const matches = open ? search(people, text) : []
+  const found = matches.slice(0, MOST)
 
   useEffect(() => {
     if (open) list.current?.children[active]?.scrollIntoView({ block: 'nearest' })
@@ -52,6 +56,7 @@ export function PersonPicker({ label, people, value, onChange }: Props) {
               <strong>{p.name}</strong> <span>{p.role}, {lifespan(p)}</span>
             </li>
           ))}
+          {matches.length > MOST && <li className="none">{(matches.length - MOST).toLocaleString('en')} more. Keep typing to narrow the list.</li>}
           {!found.length && <li className="none">Nobody called “{text}” here yet. Try a surname, a role or a region.</li>}
         </ul>
       )}

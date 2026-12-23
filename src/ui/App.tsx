@@ -69,7 +69,7 @@ export function App() {
       </header>
       <main>
         <h1>Who met whom, all the way back</h1>
-        <p className="intro">Choose two people from history. You get the shortest chain of people who really met, with a source for every meeting.</p>
+        <p className="intro">Choose two well-known people, living or dead. You get the shortest chain of people who really met, with a source for every meeting.</p>
 
         <form className="ask" onSubmit={e => e.preventDefault()}>
           <PersonPicker label="From" people={withDisputed} value={a} onChange={from => go({ from })} />
