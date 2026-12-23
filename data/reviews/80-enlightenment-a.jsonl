@@ -1,0 +1,81 @@
+{"a": "george-iii", "b": "queen-charlotte", "verdict": "change", "kind": "place", "set": {"place": "London"}, "why": "Burney dates the scene from St James's Palace, London, on 4 June."}
+{"a": "george-iii", "b": "george-iv", "verdict": "keep"}
+{"a": "george-iii", "b": "william-iv", "verdict": "keep"}
+{"a": "queen-charlotte", "b": "fanny-burney", "verdict": "change", "kind": "date", "set": {"start": 1788, "end": 1788, "place": "Windsor", "locator": "The King's Night Watchers, November 1788"}, "why": "The passage describes one night at Windsor in November 1788, before the move to Kew. The stored range covered the whole diary volume, not this meeting."}
+{"a": "george-iii", "b": "fanny-burney", "verdict": "keep"}
+{"a": "george-iii", "b": "william-pitt-younger", "verdict": "keep"}
+{"a": "george-iv", "b": "queen-victoria", "verdict": "change", "kind": "date", "set": {"circa": true}, "why": "Victoria writes \"In the year '26 (I think)\", so the year is an estimate."}
+{"a": "george-iv", "b": "duke-wellington", "verdict": "keep"}
+{"a": "william-iv", "b": "queen-victoria", "verdict": "keep"}
+{"a": "william-iv", "b": "horatio-nelson", "verdict": "keep"}
+{"a": "horatio-nelson", "b": "emma-hamilton", "verdict": "keep"}
+{"a": "horatio-nelson", "b": "duke-wellington", "verdict": "change", "kind": "overstated", "set": {"explain": "The two met just once, by chance in a waiting room, where Nelson at first talked almost entirely about himself and later turned to affairs of state."}, "why": "Wellington says the talk was almost all on Nelson's side only at first. After Nelson went out and came back he talked seriously, and Wellington found it interesting."}
+{"a": "horatio-nelson", "b": "william-pitt-younger", "verdict": "keep"}
+{"a": "horatio-nelson", "b": "joseph-haydn", "verdict": "keep"}
+{"a": "william-pitt-younger", "b": "william-wilberforce", "verdict": "keep"}
+{"a": "william-pitt-younger", "b": "talleyrand", "verdict": "keep"}
+{"a": "william-wilberforce", "b": "gladstone", "verdict": "keep"}
+{"a": "metternich", "b": "william-pitt-younger", "verdict": "keep"}
+{"a": "metternich", "b": "edmund-burke", "verdict": "keep"}
+{"a": "metternich", "b": "napoleon", "verdict": "keep"}
+{"a": "talleyrand", "b": "duke-wellington", "verdict": "change", "kind": "date", "set": {"start": 1830, "end": 1830, "circa": false, "locator": "Chapter 15, letter to Lord Hertford, autumn 1830"}, "why": "The passage sits among Croker's letters of 1830 and describes a dinner soon after Talleyrand arrived. Nothing in it supports 1831 to 1834."}
+{"a": "talleyrand", "b": "fanny-burney", "verdict": "keep"}
+{"a": "talleyrand", "b": "napoleon", "verdict": "keep"}
+{"a": "napoleon", "b": "goethe", "verdict": "keep"}
+{"a": "napoleon", "b": "empress-josephine", "verdict": "keep"}
+{"a": "napoleon", "b": "pasquale-paoli", "verdict": "change", "kind": "source", "set": {"start": 1790, "end": 1793, "circa": true, "source": "80-omeara-voice", "locator": "Conversation on Barras, Toulon and Paoli", "explain": "Napoleon recalled spending a short time with Paoli in Corsica, when the old leader would pat him on the head and call him one of Plutarch's men.", "terms": ["I passed a short time with Paoli in Corsica", "often patted me on the head"]}, "why": "The DNB rests on Stendhal and fixes on autumn 1791 with no early evidence. O'Meara took down Napoleon's own account, which leaves the year blank. Paoli came back in July 1790 and the two broke in 1793."}
+{"a": "empress-josephine", "b": "humphry-davy", "verdict": "keep"}
+{"a": "lord-melbourne", "b": "queen-victoria", "verdict": "keep"}
+{"a": "duke-wellington", "b": "queen-victoria", "verdict": "keep"}
+{"a": "lord-palmerston", "b": "queen-victoria", "verdict": "keep"}
+{"a": "prince-albert", "b": "queen-victoria", "verdict": "keep"}
+{"a": "disraeli", "b": "queen-victoria", "verdict": "keep"}
+{"a": "disraeli", "b": "edward-vii", "verdict": "keep"}
+{"a": "gladstone", "b": "queen-victoria", "verdict": "keep"}
+{"a": "gladstone", "b": "edward-vii", "verdict": "keep"}
+{"a": "queen-victoria", "b": "edward-vii", "verdict": "keep"}
+{"a": "edward-vii", "b": "winston-churchill", "verdict": "keep"}
+{"a": "edward-vii", "b": "otto-von-bismarck", "verdict": "keep"}
+{"a": "edward-vii", "b": "giuseppe-garibaldi", "verdict": "keep"}
+{"a": "queen-victoria", "b": "otto-von-bismarck", "verdict": "keep"}
+{"a": "queen-victoria", "b": "abdul-karim", "verdict": "keep"}
+{"a": "queen-victoria", "b": "florence-nightingale", "verdict": "keep"}
+{"a": "queen-victoria", "b": "charles-dickens", "verdict": "keep"}
+{"a": "queen-victoria", "b": "felix-mendelssohn", "verdict": "keep"}
+{"a": "queen-victoria", "b": "richard-wagner", "verdict": "keep"}
+{"a": "li-hongzhang", "b": "gladstone", "verdict": "keep"}
+{"a": "dadabhai-naoroji", "b": "florence-nightingale", "verdict": "keep"}
+{"a": "dadabhai-naoroji", "b": "gandhi", "verdict": "keep"}
+{"a": "florence-nightingale", "b": "mary-seacole", "verdict": "keep"}
+{"a": "james-boswell", "b": "samuel-johnson", "verdict": "change", "kind": "overstated", "set": {"explain": "Boswell had just finished tea with Davies and his wife behind the shop when Johnson walked in, and Davies introduced them."}, "why": "Boswell says he had already drunk tea. The stored sentence also left out the introduction, which is what makes this a meeting."}
+{"a": "samuel-johnson", "b": "george-iii", "verdict": "keep"}
+{"a": "samuel-johnson", "b": "david-garrick", "verdict": "keep"}
+{"a": "samuel-johnson", "b": "joshua-reynolds", "verdict": "keep"}
+{"a": "joshua-reynolds", "b": "david-garrick", "verdict": "keep"}
+{"a": "samuel-johnson", "b": "edmund-burke", "verdict": "change", "kind": "date", "set": {"start": 1784, "end": 1784, "circa": false, "locator": "Johnson's last illness, late 1784, told by Langton", "explain": "Burke sat with the dying Johnson and worried that so many visitors tired him, but Johnson said that his company was always a delight.", "terms": ["such a number of us may be oppressive", "these two eminent men"]}, "why": "The stored anecdote has no date and records no exchange between the two. The same book gives a dated conversation at Johnson's sickbed."}
+{"a": "samuel-johnson", "b": "adam-smith", "verdict": "keep"}
+{"a": "samuel-johnson", "b": "pasquale-paoli", "verdict": "keep"}
+{"a": "samuel-johnson", "b": "fanny-burney", "verdict": "keep"}
+{"a": "samuel-johnson", "b": "mary-wollstonecraft", "verdict": "keep"}
+{"a": "james-boswell", "b": "pasquale-paoli", "verdict": "keep"}
+{"a": "james-boswell", "b": "rousseau", "verdict": "keep"}
+{"a": "james-boswell", "b": "voltaire", "verdict": "keep"}
+{"a": "david-hume", "b": "rousseau", "verdict": "keep"}
+{"a": "david-hume", "b": "adam-smith", "verdict": "keep"}
+{"a": "adam-smith", "b": "voltaire", "verdict": "keep"}
+{"a": "edward-gibbon", "b": "voltaire", "verdict": "keep"}
+{"a": "edward-gibbon", "b": "fanny-burney", "verdict": "keep"}
+{"a": "fanny-burney", "b": "edmund-burke", "verdict": "keep"}
+{"a": "fanny-burney", "b": "madame-de-stael", "verdict": "keep"}
+{"a": "fanny-burney", "b": "walter-scott", "verdict": "keep"}
+{"a": "voltaire", "b": "casanova", "verdict": "keep"}
+{"a": "casanova", "b": "frederick-great", "verdict": "change", "kind": "overstated", "set": {"explain": "By Casanova's own account they talked about lotteries in the palace garden, and the king looked him over and told him he was a handsome man."}, "why": "Casanova's memoirs are the only evidence found for this talk, so the sentence should say whose word it is."}
+{"a": "casanova", "b": "catherine-great", "verdict": "change", "kind": "overstated", "set": {"explain": "Casanova says the empress stopped to ask what he thought of the garden statues, and that they talked for more than an hour."}, "why": "Casanova's memoirs are the only evidence found for this talk, so the sentence should say whose word it is."}
+{"a": "casanova", "b": "rousseau", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "explain": "Casanova claims that he and Madame d'Urfé called on Rousseau, using some music they wanted copied as their excuse."}, "why": "The only account is Casanova's, written some thirty years later. I found nothing independent to support it, unlike his visit to Voltaire."}
+{"a": "casanova", "b": "benjamin-franklin", "verdict": "remove", "kind": "no-meeting", "why": "Casanova says only that he sat beside Franklin and overheard Condorcet question him; no word passes between the two. His biographer Charles Samaran (1914) suspects he adapted the story from a magazine to give himself a part."}
+{"a": "rousseau", "b": "denis-diderot", "verdict": "keep"}
+{"a": "denis-diderot", "b": "catherine-great", "verdict": "change", "kind": "place", "set": {"place": "St Petersburg"}, "why": "Morley says Diderot was in St Petersburg from late 1773 to March 1774 and was received at the palace there. Tsarskoye Selo appears only in passing, and nothing ties the whole run of talks to it."}
+{"a": "mozart", "b": "george-iii", "verdict": "keep"}
+{"a": "mozart", "b": "joseph-haydn", "verdict": "keep"}
+{"a": "mozart", "b": "beethoven", "verdict": "keep"}
+{"a": "joseph-haydn", "b": "george-iii", "verdict": "keep"}

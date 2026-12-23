@@ -1,0 +1,74 @@
+{"a": "queen-victoria", "b": "wilhelm-ii", "verdict": "keep"}
+{"a": "edward-vii", "b": "wilhelm-ii", "verdict": "keep"}
+{"a": "queen-victoria", "b": "george-v", "verdict": "change", "kind": "no-meeting", "set": {"start": 1900, "end": 1900, "place": "Frogmore, Windsor", "locator": "Journal, 14 December 1900", "explain": "After a family memorial service at Frogmore, Victoria noted that her grandson, the future George V, and his wife had said goodbye to her.", "terms": ["May and Georgie took leave of me", "Mausoleum"]}, "why": "The 1898 entry records only an arrival; the people who joined her for tea were Beatrice and May, not George. The December 1900 entry in the same volume shows direct contact."}
+{"a": "queen-victoria", "b": "edward-viii", "verdict": "keep"}
+{"a": "queen-victoria", "b": "nicholas-ii", "verdict": "keep"}
+{"a": "edward-viii", "b": "george-v", "verdict": "change", "kind": "place", "set": {"place": "England"}, "why": "The passage says his parents lectured him that summer but does not say where."}
+{"a": "edward-viii", "b": "hirohito", "verdict": "keep"}
+{"a": "edward-viii", "b": "ataturk", "verdict": "change", "kind": "overstated", "set": {"explain": "Edward visited Kemal Atatürk during his Mediterranean cruise as king, and his Foreign Secretary later congratulated him on how it went.", "locator": "After the Nahlin cruise, 1936; itinerary in the appendix lists Istanbul, 4–6 September"}, "why": "It was Eden who called the visit a success, not Edward."}
+{"a": "edward-viii", "b": "george-vi", "verdict": "keep"}
+{"a": "edward-viii", "b": "nicholas-ii", "verdict": "change", "kind": "overstated", "set": {"explain": "As a naval cadet, Edward showed the visiting Tsar round Osborne and was struck by the heavy police guard."}, "why": "The memoir says only \"Osborne\", and Edward had moved to Dartmouth in May 1909, so it was not then his college."}
+{"a": "edward-viii", "b": "winston-churchill", "verdict": "keep"}
+{"a": "bertrand-russell", "b": "gladstone", "verdict": "keep"}
+{"a": "theodore-roosevelt", "b": "wilhelm-ii", "verdict": "keep"}
+{"a": "theodore-roosevelt", "b": "george-v", "verdict": "keep"}
+{"a": "helen-keller", "b": "charlie-chaplin", "verdict": "change", "kind": "date", "set": {"start": 1918, "end": 1919}, "why": "The memoir gives no year. The American Foundation for the Blind dates the photograph of them together to 1918."}
+{"a": "helen-keller", "b": "tagore", "verdict": "change", "kind": "place", "set": {"place": "New York", "explain": "Tagore came with friends to see Keller during an American tour, and they talked about poetry and love of humanity."}, "why": "The passage does not say the visit was at Forest Hills; the Perkins archive photograph record gives New York, 1921."}
+{"a": "bertrand-russell", "b": "lenin", "verdict": "keep"}
+{"a": "bertrand-russell", "b": "trotsky", "verdict": "change", "kind": "source", "set": {"locator": "Chapter 2, closing pages"}, "why": "The passage is at the end of chapter 2, not in the chapter on art and education."}
+{"a": "bertrand-russell", "b": "keynes", "verdict": "keep"}
+{"a": "bertrand-russell", "b": "wittgenstein", "verdict": "keep"}
+{"a": "wittgenstein", "b": "alan-turing", "verdict": "change", "kind": "overstated", "set": {"explain": "Turing met Wittgenstein, and a full record survives of their discussions in 1939 about the foundations of mathematics."}, "why": "The passage does not say that Turing joined classes or that the two argued."}
+{"a": "virginia-woolf", "b": "keynes", "verdict": "keep"}
+{"a": "sigmund-freud", "b": "carl-jung", "verdict": "keep"}
+{"a": "sigmund-freud", "b": "albert-einstein", "verdict": "change", "kind": "date", "set": {"start": 1926, "end": 1927}, "why": "Jones puts the Berlin stay between Christmas and 2 January, so the call may have fallen in either year."}
+{"a": "albert-einstein", "b": "niels-bohr", "verdict": "keep"}
+{"a": "albert-einstein", "b": "tagore", "verdict": "change", "kind": "source", "set": {"place": "Caputh, near Berlin", "source": "90a-religion-of-man", "locator": "Appendix II, Note on the Nature of Reality", "explain": "Tagore printed the conversation he had with Einstein one July afternoon at Einstein's house, about truth and the human mind.", "terms": ["Professor Albert Einstein", "July 14, 1930", "residence in Kaputh"]}, "why": "Replaces a popular website with Tagore's own published record."}
+{"a": "albert-einstein", "b": "marie-curie", "verdict": "change", "kind": "place", "set": {"place": "The Alps"}, "why": "The archive record says \"Alpine hike\" and does not name the Engadine."}
+{"a": "albert-einstein", "b": "winston-churchill", "verdict": "keep"}
+{"a": "gertrude-stein", "b": "hemingway", "verdict": "keep"}
+{"a": "gertrude-stein", "b": "pablo-picasso", "verdict": "keep"}
+{"a": "oppenheimer", "b": "harry-truman", "verdict": "keep"}
+{"a": "marilyn-monroe", "b": "elizabeth-ii", "verdict": "change", "kind": "source", "set": {"place": "Leicester Square, London", "source": "90a-art-newspaper-queen", "locator": "Two Queens meet on the red carpet, 1956", "explain": "Monroe stood in the receiving line to meet the queen at a London film premiere, the only time the two met.", "terms": ["The Queen meets Marilyn Monroe", "Two Queens meet on the red carpet"]}, "why": "Replaces a royal fan site with a specialist newspaper that describes the encounter."}
+{"a": "andy-warhol", "b": "david-bowie", "verdict": "change", "kind": "source", "set": {"source": "90a-warhol-museum-bowie", "locator": "When David Met Andy", "explain": "On his only visit to Warhol's studio Bowie performed a mime, and a staff member recalled that his song about Warhol upset its subject.", "terms": ["Factory for the first and only time", "strange mime routine", "upset Warhol"]}, "why": "Replaces a fan site with an account by the Warhol Museum."}
+{"a": "elvis-presley", "b": "richard-nixon", "verdict": "keep"}
+{"a": "louis-armstrong", "b": "kwame-nkrumah", "verdict": "keep"}
+{"a": "trotsky", "b": "diego-rivera", "verdict": "keep"}
+{"a": "trotsky", "b": "frida-kahlo", "verdict": "keep"}
+{"a": "frida-kahlo", "b": "diego-rivera", "verdict": "keep"}
+{"a": "lenin", "b": "trotsky", "verdict": "keep"}
+{"a": "chaim-weizmann", "b": "faisal-i", "verdict": "keep"}
+{"a": "chaim-weizmann", "b": "albert-einstein", "verdict": "keep"}
+{"a": "chaim-weizmann", "b": "winston-churchill", "verdict": "keep"}
+{"a": "chaim-weizmann", "b": "mussolini", "verdict": "keep"}
+{"a": "t-e-lawrence", "b": "faisal-i", "verdict": "keep"}
+{"a": "gertrude-bell", "b": "t-e-lawrence", "verdict": "keep"}
+{"a": "gertrude-bell", "b": "faisal-i", "verdict": "change", "kind": "overstated", "set": {"explain": "Bell joined Faisal on the roof of his new house at sunset, and he told her she was a Mesopotamian and a Bedouin."}, "why": "\"At heart\" was added; the letter describes the evening itself."}
+{"a": "gertrude-bell", "b": "winston-churchill", "verdict": "keep"}
+{"a": "t-e-lawrence", "b": "winston-churchill", "verdict": "keep"}
+{"a": "nehru", "b": "gandhi", "verdict": "keep"}
+{"a": "nehru", "b": "tagore", "verdict": "keep"}
+{"a": "nehru", "b": "indira-gandhi", "verdict": "keep"}
+{"a": "gandhi", "b": "ambedkar", "verdict": "keep"}
+{"a": "gandhi", "b": "charlie-chaplin", "verdict": "keep"}
+{"a": "gandhi", "b": "mussolini", "verdict": "change", "kind": "source", "set": {"source": "90a-suhrud", "locator": "Opening paragraph", "explain": "Gandhi met Mussolini in Rome on his way home from London and noted only the time and the name in his diary.", "terms": ["At 6 o’clock Mussolini", "his meeting with Benito Mussolini in Rome"]}, "why": "The cited line is from the modern editors' preface, wrongly described as a 1931 primary text. Gandhi scholar Tridip Suhrud quotes the diary entry of 12 December 1931."}
+{"a": "gandhi", "b": "winston-churchill", "verdict": "keep"}
+{"a": "gandhi", "b": "george-v", "verdict": "keep"}
+{"a": "gandhi", "b": "chiang-kai-shek", "verdict": "change", "kind": "source", "set": {"source": "90a-frus-1942v01-d573", "locator": "Document 573", "explain": "Gandhi wrote to Chiang that he could never forget the five hours they had spent together in Calcutta.", "terms": ["close contact I had with you", "noble wife in Calcutta"]}, "why": "Replaces photo captions on a hobby site with Gandhi's own letter in the State Department record."}
+{"a": "gandhi", "b": "soong-mei-ling", "verdict": "change", "kind": "source", "set": {"source": "90a-frus-1942v01-d573", "locator": "Document 573", "explain": "Writing to Chiang, Gandhi recalled five hours in Calcutta with him and Madame Chiang.", "terms": ["close contact I had with you", "noble wife in Calcutta"]}, "why": "Replaces photo captions on a hobby site with Gandhi's own letter in the State Department record."}
+{"a": "nehru", "b": "soong-mei-ling", "verdict": "change", "kind": "terms", "set": {"explain": "Madame Chiang and Nehru discussed India's war effort and lunched together at the Calcutta house of the industrialist G. D. Birla.", "terms": ["Madame Chiang and Nehru", "work on details"]}, "why": "A different caption in the same LIFE report shows the two of them working together directly."}
+{"a": "mountbatten", "b": "jinnah", "verdict": "keep"}
+{"a": "mountbatten", "b": "gandhi", "verdict": "keep"}
+{"a": "mountbatten", "b": "nehru", "verdict": "keep"}
+{"a": "sun-yat-sen", "b": "chiang-kai-shek", "verdict": "change", "kind": "source", "set": {"source": "90a-sun-memorial-whampoa", "locator": "Photograph record, 16 June 1924", "explain": "Sun led the opening ceremony of the Whampoa academy and then posed for a photograph with Chiang, its head.", "terms": ["Whampoa Military Academy on June 16, 1924", "president of the academy Chiang Kai-shek"]}, "why": "The cited teaching site took its picture from a travel website. The Sun Yat-sen Memorial Hall record describes the same day."}
+{"a": "eleanor-roosevelt", "b": "franklin-roosevelt", "verdict": "change", "kind": "grade", "set": {"grade": "documented", "locator": "23 December 1941", "explain": "Two days before Christmas, Eleanor returned to the White House to join her husband in greeting the office staff.", "terms": ["Office of Civilian Defense", "receive with him the office staff"]}, "why": "The passage describes the two of them together, so the link is stronger than a relationship alone."}
+{"a": "eleanor-roosevelt", "b": "winston-churchill", "verdict": "keep"}
+{"a": "franklin-roosevelt", "b": "winston-churchill", "verdict": "keep"}
+{"a": "eleanor-roosevelt", "b": "soong-mei-ling", "verdict": "keep"}
+{"a": "eleanor-roosevelt", "b": "george-vi", "verdict": "keep"}
+{"a": "eleanor-roosevelt", "b": "amelia-earhart", "verdict": "keep"}
+{"a": "eleanor-roosevelt", "b": "rosa-parks", "verdict": "change", "kind": "source", "set": {"place": "New York", "source": "90a-my-day-1956", "locator": "Column of 14 May 1956", "explain": "Roosevelt told her newspaper readers that she had just met Parks and found her quiet and gentle.", "terms": ["A few days ago I met", "quiet, gentle person"]}, "why": "Replaces an encyclopedia summary with Roosevelt's own column, written days later."}
+{"a": "franklin-roosevelt", "b": "george-vi", "verdict": "keep"}
+{"a": "franklin-roosevelt", "b": "stalin", "verdict": "keep"}
+{"a": "franklin-roosevelt", "b": "ibn-saud", "verdict": "keep"}
+{"a": "franklin-roosevelt", "b": "chiang-kai-shek", "verdict": "keep"}
