@@ -1,0 +1,52 @@
+{"a": "mary-anning", "b": "william-buckland", "verdict": "change", "kind": "source", "set": {"start": 1825, "end": 1830, "circa": true, "locator": "Chapter 4, pages 113–114", "explain": "On a family visit to Lyme, Buckland took his children fossil hunting and introduced them to Anning.", "terms": ["took the children fossilising", "acquainted with the local celebrity Mary Anning"]}, "why": "The cited lines report local gossip and give no year. Chapter 4 describes a family visit to Lyme, under the page heading 1825-1830, as plain fact."}
+{"a": "george-stephenson", "b": "william-buckland", "verdict": "change", "kind": "source", "set": {"circa": false, "source": "b6rb-smiles-stephenson", "locator": "Chapter 34, pages 448–449", "terms": ["early in January, 1845", "animated discussion took place between himself and Dr. Buckland"]}, "why": "The Buckland biography gives no year. Smiles, whom it quotes, dates the invitation to January 1845, and Sir William Follett, who was there, died that June."}
+{"a": "asa-gray", "b": "joseph-hooker", "verdict": "keep"}
+{"a": "asa-gray", "b": "charles-darwin", "verdict": "keep"}
+{"a": "jean-baptiste-lamarck", "b": "rousseau", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "explain": "A later biography says Lamarck met Rousseau on a walk near Paris and joined his plant-hunting trips, but no early account is known and the dates fit badly.", "terms": ["they met the philosopher and sentimentalist", "herborizations"]}, "why": "The biographer rests on a book of the 1860s, says 'probably', and puts Lamarck at about 22, when Rousseau was not living in Paris. No early account found."}
+{"a": "john-dalton", "b": "pierre-simon-laplace", "verdict": "keep"}
+{"a": "john-dalton", "b": "georges-cuvier", "verdict": "keep"}
+{"a": "james-joule", "b": "john-dalton", "verdict": "keep"}
+{"a": "james-joule", "b": "lord-kelvin", "verdict": "keep"}
+{"a": "lord-kelvin", "b": "hermann-helmholtz", "verdict": "keep"}
+{"a": "lord-kelvin", "b": "thackeray", "verdict": "keep"}
+{"a": "lord-kelvin", "b": "queen-victoria", "verdict": "keep"}
+{"a": "lord-kelvin", "b": "george-westinghouse", "verdict": "change", "kind": "overstated", "set": {"explain": "Kelvin spent a few days with Westinghouse at Lenox during a tour of North America."}, "why": "The passage says only that he spent a few days at Lenox with Westinghouse. It does not mention a country home."}
+{"a": "james-clerk-maxwell", "b": "michael-faraday", "verdict": "change", "kind": "date", "set": {"start": 1860, "end": 1865, "circa": true}, "why": "The passage dates only a dinner to 1861. The joke in the crowd is undated, within Maxwell's London years, 1860 to 1865."}
+{"a": "hermann-helmholtz", "b": "michael-faraday", "verdict": "change", "kind": "date", "set": {"start": 1853, "end": 1853, "circa": false, "locator": "Pages 110–111, letter from London, 1853", "explain": "On his first trip to England Helmholtz called on Faraday, who was very kind and showed him all his simple apparatus.", "terms": ["first physicist of England and Europe, Faraday", "showed me all there was to see"]}, "why": "The cited line covers repeated undated visits. Helmholtz's own letter from London in 1853 describes the first one."}
+{"a": "hermann-helmholtz", "b": "gustav-kirchhoff", "verdict": "change", "kind": "date", "set": {"start": 1870, "end": 1870, "locator": "Chapter 8, July 1870", "explain": "As war with France loomed, Kirchhoff and two other friends took long walks with Helmholtz almost every day.", "terms": ["Kirchhoff, and", "took long walks almost every day with him"]}, "why": "The cited line shows only that both worked at Heidelberg. A later page describes them walking together in July 1870."}
+{"a": "heinrich-hertz", "b": "hermann-helmholtz", "verdict": "change", "kind": "terms", "set": {"start": 1880, "end": 1883, "explain": "Hertz was assistant to Helmholtz in his Berlin laboratory for three years, and one of his studies there won his special praise.", "terms": ["he became assistant to Helmholtz in the physical laboratory", "special commendation of Helmholtz"]}, "why": "Sitting in a lecture audience is weak evidence of contact. The same article says Hertz was then his laboratory assistant for three years."}
+{"a": "sofya-kovalevskaya", "b": "gustav-kirchhoff", "verdict": "keep"}
+{"a": "sofya-kovalevskaya", "b": "karl-weierstrass", "verdict": "keep"}
+{"a": "sofya-kovalevskaya", "b": "george-eliot", "verdict": "keep"}
+{"a": "louis-pasteur", "b": "joseph-lister", "verdict": "keep"}
+{"a": "louis-pasteur", "b": "robert-koch", "verdict": "keep"}
+{"a": "louis-pasteur", "b": "claude-bernard", "verdict": "keep"}
+{"a": "louis-pasteur", "b": "justus-liebig", "verdict": "keep"}
+{"a": "robert-koch", "b": "joseph-lister", "verdict": "keep"}
+{"a": "joseph-lister", "b": "queen-victoria", "verdict": "keep"}
+{"a": "joseph-lister", "b": "rudolf-virchow", "verdict": "keep"}
+{"a": "edward-jenner", "b": "queen-charlotte", "verdict": "keep"}
+{"a": "edward-jenner", "b": "alexander-i", "verdict": "keep"}
+{"a": "edward-jenner", "b": "stamford-raffles", "verdict": "change", "kind": "overstated", "set": {"explain": "Raffles, who had promoted vaccination in Java, accepted an invitation from Jenner and visited him at Berkeley."}, "why": "That they talked about natural history is the biographer's guess ('it may well be supposed'), not a report."}
+{"a": "dmitri-mendeleev", "b": "william-ramsay", "verdict": "keep"}
+{"a": "william-ramsay", "b": "lord-kelvin", "verdict": "change", "kind": "date", "set": {"start": 1869, "end": 1870, "circa": true, "locator": "Pages 29–31"}, "why": "Ramsay entered Tatlock's laboratory in 1869, attended Thomson's classes from there, and had left for Heidelberg by the end of 1870."}
+{"a": "isambard-brunel", "b": "michael-faraday", "verdict": "keep"}
+{"a": "isambard-brunel", "b": "charles-babbage", "verdict": "keep"}
+{"a": "samuel-morse", "b": "lafayette", "verdict": "keep"}
+{"a": "samuel-morse", "b": "louis-daguerre", "verdict": "keep"}
+{"a": "henry-fox-talbot", "b": "charles-babbage", "verdict": "keep"}
+{"a": "thomas-edison", "b": "louis-pasteur", "verdict": "keep"}
+{"a": "thomas-edison", "b": "lord-kelvin", "verdict": "keep"}
+{"a": "thomas-edison", "b": "hermann-helmholtz", "verdict": "keep"}
+{"a": "nikola-tesla", "b": "thomas-edison", "verdict": "keep"}
+{"a": "nikola-tesla", "b": "mark-twain", "verdict": "change", "kind": "date", "set": {"start": 1892, "end": 1895, "circa": true, "source": "b6rb-carlson-tesla", "locator": "Passage on the South Fifth Avenue laboratory", "explain": "Tesla showed Twain his experiments with wireless lighting at his laboratory, where Twain was photographed with Tesla behind him.", "terms": ["giving demonstrations to friends", "as well as Mark Twain"]}, "why": "Tesla's memoir gives no year, and his 'twenty-five years later' points to about 1898. Carlson puts Twain in the laboratory that burned down in 1895, with a photograph dated 1893."}
+{"a": "alfred-nobel", "b": "bertha-von-suttner", "verdict": "keep"}
+{"a": "bertha-von-suttner", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "andreas-vesalius", "b": "philip-ii-spain", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "explain": "Vesalius stayed on as court physician when Philip succeeded his father, and received many marks of honour from him.", "terms": ["Vesalius was continued in office as Archiatrus", "From both Charles and Philip"]}, "why": "The passage gives an office and honours, not a meeting. Eyewitness doctors deny the operation on the king's son that it credits to Vesalius."}
+{"a": "john-james-audubon", "b": "walter-scott", "verdict": "keep"}
+{"a": "john-james-audubon", "b": "georges-cuvier", "verdict": "keep"}
+{"a": "francis-galton", "b": "charles-darwin", "verdict": "change", "kind": "date", "set": {"start": 1875, "end": 1875, "circa": false, "source": "b6rb-darwin-romanes", "locator": "Letter of 24 September 1875", "explain": "Galton spent a few hours at Down, and Darwin noticed that he had grown less sceptical about his theory of heredity.", "terms": ["F. Galton was here for a few hours yesterday", "much less sceptical about pangenesis"]}, "why": "The memoir gives no year for the visits. Darwin's letter of 24 September 1875 says Galton had been there the day before."}
+{"a": "francis-galton", "b": "john-speke", "verdict": "keep"}
+{"a": "francis-galton", "b": "richard-burton", "verdict": "keep"}
+{"a": "benjamin-thompson", "b": "joseph-banks", "verdict": "keep"}
+{"a": "benjamin-thompson", "b": "humphry-davy", "verdict": "keep"}
