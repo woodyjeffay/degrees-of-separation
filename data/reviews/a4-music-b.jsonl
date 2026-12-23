@@ -1,0 +1,55 @@
+{"a": "stevie-wonder", "b": "tony-bennett", "verdict": "keep"}
+{"a": "tony-bennett", "b": "lady-gaga", "verdict": "change", "kind": "date", "set": {"start": 2011, "end": 2011, "circa": false, "place": "Robin Hood Foundation gala", "source": "a4rb-pinknews-gaga", "locator": "Gaga's account of the first meeting", "explain": "Bennett heard Gaga sing at a charity gala, asked to meet her afterwards, and suggested they make a jazz album together.", "terms": ["Robin Hood Foundation charity gala three years earlier", "then we went back to meet him"]}, "why": "The CBS page gives neither year nor place for the first meeting. PinkNews, quoting Gaga, dates it to 2011 at the Robin Hood Foundation gala."}
+{"a": "lady-gaga", "b": "dalai-lama-14", "verdict": "keep"}
+{"a": "bad-bunny", "b": "lady-gaga", "verdict": "keep"}
+{"a": "shakira", "b": "bad-bunny", "verdict": "keep"}
+{"a": "bad-bunny", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "shakira", "b": "barack-obama", "verdict": "keep"}
+{"a": "mick-jagger", "b": "keith-richards", "verdict": "keep"}
+{"a": "mick-jagger", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "keith-richards", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "rihanna", "b": "charles-iii", "verdict": "keep"}
+{"a": "rihanna", "b": "jay-z", "verdict": "change", "kind": "place", "set": {"place": "52nd Grammy Awards"}, "why": "The page names the ceremony but no city."}
+{"a": "kanye-west", "b": "paul-mccartney", "verdict": "keep"}
+{"a": "rihanna", "b": "paul-mccartney", "verdict": "keep"}
+{"a": "rihanna", "b": "kanye-west", "verdict": "keep"}
+{"a": "ed-sheeran", "b": "charles-iii", "verdict": "keep"}
+{"a": "adele", "b": "charles-iii", "verdict": "keep"}
+{"a": "adele", "b": "oprah-winfrey", "verdict": "change", "kind": "place", "set": {"source": "a4rb-national-adele", "locator": "Opening paragraphs", "explain": "Winfrey interviewed Adele in a rose garden for a television special about her new album.", "terms": ["Filmed in Winfrey's rose garden", "poured her heart out to Oprah Winfrey"]}, "why": "The RTE page does not say where the garden was. The National says it was Winfrey's own rose garden, in Montecito."}
+{"a": "ed-sheeran", "b": "andrea-bocelli", "verdict": "keep"}
+{"a": "ed-sheeran", "b": "burna-boy", "verdict": "keep"}
+{"a": "olivia-rodrigo", "b": "joe-biden", "verdict": "keep"}
+{"a": "kate-bush", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "david-gilmour", "b": "kate-bush", "verdict": "change", "kind": "source", "set": {"start": 1987, "end": 1987, "circa": false, "place": "London Palladium", "source": "a4rb-louder-bush", "locator": "On the 1987 performance", "explain": "Gilmour played on stage with Bush as they performed her song Running Up That Hill at a benefit show.", "terms": ["performing a duet of Running Up That Hill together in 1987", "inside the London Palladium"]}, "why": "The stored link describes a visit to the home of a teenager, with an estimated date. Replaced by a dated public performance when both were adults."}
+{"a": "roger-waters", "b": "david-gilmour", "verdict": "keep"}
+{"a": "patti-smith", "b": "dalai-lama-14", "verdict": "keep"}
+{"a": "patti-smith", "b": "bob-dylan", "verdict": "keep"}
+{"a": "cher", "b": "dalai-lama-14", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "The page lists Cher in a group of about sixteen who asked questions, but describes no exchange with her in particular."}
+{"a": "yoko-ono", "b": "paul-mccartney", "verdict": "keep"}
+{"a": "yoko-ono", "b": "ringo-starr", "verdict": "keep"}
+{"a": "ringo-starr", "b": "paul-mccartney", "verdict": "keep"}
+{"a": "dave-grohl", "b": "paul-mccartney", "verdict": "keep"}
+{"a": "dave-grohl", "b": "barack-obama", "verdict": "change", "kind": "date", "set": {"circa": false, "place": "White House, Washington", "source": "a4rb-louder-grohl", "locator": "Grohl's account of the interview", "explain": "Grohl sat down with Obama at the White House to interview him for a television series on American music.", "terms": ["shooting the breeze with Barack Obama", "The day that I interviewed him"]}, "why": "The Noise11 page gives no year for the interview. Louder, from November 2014, places it at the White House on the day in 2014 that Obama announced more troops for Iraq."}
+{"a": "bjork", "b": "david-attenborough", "verdict": "change", "kind": "date", "set": {"circa": true}, "why": "The page dates the broadcast to July 2013, not the filming."}
+{"a": "kylie-minogue", "b": "charles-iii", "verdict": "keep"}
+{"a": "nick-cave", "b": "kylie-minogue", "verdict": "keep"}
+{"a": "beyonce", "b": "tina-turner", "verdict": "change", "kind": "place", "set": {"place": "2008 Grammy Awards"}, "why": "The page names the ceremony but no city."}
+{"a": "beyonce", "b": "prince", "verdict": "change", "kind": "place", "set": {"place": "2004 Grammy Awards"}, "why": "The page names the ceremony but no city."}
+{"a": "prince", "b": "muhammad-ali", "verdict": "change", "kind": "overstated", "set": {"explain": "Prince met Ali, his hero since childhood, at a hotel, and the two joked around with a pretend levitation trick."}, "why": "The page does not say they met before a press conference, and the tricks were one levitation joke."}
+{"a": "justin-bieber", "b": "barack-obama", "verdict": "change", "kind": "overstated", "set": {"locator": "Report quoting Bieber's own message", "explain": "After singing at a Christmas concert the Obamas attended, Bieber wrote that Obama had told him he was \"chillin\"."}, "why": "The report quotes only Bieber's own message that Obama told him something. Wording cut back to that."}
+{"a": "tina-turner", "b": "mick-jagger", "verdict": "change", "kind": "date", "set": {"start": 1985, "end": 1985, "place": "JFK Stadium, Philadelphia", "source": "a4-it-turner", "locator": "Photo caption, 13 July 1985", "explain": "Jagger and Turner performed together at the Live Aid concert.", "terms": ["Tina Turner and Mick Jagger", "at the Live Aid concert on July 13th, 1985"]}, "why": "The cited passage gives only a two-year tour, which also crossed Europe. A dated photo caption shows them performing together at Live Aid."}
+{"a": "tina-turner", "b": "rod-stewart", "verdict": "change", "kind": "date", "set": {"circa": false, "place": "New York", "source": "a4rb-eagle-turner", "locator": "On the Ritz shows", "explain": "After seeing Turner sing at the Ritz, Stewart asked her to perform Hot Legs with him on Saturday Night Live.", "terms": ["In October 1981, Rod Stewart attended one of her shows", "he asked her to join him on Saturday Night Live"]}, "why": "The PBS page gives no year for the broadcast. This page dates it to October 1981."}
+{"a": "tina-turner", "b": "david-bowie", "verdict": "keep"}
+{"a": "bruce-springsteen", "b": "sting", "verdict": "keep"}
+{"a": "youssou-ndour", "b": "bruce-springsteen", "verdict": "change", "kind": "source", "set": {"place": "Philadelphia", "source": "a4rb-amnesty-philly", "locator": "On the end of the concert", "explain": "N'Dour came back on stage with the other headliners to sing Chimes of Freedom, led by Springsteen, at a concert for Amnesty International.", "terms": ["Youssou N’Dour and Joan Baez", "singing as the Boss lead them"]}, "why": "A shared tour is not a meeting. An eyewitness describes N'Dour singing on stage in a small group led by Springsteen."}
+{"a": "youssou-ndour", "b": "sting", "verdict": "change", "kind": "grade", "set": {"place": "Wembley Stadium, London", "grade": "near-certain", "source": "a4rb-setlist-rights", "locator": "On the opening night, 2 September 1988", "explain": "N'Dour and Sting were two of five singers who opened a concert for Amnesty International by singing Get Up, Stand Up together unaccompanied.", "terms": ["Springsteen, Sting, Gabriel, Chapman and N'Dour opened the Wembley show", "acapella"]}, "why": "A shared tour is not a meeting. This page has the five headliners singing unaccompanied together, but describes no exchange between these two."}
+{"a": "billie-eilish", "b": "joe-biden", "verdict": "keep"}
+{"a": "billie-eilish", "b": "hans-zimmer", "verdict": "keep"}
+{"a": "harry-styles", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "ariana-grande", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "madonna", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "dolly-parton", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "willie-nelson", "b": "jimmy-carter", "verdict": "keep"}
+{"a": "noel-gallagher", "b": "paul-mccartney", "verdict": "change", "kind": "overstated", "set": {"explain": "McCartney joined Gallagher and Paul Weller in the studio to record Come Together for an album raising money for people caught up in the Bosnian war."}, "why": "The page says the album raised money for people suffering in the Bosnian war, not for a children's charity."}
+{"a": "noel-gallagher", "b": "damon-albarn", "verdict": "change", "kind": "overstated", "set": {"explain": "Gallagher joined Albarn's band Gorillaz on stage on a television show to perform We Got the Power."}, "why": "The page does not describe the old rivalry."}
+{"a": "drake", "b": "eminem", "verdict": "keep"}

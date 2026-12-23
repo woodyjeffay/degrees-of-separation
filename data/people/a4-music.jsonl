@@ -1,0 +1,81 @@
+{"id": "bob-dylan", "name": "Bob Dylan", "wiki": "Bob Dylan", "born": 1941, "living": true, "region": "North America", "role": "American singer-songwriter"}
+{"id": "mick-jagger", "name": "Mick Jagger", "wiki": "Mick Jagger", "born": 1943, "living": true, "region": "Europe", "role": "Singer of the Rolling Stones"}
+{"id": "keith-richards", "name": "Keith Richards", "wiki": "Keith Richards", "born": 1943, "living": true, "region": "Europe", "role": "Guitarist of the Rolling Stones"}
+{"id": "ringo-starr", "name": "Ringo Starr", "wiki": "Ringo Starr", "born": 1940, "living": true, "region": "Europe", "role": "Drummer of the Beatles"}
+{"id": "elton-john", "name": "Elton John", "wiki": "Elton John", "born": 1947, "living": true, "region": "Europe", "role": "English singer and pianist"}
+{"id": "rod-stewart", "name": "Rod Stewart", "wiki": "Rod Stewart", "born": 1945, "living": true, "region": "Europe", "role": "British rock singer"}
+{"id": "eric-clapton", "name": "Eric Clapton", "wiki": "Eric Clapton", "born": 1945, "living": true, "region": "Europe", "role": "English blues and rock guitarist"}
+{"id": "jimmy-page", "name": "Jimmy Page", "wiki": "Jimmy Page", "born": 1944, "living": true, "region": "Europe", "role": "Guitarist of Led Zeppelin"}
+{"id": "robert-plant", "name": "Robert Plant", "wiki": "Robert Plant", "born": 1948, "living": true, "region": "Europe", "role": "Singer of Led Zeppelin"}
+{"id": "brian-may", "name": "Brian May", "wiki": "Brian May", "born": 1947, "living": true, "region": "Europe", "role": "Guitarist of Queen and astrophysicist"}
+{"id": "roger-waters", "name": "Roger Waters", "wiki": "Roger Waters", "born": 1943, "living": true, "region": "Europe", "role": "Bassist and songwriter of Pink Floyd"}
+{"id": "david-gilmour", "name": "David Gilmour", "wiki": "David Gilmour", "born": 1946, "living": true, "region": "Europe", "role": "Guitarist of Pink Floyd"}
+{"id": "kate-bush", "name": "Kate Bush", "wiki": "Kate Bush", "born": 1958, "living": true, "region": "Europe", "role": "English singer-songwriter"}
+{"id": "sting", "name": "Sting", "wiki": "Sting (musician)", "born": 1951, "living": true, "region": "Europe", "role": "Singer and bassist of the Police"}
+{"id": "bono", "name": "Bono", "wiki": "Bono", "born": 1960, "living": true, "region": "Europe", "role": "Irish singer of U2 and campaigner"}
+{"id": "bruce-springsteen", "name": "Bruce Springsteen", "wiki": "Bruce Springsteen", "born": 1949, "living": true, "region": "North America", "role": "American rock singer-songwriter"}
+{"id": "patti-smith", "name": "Patti Smith", "wiki": "Patti Smith", "born": 1946, "living": true, "region": "North America", "role": "American punk singer and poet"}
+{"id": "joni-mitchell", "name": "Joni Mitchell", "wiki": "Joni Mitchell", "born": 1943, "living": true, "region": "North America", "role": "Canadian singer-songwriter"}
+{"id": "neil-young", "name": "Neil Young", "wiki": "Neil Young", "born": 1945, "living": true, "region": "North America", "role": "Canadian singer-songwriter"}
+{"id": "paul-simon", "name": "Paul Simon", "wiki": "Paul Simon", "born": 1941, "living": true, "region": "North America", "role": "American singer-songwriter"}
+{"id": "stevie-wonder", "name": "Stevie Wonder", "wiki": "Stevie Wonder", "born": 1950, "living": true, "region": "North America", "role": "American soul singer and songwriter"}
+{"id": "diana-ross", "name": "Diana Ross", "wiki": "Diana Ross", "born": 1944, "living": true, "region": "North America", "role": "American singer of the Supremes"}
+{"id": "lionel-richie", "name": "Lionel Richie", "wiki": "Lionel Richie", "born": 1949, "living": true, "region": "North America", "role": "American singer and songwriter"}
+{"id": "quincy-jones", "name": "Quincy Jones", "wiki": "Quincy Jones", "born": 1933, "died": 2024, "region": "North America", "role": "American record producer and composer"}
+{"id": "tina-turner", "name": "Tina Turner", "wiki": "Tina Turner", "born": 1939, "died": 2023, "region": "North America", "role": "American-born rock and soul singer"}
+{"id": "michael-jackson", "name": "Michael Jackson", "wiki": "Michael Jackson", "born": 1958, "died": 2009, "region": "North America", "role": "American pop singer and dancer"}
+{"id": "prince", "name": "Prince", "wiki": "Prince (musician)", "born": 1958, "died": 2016, "region": "North America", "role": "American singer and multi-instrumentalist"}
+{"id": "madonna", "name": "Madonna", "wiki": "Madonna", "born": 1958, "living": true, "region": "North America", "role": "American pop singer"}
+{"id": "cher", "name": "Cher", "wiki": "Cher", "born": 1946, "living": true, "region": "North America", "role": "American singer and actress"}
+{"id": "dolly-parton", "name": "Dolly Parton", "wiki": "Dolly Parton", "born": 1946, "died": 2026, "region": "North America", "role": "American country singer and songwriter"}
+{"id": "willie-nelson", "name": "Willie Nelson", "wiki": "Willie Nelson", "born": 1933, "living": true, "region": "North America", "role": "American country singer and songwriter"}
+{"id": "beyonce", "name": "Beyoncé", "wiki": "Beyoncé", "born": 1981, "living": true, "region": "North America", "role": "American singer"}
+{"id": "jay-z", "name": "Jay-Z", "wiki": "Jay-Z", "born": 1969, "living": true, "region": "North America", "role": "American rapper and businessman"}
+{"id": "kanye-west", "name": "Kanye West", "wiki": "Kanye West", "born": 1977, "living": true, "region": "North America", "role": "American rapper and producer"}
+{"id": "rihanna", "name": "Rihanna", "wiki": "Rihanna", "born": 1988, "living": true, "region": "Latin America", "role": "Barbadian singer and businesswoman"}
+{"id": "eminem", "name": "Eminem", "wiki": "Eminem", "born": 1972, "living": true, "region": "North America", "role": "American rapper"}
+{"id": "dr-dre", "name": "Dr. Dre", "wiki": "Dr. Dre", "born": 1965, "living": true, "region": "North America", "role": "American rapper and producer"}
+{"id": "snoop-dogg", "name": "Snoop Dogg", "wiki": "Snoop Dogg", "born": 1971, "living": true, "region": "North America", "role": "American rapper"}
+{"id": "kendrick-lamar", "name": "Kendrick Lamar", "wiki": "Kendrick Lamar", "born": 1987, "living": true, "region": "North America", "role": "American rapper"}
+{"id": "lin-manuel-miranda", "name": "Lin-Manuel Miranda", "wiki": "Lin-Manuel Miranda", "born": 1980, "living": true, "region": "North America", "role": "American composer and actor, creator of Hamilton"}
+{"id": "lady-gaga", "name": "Lady Gaga", "wiki": "Lady Gaga", "born": 1986, "living": true, "region": "North America", "role": "American singer and actress"}
+{"id": "tony-bennett", "name": "Tony Bennett", "wiki": "Tony Bennett", "born": 1926, "died": 2023, "region": "North America", "role": "American jazz and pop singer"}
+{"id": "barbra-streisand", "name": "Barbra Streisand", "wiki": "Barbra Streisand", "born": 1942, "living": true, "region": "North America", "role": "American singer, actress and director"}
+{"id": "adele", "name": "Adele", "wiki": "Adele", "born": 1988, "living": true, "region": "Europe", "role": "English singer-songwriter"}
+{"id": "ed-sheeran", "name": "Ed Sheeran", "wiki": "Ed Sheeran", "born": 1991, "living": true, "region": "Europe", "role": "English singer-songwriter"}
+{"id": "harry-styles", "name": "Harry Styles", "wiki": "Harry Styles", "born": 1994, "living": true, "region": "Europe", "role": "English singer and actor"}
+{"id": "dua-lipa", "name": "Dua Lipa", "wiki": "Dua Lipa", "born": 1995, "living": true, "region": "Europe", "role": "English and Albanian pop singer"}
+{"id": "billie-eilish", "name": "Billie Eilish", "wiki": "Billie Eilish", "born": 2001, "living": true, "region": "North America", "role": "American singer-songwriter"}
+{"id": "ariana-grande", "name": "Ariana Grande", "wiki": "Ariana Grande", "born": 1993, "living": true, "region": "North America", "role": "American singer and actress"}
+{"id": "olivia-rodrigo", "name": "Olivia Rodrigo", "wiki": "Olivia Rodrigo", "born": 2003, "living": true, "region": "North America", "role": "American singer and actress"}
+{"id": "bad-bunny", "name": "Bad Bunny", "wiki": "Bad Bunny", "born": 1994, "living": true, "region": "Latin America", "role": "Puerto Rican rapper and singer"}
+{"id": "shakira", "name": "Shakira", "wiki": "Shakira", "born": 1977, "living": true, "region": "Latin America", "role": "Colombian singer"}
+{"id": "justin-bieber", "name": "Justin Bieber", "wiki": "Justin Bieber", "born": 1994, "living": true, "region": "North America", "role": "Canadian pop singer"}
+{"id": "bjork", "name": "Björk", "wiki": "Björk", "born": 1965, "living": true, "region": "Europe", "role": "Icelandic singer and composer"}
+{"id": "kylie-minogue", "name": "Kylie Minogue", "wiki": "Kylie Minogue", "born": 1968, "living": true, "region": "Oceania", "role": "Australian pop singer"}
+{"id": "nick-cave", "name": "Nick Cave", "wiki": "Nick Cave", "born": 1957, "living": true, "region": "Oceania", "role": "Australian singer and writer"}
+{"id": "david-byrne", "name": "David Byrne", "wiki": "David Byrne", "born": 1952, "living": true, "region": "North America", "role": "Scottish-American singer of Talking Heads"}
+{"id": "brian-eno", "name": "Brian Eno", "wiki": "Brian Eno", "born": 1948, "living": true, "region": "Europe", "role": "English musician and record producer"}
+{"id": "philip-glass", "name": "Philip Glass", "wiki": "Philip Glass", "born": 1937, "living": true, "region": "North America", "role": "American composer"}
+{"id": "john-williams", "name": "John Williams", "wiki": "John Williams", "born": 1932, "living": true, "region": "North America", "role": "American film composer and conductor"}
+{"id": "hans-zimmer", "name": "Hans Zimmer", "wiki": "Hans Zimmer", "born": 1957, "living": true, "region": "Europe", "role": "German film composer"}
+{"id": "yo-yo-ma", "name": "Yo-Yo Ma", "wiki": "Yo-Yo Ma", "born": 1955, "living": true, "region": "North America", "role": "American cellist"}
+{"id": "placido-domingo", "name": "Plácido Domingo", "wiki": "Plácido Domingo", "born": 1941, "living": true, "region": "Europe", "role": "Spanish opera singer and conductor"}
+{"id": "andrea-bocelli", "name": "Andrea Bocelli", "wiki": "Andrea Bocelli", "born": 1958, "living": true, "region": "Europe", "role": "Italian tenor"}
+{"id": "lang-lang", "name": "Lang Lang", "wiki": "Lang Lang", "born": 1982, "living": true, "region": "East Asia", "role": "Chinese concert pianist"}
+{"id": "martha-argerich", "name": "Martha Argerich", "wiki": "Martha Argerich", "born": 1941, "living": true, "region": "Latin America", "role": "Argentine concert pianist"}
+{"id": "herbie-hancock", "name": "Herbie Hancock", "wiki": "Herbie Hancock", "born": 1940, "living": true, "region": "North America", "role": "American jazz pianist"}
+{"id": "wynton-marsalis", "name": "Wynton Marsalis", "wiki": "Wynton Marsalis", "born": 1961, "living": true, "region": "North America", "role": "American jazz trumpeter"}
+{"id": "youssou-ndour", "name": "Youssou N'Dour", "wiki": "Youssou N'Dour", "born": 1959, "living": true, "region": "Sub-Saharan Africa", "role": "Senegalese singer"}
+{"id": "angelique-kidjo", "name": "Angélique Kidjo", "wiki": "Angélique Kidjo", "born": 1960, "living": true, "region": "Sub-Saharan Africa", "role": "Beninese singer"}
+{"id": "burna-boy", "name": "Burna Boy", "wiki": "Burna Boy", "born": 1991, "living": true, "region": "Sub-Saharan Africa", "role": "Nigerian singer"}
+{"id": "gilberto-gil", "name": "Gilberto Gil", "wiki": "Gilberto Gil", "born": 1942, "living": true, "region": "Latin America", "role": "Brazilian singer and former culture minister"}
+{"id": "caetano-veloso", "name": "Caetano Veloso", "wiki": "Caetano Veloso", "born": 1942, "living": true, "region": "Latin America", "role": "Brazilian singer-songwriter"}
+{"id": "yoko-ono", "name": "Yoko Ono", "wiki": "Yoko Ono", "born": 1933, "living": true, "region": "East Asia", "role": "Japanese artist and musician"}
+{"id": "debbie-harry", "name": "Debbie Harry", "wiki": "Debbie Harry", "born": 1945, "living": true, "region": "North America", "role": "American singer of Blondie"}
+{"id": "iggy-pop", "name": "Iggy Pop", "wiki": "Iggy Pop", "born": 1947, "living": true, "region": "North America", "role": "American punk and rock singer"}
+{"id": "dave-grohl", "name": "Dave Grohl", "wiki": "Dave Grohl", "born": 1969, "living": true, "region": "North America", "role": "American musician of Nirvana and Foo Fighters"}
+{"id": "questlove", "name": "Questlove", "wiki": "Questlove", "born": 1971, "living": true, "region": "North America", "role": "American drummer of the Roots"}
+{"id": "noel-gallagher", "name": "Noel Gallagher", "wiki": "Noel Gallagher", "born": 1967, "living": true, "region": "Europe", "role": "Songwriter and guitarist of Oasis"}
+{"id": "damon-albarn", "name": "Damon Albarn", "wiki": "Damon Albarn", "born": 1968, "living": true, "region": "Europe", "role": "Singer of Blur and Gorillaz"}
+{"id": "drake", "name": "Drake", "wiki": "Drake (musician)", "born": 1986, "living": true, "region": "North America", "role": "Canadian rapper and singer"}

@@ -1,0 +1,56 @@
+{"a":"bob-dylan","b":"barack-obama","verdict":"keep"}
+{"a":"bob-dylan","b":"john-paul-ii","verdict":"keep"}
+{"a":"bob-dylan","b":"bruce-springsteen","verdict":"change","kind":"overstated","set":{"explain":"Springsteen joined Dylan on stage during his set at a benefit concert for the Rock and Roll Hall of Fame."},"why":"The caption shows them together but says only that it was a benefit concert, not that it marked the museum's opening."}
+{"a":"diana-ross","b":"barack-obama","verdict":"keep"}
+{"a":"bruce-springsteen","b":"barack-obama","verdict":"keep"}
+{"a":"barbra-streisand","b":"barack-obama","verdict":"keep"}
+{"a":"brian-may","b":"charles-iii","verdict":"keep"}
+{"a":"mick-jagger","b":"charles-iii","verdict":"keep"}
+{"a":"eric-clapton","b":"elizabeth-ii","verdict":"keep"}
+{"a":"jimmy-page","b":"elizabeth-ii","verdict":"keep"}
+{"a":"brian-may","b":"elizabeth-ii","verdict":"keep"}
+{"a":"bono","b":"john-paul-ii","verdict":"keep"}
+{"a":"quincy-jones","b":"john-paul-ii","verdict":"keep"}
+{"a":"quincy-jones","b":"bono","verdict":"keep"}
+{"a":"bruce-springsteen","b":"bono","verdict":"change","kind":"source","set":{"source":"a4ra-u2-hall","locator":"Report of the 2005 induction","explain":"Springsteen inducted U2 into the Rock and Roll Hall of Fame, poked fun at Bono, then joined the band on stage for a song.","terms":["joined by Bruce Springsteen","Springsteen poked fun at Bono"]},"why":"The Irish Times piece gives only the speech. This report also shows them on stage together."}
+{"a":"bono","b":"nelson-mandela","verdict":"keep"}
+{"a":"beyonce","b":"nelson-mandela","verdict":"keep"}
+{"a":"bono","b":"joe-biden","verdict":"keep"}
+{"a":"debbie-harry","b":"iggy-pop","verdict":"change","kind":"overstated","set":{"explain":"Blondie opened for Iggy Pop's tour, and he came in during one of their early sound checks. Harry says the band had not known him before."},"why":"Harry says he came in during a sound check, not that he came to meet them."}
+{"a":"debbie-harry","b":"david-bowie","verdict":"keep"}
+{"a":"iggy-pop","b":"david-bowie","verdict":"keep"}
+{"a":"david-byrne","b":"brian-eno","verdict":"change","kind":"date","set":{"start":1979,"end":1979,"circa":false,"place":"New York","source":"a4ra-byrne-eno","locator":"On the making of Fear of Music, spring 1979","explain":"Byrne recalls how he and Eno took apart and rebuilt a recording of the song Drugs for the Talking Heads album Fear of Music.","terms":["Eno and Byrne took the accumulated takes","recalls Byrne"]},"why":"Byrne gives no date for the dinners, so 2006 to 2008 was a guess. The studio work of 1979 is described and dated."}
+{"a":"bono","b":"brian-eno","verdict":"change","kind":"no-meeting","set":{"start":1986,"end":1987,"circa":true,"place":"Dublin, Ireland","source":"a4ra-bono-eno","locator":"Bono on writing Where the Streets Have No Name; Hot Press, The Secret History of The Joshua Tree, dates the Dublin sessions from August 1986","explain":"Bono recalls telling Eno in the studio that his lyrics were only sketches. Eno liked them as they were, and the words stayed.","terms":["in the studio Eno and Lanois thought they were perfect","I told them they were only sketches"]},"why":"The magazine introduction shows only that both went to Berlin. Bono himself describes this exchange."}
+{"a":"angelique-kidjo","b":"david-byrne","verdict":"change","kind":"date","set":{"circa":true},"why":"The page puts both in Byrne's office but gives no date. It mentions Kidjo's tribute album to Celia Cruz as her latest, which fits 2019."}
+{"a":"caetano-veloso","b":"david-byrne","verdict":"keep"}
+{"a":"gilberto-gil","b":"caetano-veloso","verdict":"keep"}
+{"a":"john-williams","b":"yo-yo-ma","verdict":"change","kind":"date","set":{"start":1985,"end":1985,"circa":true,"locator":"Williams on their first meeting; the Boston Symphony's list of Evening at Pops guests, 1980 to 1993, dates Ma's taping to 16 May 1985"},"why":"Williams gives no year. The orchestra's own guest list for the television series has Ma once, on 16 May 1985 (bso.org/exhibits/john-williams-and-the-boston-pops)."}
+{"a":"yo-yo-ma","b":"barack-obama","verdict":"keep"}
+{"a":"martha-argerich","b":"barack-obama","verdict":"change","kind":"overstated","set":{"explain":"Obama paid tribute to Argerich at a White House reception for her and the other Kennedy Center honorees.","locator":"Remarks on Martha Argerich, 4 December 2016"},"why":"The transcript shows him welcoming and praising the honorees but describes no greeting. Stays near-certain."}
+{"a":"joni-mitchell","b":"joe-biden","verdict":"keep"}
+{"a":"joni-mitchell","b":"neil-young","verdict":"change","kind":"date","set":{"circa":true},"why":"The site's chronology says October 1965, but other accounts give 1964."}
+{"a":"philip-glass","b":"barack-obama","verdict":"keep"}
+{"a":"jimmy-page","b":"robert-plant","verdict":"keep"}
+{"a":"wynton-marsalis","b":"herbie-hancock","verdict":"keep"}
+{"a":"lang-lang","b":"herbie-hancock","verdict":"keep"}
+{"a":"placido-domingo","b":"lang-lang","verdict":"keep"}
+{"a":"herbie-hancock","b":"barack-obama","verdict":"change","kind":"grade","set":{"start":2016,"end":2016,"grade":"documented","source":"a4ra-hancock","locator":"Photo caption, International Jazz Day 2016","explain":"Obama greeted Hancock and the rest of the cast at the end of a jazz concert held at the White House.","terms":["greets UNESCO Goodwill Ambassador Herbie Hancock","International Jazz Day 2016 Global Concert"]},"why":"The 2013 speech describes no contact. This caption shows Obama greeting him."}
+{"a":"questlove","b":"jimmy-fallon","verdict":"keep"}
+{"a":"lin-manuel-miranda","b":"barack-obama","verdict":"keep"}
+{"a":"lin-manuel-miranda","b":"michelle-obama","verdict":"keep"}
+{"a":"michael-jackson","b":"ronald-reagan","verdict":"keep"}
+{"a":"michael-jackson","b":"oprah-winfrey","verdict":"change","kind":"source","set":{"source":"a4ra-oprah","locator":"Entry on the interview of 10 February 1993","explain":"Winfrey interviewed Jackson at his ranch, his first television interview in 14 years, and he showed her around the estate.","terms":["Oprah sat down with Michael Jackson at his Neverland Ranch","first televised interview in 14 years"]},"why":"The CBS entry opens with later allegations and only implies she was at the ranch. This one describes the meeting itself."}
+{"a":"quincy-jones","b":"michael-jackson","verdict":"change","kind":"source","set":{"start":1982,"end":1982,"place":"Westlake studio, Los Angeles","source":"a4ra-thriller","locator":"Swedien on recording the album","explain":"The recording engineer recalls working in the studio with Jackson and his producer, Jones, on the album Thriller.","terms":["in Studio A with Michael and Quincy","Eddie [Van Halen] came in to play"]},"why":"Other accounts of writing We Are the World name only Jackson and Richie at the house. The album engineer puts Jones and Jackson in the same studio."}
+{"a":"quincy-jones","b":"lionel-richie","verdict":"change","kind":"source","set":{"place":"Los Angeles","source":"a4-cbs-richie","locator":"Richie on the recording session, January 1985","explain":"At the We Are the World session, Richie asked Jones whether the stars would sing in separate booths. Jones said no, they would stand in a circle.","terms":["I kept saying to Quincy","we're gonna put them in a circle"]},"why":"Other accounts of the writing name only Jackson and Richie at the house. Richie himself recalls this exchange with Jones."}
+{"a":"lionel-richie","b":"michael-jackson","verdict":"change","kind":"place","set":{"place":"Michael Jackson's house, California"},"why":"The cited page says Jackson's house but does not name Encino."}
+{"a":"bob-dylan","b":"stevie-wonder","verdict":"keep"}
+{"a":"elton-john","b":"joe-biden","verdict":"keep"}
+{"a":"elton-john","b":"elizabeth-ii","verdict":"change","kind":"source","set":{"source":"a4ra-elton","locator":"Entry for 24 February 1998","explain":"The Queen knighted John at Buckingham Palace.","terms":["knighted by Queen Elizabeth II at Buckingham Palace","Today in 1998"]},"why":"The CBS caption does not give the place."}
+{"a":"elton-john","b":"tony-bennett","verdict":"keep"}
+{"a":"elton-john","b":"eminem","verdict":"keep"}
+{"a":"elton-john","b":"dua-lipa","verdict":"keep"}
+{"a":"eminem","b":"dr-dre","verdict":"change","kind":"place","set":{"place":"Dre's studio","locator":"Opening paragraphs; the heading dates the signing to 9 March 1998","explain":"After hearing an EP by Eminem, Dre asked him to his studio, where they began My Name Is within hours."},"why":"The page names no city, and calls the recording an EP."}
+{"a":"dr-dre","b":"snoop-dogg","verdict":"change","kind":"no-meeting","set":{"circa":true,"place":"Dre's house, Calabasas, California","source":"a4ra-snoop","locator":"Dre on recording Deep Cover","explain":"Dre recalls Snoop coming into the studio at his house, where they made their first hit together, Deep Cover.","terms":["Snoop came in and the song it just happened","I had a house in Calabasas"]},"why":"The Grammy timeline reports an invitation, not a meeting. Dre himself describes this session. The page dates the hit, not the session, to 1992."}
+{"a":"kendrick-lamar","b":"barack-obama","verdict":"keep"}
+{"a":"stevie-wonder","b":"paul-simon","verdict":"keep"}
+{"a":"stevie-wonder","b":"barack-obama","verdict":"keep"}
