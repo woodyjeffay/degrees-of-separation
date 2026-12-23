@@ -26,6 +26,14 @@ describe('path search', () => {
     expect(ids([L('a', 'p', 'near-certain'), L('p', 'z', 'near-certain'), L('a', 'q'), L('q', 'z')], 'a', 'z')).toEqual(['a', 'q', 'z']))
   it('never lengthens a chain to get a better grade', () =>
     expect(ids([L('a', 'z', 'near-certain'), L('a', 'q'), L('q', 'z')], 'a', 'z')).toEqual(['a', 'z']))
+  it('breaks remaining ties by detour, but never over grade or length', () => {
+    const tie = [L('a', 'p'), L('p', 'z'), L('a', 'q'), L('q', 'z')]
+    const via = (bad: string) => (_: string, to: string) => (to === bad ? 1000 : 0)
+    const go = (es: Link[], bad: string) => shortestPath(buildGraph(es), 'a', 'z', via(bad))?.people
+    expect(go(tie, 'p')).toEqual(['a', 'q', 'z'])
+    expect(go(tie, 'q')).toEqual(['a', 'p', 'z'])
+    expect(go([L('a', 'p'), L('p', 'z'), L('a', 'q', 'near-certain'), L('q', 'z')], 'p')).toEqual(['a', 'p', 'z'])
+  })
   it('matches brute force on random graphs', () => {
     let s = 7
     const rnd = () => (s = (s * 1103515245 + 12345) % 2147483648) / 2147483648

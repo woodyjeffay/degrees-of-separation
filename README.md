@@ -18,7 +18,7 @@ For living people, a video call, a part in the same film or a place in the same 
 | Near certain | The source gives a relationship that makes contact hard to doubt, such as spouses who lived together. |
 | Disputed | Sources conflict, historians doubt it, or the only early account came more than 150 years later. Off by default. |
 
-The fewest links always wins. The grade only decides between chains of equal length.
+The fewest links always wins. The grade only decides between chains of equal length. If they still tie, the site picks the chain that steps back in time least. The older person always comes first.
 
 ## Who is in it
 

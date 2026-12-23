@@ -16,15 +16,20 @@ interface Query { from: string; to: string; disputed: boolean }
 function readUrl(): Query {
   const q = new URLSearchParams(location.search)
   const pick = (k: 'from' | 'to') => (personById.has(q.get(k) ?? '') ? q.get(k)! : DEFAULT[k])
-  return { from: pick('from'), to: pick('to'), disputed: q.get('disputed') === '1' }
+  return inOrder({ from: pick('from'), to: pick('to'), disputed: q.get('disputed') === '1' })
 }
+const bornIn = (id: string) => personById.get(id)!.born
+/** The older person always comes first, so every timeline runs down and to the right. */
+const inOrder = (q: Query): Query => (bornIn(q.from) > bornIn(q.to) ? { ...q, from: q.to, to: q.from } : q)
+/** Between equally good chains, prefer the one that steps back in time least. */
+const backwards = (a: string, b: string) => Math.max(0, bornIn(a) - bornIn(b))
 const toUrl = (q: Query) => `?from=${q.from}&to=${q.to}${q.disputed ? '&disputed=1' : ''}`
 const nameOf = (id: string) => personById.get(id)!.name
 
 export function App() {
   const [q, setQ] = useState(readUrl)
   const go = (next: Partial<Query>) => {
-    const merged = { ...q, ...next }
+    const merged = inOrder({ ...q, ...next })
     setQ(merged)
     history.pushState(null, '', toUrl(merged))
   }
@@ -35,7 +40,7 @@ export function App() {
   }, [])
 
   const graph = q.disputed ? all : sure
-  const path = useMemo(() => shortestPath(graph, q.from, q.to), [graph, q.from, q.to])
+  const path = useMemo(() => shortestPath(graph, q.from, q.to, backwards), [graph, q.from, q.to])
   const a = personById.get(q.from)!, b = personById.get(q.to)!
   const n = path?.links.length
 
@@ -63,9 +68,8 @@ export function App() {
         <p className="intro">Pick two people, living or dead, to see the shortest chain of meetings between them.</p>
 
         <form className="ask" onSubmit={e => e.preventDefault()}>
-          <PersonPicker label="From" people={withDisputed} value={a} onChange={from => go({ from })} />
-          <button type="button" className="swap" onClick={() => go({ from: q.to, to: q.from })} aria-label="Swap the two people">⇄</button>
-          <PersonPicker label="To" people={withDisputed} value={b} onChange={to => go({ to })} />
+          <PersonPicker label="Older person" people={withDisputed} value={a} onChange={from => go({ from })} />
+          <PersonPicker label="Younger person" people={withDisputed} value={b} onChange={to => go({ to })} />
           <div className="options">
             <button type="button" onClick={surprise}>Random pair</button>
             <label><input type="checkbox" checked={q.disputed} onChange={e => go({ disputed: e.target.checked })} /> Include disputed meetings</label>

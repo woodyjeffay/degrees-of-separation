@@ -24,8 +24,9 @@ export function buildGraph(links: Link[], opts: { disputed?: boolean } = {}): Gr
 /**
  * Breadth-first search, one layer at a time. Fewest links always wins.
  * Within a layer we keep the best-evidenced way of reaching each person.
+ * `detour` (0 to 1000 per step) settles what is still a tie: the lowest total wins.
  */
-export function shortestPath(g: Graph, from: string, to: string): Path | null {
+export function shortestPath(g: Graph, from: string, to: string, detour: (from: string, to: string) => number = () => 0): Path | null {
   if (!g.has(from) || !g.has(to)) return null
   if (from === to) return { people: [from], links: [] }
   const best = new Map<string, { prev: string; link: Link | null; cost: number }>([[from, { prev: '', link: null, cost: 0 }]])
@@ -35,7 +36,7 @@ export function shortestPath(g: Graph, from: string, to: string): Path | null {
     for (const id of layer) {
       for (const { to: n, link } of g.get(id)!) {
         if (best.has(n)) continue
-        const cost = best.get(id)!.cost + PENALTY[link.grade]
+        const cost = best.get(id)!.cost + PENALTY[link.grade] * 1e6 + detour(id, n)
         const seen = next.get(n)
         if (!seen || cost < seen.cost) next.set(n, { prev: id, link, cost })
       }

@@ -1,6 +1,6 @@
-export const DEFAULT = { from: 'elizabeth-ii', to: 'cleopatra' }
+export const DEFAULT = { from: 'cleopatra', to: 'elizabeth-ii' }
 export const EXAMPLES = [
-  { from: 'the-rizzler', to: 'napoleon' },
-  { from: 'harry-hill', to: 'albert-einstein' },
-  { from: 'taylor-swift', to: 'oscar-wilde' },
+  { from: 'napoleon', to: 'the-rizzler' },
+  { from: 'albert-einstein', to: 'harry-hill' },
+  { from: 'oscar-wilde', to: 'taylor-swift' },
 ]
