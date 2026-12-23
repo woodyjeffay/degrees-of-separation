@@ -1,0 +1,43 @@
+{"a":"benazir-bhutto","b":"indira-gandhi","verdict":"change","kind":"no-meeting","set":{"source":"a1rb-simla-ians","locator":"Paragraph on the Mall Road walk","explain":"During her father's peace summit with Gandhi, Bhutto was out strolling one evening when Gandhi joined her, and the two mixed with passers-by.","terms":["joined Benazir, who was also strolling there","Both Indira Gandhi and Benazir mingled freely"]},"why":"The Friday Times passage gives Bhutto's impression of Gandhi but no contact. The news agency account shows the two together in July 1972."}
+{"a":"shinzo-abe","b":"barack-obama","verdict":"keep"}
+{"a":"justin-trudeau","b":"barack-obama","verdict":"keep"}
+{"a":"lula-da-silva","b":"fidel-castro","verdict":"change","kind":"place","set":{"place":"Cuba","explain":"Lula, in his first year as president, visited Cuba and held talks with Castro, with trade the main theme."},"why":"The report says Cuba and never names Havana."}
+{"a":"evo-morales","b":"fidel-castro","verdict":"change","kind":"date","set":{"source":"a1rb-morales-castro","locator":"Opening paragraphs, 31 December 2005","explain":"Castro met Morales at Havana airport on his first trip abroad since winning the Bolivian election.","terms":["Greeted at the airport in Havana by Cuban President Fidel Castro","his first overseas trip since winning"]},"why":"The VOA page shows no year except a 2009 re-posting date. The replacement is dated 31 December 2005 and describes the greeting."}
+{"a":"hugo-chavez","b":"fidel-castro","verdict":"keep"}
+{"a":"hugo-chavez","b":"barack-obama","verdict":"keep"}
+{"a":"javier-milei","b":"pope-francis","verdict":"keep"}
+{"a":"javier-milei","b":"giorgia-meloni","verdict":"keep"}
+{"a":"paul-kagame","b":"pope-francis","verdict":"keep"}
+{"a":"ellen-johnson-sirleaf","b":"barack-obama","verdict":"keep"}
+{"a":"kofi-annan","b":"nelson-mandela","verdict":"keep"}
+{"a":"kofi-annan","b":"thabo-mbeki","verdict":"keep"}
+{"a":"thabo-mbeki","b":"oliver-tambo","verdict":"change","kind":"source","set":{"start":1962,"end":1962,"place":"Dar es Salaam","grade":"documented","source":"a1rb-mbeki-tambo","locator":"Photo caption, November 1962","explain":"Mbeki talked with Tambo as he arrived in Dar es Salaam with a group of fellow students.","terms":["late November 1962","talking to Oliver Tambo"]},"why":"The timeline gives only an appointment. The caption shows the two in conversation, with a date and place."}
+{"a":"cyril-ramaphosa","b":"nelson-mandela","verdict":"keep"}
+{"a":"olusegun-obasanjo","b":"nelson-mandela","verdict":"change","kind":"source","set":{"circa":true,"source":"a1rb-obasanjo-thisday","locator":"Paragraphs on the 1999 election","explain":"Weighing a run for president after leaving prison, Obasanjo travelled to ask Mandela for advice and was told to follow his instinct.","terms":["travel to South Africa to seek advice","whatever my instinct told me"]},"why":"Replaces a minor site with a national newspaper. It places the trip between his 1998 release and his 1999 candidacy, so the year is an estimate."}
+{"a":"olusegun-obasanjo","b":"desmond-tutu","verdict":"change","kind":"source","set":{"circa":true,"source":"a1rb-obasanjo-thisday","locator":"Paragraphs on the 1999 election","explain":"Obasanjo also went to Tutu for advice on running, and was urged to stand if his people wanted him.","terms":["travel to South Africa to seek advice","Tutu told me to go back home"]},"why":"Replaces a minor site with a national newspaper. Obasanjo says he saw the two men at different times, so \"on the same trip\" goes, and the year is an estimate."}
+{"a":"ban-ki-moon","b":"john-f-kennedy","verdict":"change","kind":"grade","set":{"grade":"near-certain","explain":"As a visiting student, Ban was in a group that Kennedy greeted and spoke to on the South Lawn, and he came away with an autograph."},"why":"Ban calls it a meeting, but the account describes a greeting and speech to a group, with no direct exchange between the two."}
+{"a":"antonio-guterres","b":"malala-yousafzai","verdict":"keep"}
+{"a":"antonio-guterres","b":"volker-turk","verdict":"keep"}
+{"a":"christine-lagarde","b":"angela-merkel","verdict":"keep"}
+{"a":"mary-robinson","b":"elizabeth-ii","verdict":"keep"}
+{"a":"gerry-adams","b":"nelson-mandela","verdict":"keep"}
+{"a":"gerry-adams","b":"charles-iii","verdict":"keep"}
+{"a":"lech-walesa","b":"john-paul-ii","verdict":"keep"}
+{"a":"dmitry-medvedev","b":"barack-obama","verdict":"keep"}
+{"a":"pope-francis","b":"benedict-xvi","verdict":"keep"}
+{"a":"abdullah-ii-jordan","b":"pope-francis","verdict":"keep"}
+{"a":"queen-rania","b":"pope-francis","verdict":"keep"}
+{"a":"benedict-xvi","b":"fidel-castro","verdict":"keep"}
+{"a":"mohammed-bin-salman","b":"elizabeth-ii","verdict":"keep"}
+{"a":"yasser-arafat","b":"john-paul-ii","verdict":"keep"}
+{"a":"yasser-arafat","b":"nelson-mandela","verdict":"change","kind":"place","set":{"source":"a1rb-arafat-sa","locator":"Entry for 11 August 1998","explain":"On Arafat's first state visit to South Africa, Mandela gave him a national honour and received one in return.","terms":["at the invitation of President Nelson Mandela","In exchange, Arafat gave Mandela"]},"why":"The JTA timeline gives no place. The replacement supports the visit, the year, the country and the exchange."}
+{"a":"yitzhak-rabin","b":"yasser-arafat","verdict":"change","kind":"terms","set":{"explain":"Rabin and Arafat shook hands on the White House lawn as their two sides signed the Oslo accords.","terms":["Prime Minister Yitzhak Rabin and Palestine Liberation Organization","exchange a historic handshake on the White House lawn"]},"why":"The stored terms matched a 1999 entry that looks back; these are from the entry for 13 September 1993."}
+{"a":"shimon-peres","b":"ben-gurion","verdict":"change","kind":"no-meeting","set":{"start":1940,"end":1947,"circa":true,"place":"Road from Tel Aviv to Haifa","grade":"documented","source":"a1rb-peres-interview","locator":"Answer on how he met Ben-Gurion","explain":"Ben-Gurion gave the young Peres a lift to Haifa, sat silent for most of the way, then began to talk about Trotsky.","terms":["Let me tell you how I met him","Trotsky was not a statesman"]},"why":"The obituary gives only an appointment. Peres describes the car ride himself; he gives no year, so the range is an estimate, ending with his 1947 mobilisation by Ben-Gurion."}
+{"a":"shimon-peres","b":"dalai-lama-14","verdict":"change","kind":"date","set":{"start":2006,"end":2006,"place":"Jordan","source":"a1rb-peres-dalai","locator":"Letter of condolence, 28 September 2016","explain":"The two met at a conference of Nobel laureates in Jordan, the last of several meetings the Dalai Lama recalled.","terms":["met on several occasions","the last being Jordan in 2006"]},"why":"A VOA report from the Oslo symposium of December 2001 names Peres among the absent laureates, so the listed 2001 meeting is unsafe. The Dalai Lama himself describes the 2006 one."}
+{"a":"mahathir-mohamad","b":"fidel-castro","verdict":"keep"}
+{"a":"lee-hsien-loong","b":"mahathir-mohamad","verdict":"keep"}
+{"a":"lee-hsien-loong","b":"barack-obama","verdict":"keep"}
+{"a":"colin-powell","b":"dalai-lama-14","verdict":"change","kind":"source","set":{"start":2003,"end":2003,"place":"State Department, Washington","source":"a1rb-powell-dalai","locator":"Opening paragraph, 9 September 2003","explain":"Powell received the Dalai Lama at the State Department and heard about his contacts with Beijing.","terms":["paid a visit today to the State Department","met Secretary of State Colin Powell and briefed him"]},"why":"Replaces a bare list entry with a report of the meeting; VOA separately reports the same half-hour talk."}
+{"a":"john-mccain","b":"dalai-lama-14","verdict":"keep"}
+{"a":"greta-thunberg","b":"malala-yousafzai","verdict":"keep"}
+{"a":"pope-francis","b":"lionel-messi","verdict":"change","kind":"overstated","set":{"place":"Vatican City","source":"a1rb-messi-francis","locator":"Photo caption, and Messi's comments after the audience","explain":"At an audience for the Argentine and Italian teams, Messi and Italy's goalkeeper gave Francis a gift, though Messi said he did not get to speak to him.","terms":["accepts a gift from Argentina soccer legend Lionel Messi","during a private audience at the Vatican"]},"why":"The cited article quotes Messi saying he did not speak to the pope. The caption in the paper's other report shows direct contact: the pope taking a gift from him."}

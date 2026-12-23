@@ -1,0 +1,43 @@
+{"a": "donald-trump", "b": "barack-obama", "verdict": "keep"}
+{"a": "donald-trump", "b": "kim-jong-un", "verdict": "keep"}
+{"a": "donald-trump", "b": "imran-khan", "verdict": "keep"}
+{"a": "donald-trump", "b": "viktor-orban", "verdict": "keep"}
+{"a": "vladimir-putin", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "vladimir-putin", "b": "henry-kissinger", "verdict": "keep"}
+{"a": "vladimir-putin", "b": "boris-yeltsin", "verdict": "keep"}
+{"a": "vladimir-putin", "b": "recep-tayyip-erdogan", "verdict": "keep"}
+{"a": "vladimir-putin", "b": "silvio-berlusconi", "verdict": "keep"}
+{"a": "vladimir-putin", "b": "condoleezza-rice", "verdict": "keep"}
+{"a": "vladimir-putin", "b": "joko-widodo", "verdict": "change", "kind": "terms", "set": {"terms": ["Vladimir Putin and Joko Widodo made statements", "talks with Mr Joko Widodo were held"]}, "why": "The second term was only a surname; the new one shows the talks."}
+{"a": "xi-jinping", "b": "barack-obama", "verdict": "change", "kind": "overstated", "set": {"explain": "Obama hosted Xi at the Sunnylands estate in California and welcomed him back to the United States."}, "why": "The page does not mention a desert."}
+{"a": "bill-clinton", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "bill-clinton", "b": "nelson-mandela", "verdict": "keep"}
+{"a": "bill-clinton", "b": "benazir-bhutto", "verdict": "keep"}
+{"a": "bill-clinton", "b": "boris-yeltsin", "verdict": "keep"}
+{"a": "bill-clinton", "b": "sonia-gandhi", "verdict": "change", "kind": "overstated", "set": {"explain": "Gandhi, then leading the opposition, met Clinton at a New Delhi hotel during his visit to India."}, "why": "The caption names the hotel but does not say it was where Clinton stayed."}
+{"a": "hillary-clinton", "b": "mother-teresa", "verdict": "keep"}
+{"a": "hillary-clinton", "b": "aung-san-suu-kyi", "verdict": "keep"}
+{"a": "george-w-bush", "b": "dalai-lama-14", "verdict": "change", "kind": "source", "set": {"source": "a1ra-bush-dalai", "place": "White House, Washington", "locator": "Statement of 23 May 2001", "explain": "In his first months as president, Bush met the Dalai Lama at the White House to discuss Tibet.", "terms": ["met at the White House this morning with the President", "XIV Dalai Lama"]}, "why": "A bare list entry replaced with the White House statement on the meeting."}
+{"a": "george-w-bush", "b": "olusegun-obasanjo", "verdict": "keep"}
+{"a": "kamala-harris", "b": "volodymyr-zelenskyy", "verdict": "keep"}
+{"a": "bernie-sanders", "b": "pope-francis", "verdict": "change", "kind": "overstated", "set": {"source": "a1ra-sanders-francis", "locator": "Body of the report, 16 April 2016", "explain": "Sanders and his wife met Francis for about five minutes while in Rome for a conference on inequality and climate change.", "terms": ["the candidate and his wife met the pope", "the meeting lasted about five minutes"]}, "why": "The CBS page gives neither the length of the meeting nor the subject of the conference; the AP report gives both."}
+{"a": "alexandria-ocasio-cortez", "b": "bernie-sanders", "verdict": "change", "kind": "no-meeting", "set": {"source": "a1ra-aoc-sanders", "locator": "Photo caption and opening paragraph, 19 October 2019", "explain": "The two moved to embrace at a rally in Queens where Ocasio-Cortez spoke for his presidential campaign.", "terms": ["prepare to embrace at the rally", "campaign rally in Queens on Saturday"]}, "why": "The old caption shows only an introduction to the crowd; this one shows the two together."}
+{"a": "tony-blair", "b": "gerry-adams", "verdict": "keep"}
+{"a": "gordon-brown", "b": "barack-obama", "verdict": "keep"}
+{"a": "david-cameron", "b": "aung-san-suu-kyi", "verdict": "keep"}
+{"a": "boris-johnson", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "boris-johnson", "b": "volodymyr-zelenskyy", "verdict": "keep"}
+{"a": "keir-starmer", "b": "giorgia-meloni", "verdict": "keep"}
+{"a": "nicola-sturgeon", "b": "greta-thunberg", "verdict": "keep"}
+{"a": "emmanuel-macron", "b": "pope-francis", "verdict": "keep"}
+{"a": "emmanuel-macron", "b": "jacinda-ardern", "verdict": "change", "kind": "no-meeting", "set": {"source": "a1ra-macron-ardern", "start": 2018, "end": 2018, "place": "Élysée Palace, Paris", "locator": "Opening paragraphs, 16 April 2018", "explain": "Macron greeted Ardern with a handshake at his palace in Paris and led her inside for talks.", "terms": ["Macron greeted her with a handshake", "April 16, 2018"]}, "why": "The cited report shows a joint launch at a summit, and otherwise only a phone call. Their 2018 meeting is described directly."}
+{"a": "jacinda-ardern", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "nicolas-sarkozy", "b": "dalai-lama-14", "verdict": "change", "kind": "source", "set": {"source": "a1ra-sarkozy-dalai", "locator": "Body of the report and photo captions, December 2008", "explain": "The Dalai Lama draped a white scarf on Sarkozy's shoulder in Gdansk, and they talked about Tibet.", "terms": ["the Dalai Lama meet in Gdansk December 6, 2008", "who welcomed him by draping"]}, "why": "A bare list entry replaced with a Reuters report describing the meeting."}
+{"a": "ursula-von-der-leyen", "b": "volodymyr-zelenskyy", "verdict": "change", "kind": "terms", "set": {"terms": ["she held a briefing with Ukrainian President Volodymyr Zelenskiy", "handing him a questionnaire"]}, "why": "The old terms showed only her arrival; these show the handover."}
+{"a": "leo-xiv", "b": "volodymyr-zelenskyy", "verdict": "change", "kind": "overstated", "set": {"explain": "Zelenskyy called on Leo at his summer retreat, and both suggested the Vatican could host peace talks.", "terms": ["Zelenskyy called on Leo at the papal summer retreat", "suggested the Vatican could host peace talks"]}, "why": "The passage has Zelenskyy thanking Leo for help with returning children, not for the offer to host talks."}
+{"a": "leo-xiv", "b": "charles-iii", "verdict": "keep"}
+{"a": "benjamin-netanyahu", "b": "yasser-arafat", "verdict": "keep"}
+{"a": "benjamin-netanyahu", "b": "barack-obama", "verdict": "keep"}
+{"a": "narendra-modi", "b": "shah-rukh-khan", "verdict": "change", "kind": "overstated", "set": {"explain": "Modi hosted Khan and other film stars in New Delhi to talk about spreading the ideas of Gandhi."}, "why": "The report gives the address but does not call it his residence."}
+{"a": "narendra-modi", "b": "dalai-lama-14", "verdict": "change", "kind": "source", "set": {"source": "a1ra-modi-dalai", "locator": "Body of the report, 15 January 2010", "explain": "Modi, then chief minister of Gujarat, exchanged mementos with the Dalai Lama and talked about the state's Buddhist heritage.", "terms": ["he presented a memento to him", "heaped up blessings on C.M"]}, "why": "A bare list entry replaced with a news report from the day; the Dalai Lama's own list agrees on date and place."}
+{"a": "sonia-gandhi", "b": "indira-gandhi", "verdict": "change", "kind": "source", "set": {"source": "a1ra-sonia-indira", "locator": "Sonia Gandhi's words to India Today, 21 November 2016; the city is given in Odisha Bytes, \"Sonia Gandhi Cancelled First Meeting With Indira Gandhi\"", "explain": "Sonia was nervous about meeting her future mother-in-law, who put her at ease by chatting in French.", "terms": ["I met Indira Gandhi in 1965", "she conversed with me in French"]}, "why": "The new source has the participant's own words, the year and the French conversation together; the old one gave no year and has Sonia speaking French."}

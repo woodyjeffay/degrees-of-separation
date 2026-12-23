@@ -1,0 +1,68 @@
+{"id":"donald-trump","name":"Donald Trump","wiki":"Donald Trump","born":1946,"living":true,"region":"North America","role":"45th and 47th president of the United States"}
+{"id":"vladimir-putin","name":"Vladimir Putin","wiki":"Vladimir Putin","born":1952,"living":true,"region":"Europe","role":"President of Russia"}
+{"id":"xi-jinping","name":"Xi Jinping","wiki":"Xi Jinping","born":1953,"living":true,"region":"East Asia","role":"Chinese Communist Party leader and president of China"}
+{"id":"bill-clinton","name":"Bill Clinton","wiki":"Bill Clinton","born":1946,"living":true,"region":"North America","role":"42nd president of the United States"}
+{"id":"hillary-clinton","name":"Hillary Clinton","wiki":"Hillary Clinton","born":1947,"living":true,"region":"North America","role":"US secretary of state, senator and first lady"}
+{"id":"george-w-bush","name":"George W. Bush","wiki":"George W. Bush","born":1946,"living":true,"region":"North America","role":"43rd president of the United States"}
+{"id":"kamala-harris","name":"Kamala Harris","wiki":"Kamala Harris","born":1964,"living":true,"region":"North America","role":"49th vice president of the United States"}
+{"id":"bernie-sanders","name":"Bernie Sanders","wiki":"Bernie Sanders","born":1941,"living":true,"region":"North America","role":"US senator from Vermont"}
+{"id":"tony-blair","name":"Tony Blair","wiki":"Tony Blair","born":1953,"living":true,"region":"Europe","role":"British prime minister, 1997 to 2007"}
+{"id":"gordon-brown","name":"Gordon Brown","wiki":"Gordon Brown","born":1951,"living":true,"region":"Europe","role":"British prime minister, 2007 to 2010"}
+{"id":"david-cameron","name":"David Cameron","wiki":"David Cameron","born":1966,"living":true,"region":"Europe","role":"British prime minister, 2010 to 2016"}
+{"id":"boris-johnson","name":"Boris Johnson","wiki":"Boris Johnson","born":1964,"living":true,"region":"Europe","role":"British prime minister, 2019 to 2022"}
+{"id":"keir-starmer","name":"Keir Starmer","wiki":"Keir Starmer","born":1962,"living":true,"region":"Europe","role":"Labour politician who became British prime minister in 2024"}
+{"id":"nicola-sturgeon","name":"Nicola Sturgeon","wiki":"Nicola Sturgeon","born":1970,"living":true,"region":"Europe","role":"First minister of Scotland, 2014 to 2023"}
+{"id":"emmanuel-macron","name":"Emmanuel Macron","wiki":"Emmanuel Macron","born":1977,"living":true,"region":"Europe","role":"President of France"}
+{"id":"nicolas-sarkozy","name":"Nicolas Sarkozy","wiki":"Nicolas Sarkozy","born":1955,"living":true,"region":"Europe","role":"President of France, 2007 to 2012"}
+{"id":"volodymyr-zelenskyy","name":"Volodymyr Zelenskyy","wiki":"Volodymyr Zelenskyy","born":1978,"living":true,"region":"Europe","role":"Former comic actor and president of Ukraine"}
+{"id":"recep-tayyip-erdogan","name":"Recep Tayyip Erdoğan","wiki":"Recep Tayyip Erdoğan","born":1954,"living":true,"region":"West Asia","role":"President of Turkey"}
+{"id":"benjamin-netanyahu","name":"Benjamin Netanyahu","wiki":"Benjamin Netanyahu","born":1949,"living":true,"region":"West Asia","role":"Long-serving prime minister of Israel"}
+{"id":"narendra-modi","name":"Narendra Modi","wiki":"Narendra Modi","born":1950,"living":true,"region":"South Asia","role":"Prime minister of India"}
+{"id":"sonia-gandhi","name":"Sonia Gandhi","wiki":"Sonia Gandhi","born":1946,"living":true,"region":"South Asia","role":"Indian politician and long-time leader of the Congress party"}
+{"id":"imran-khan","name":"Imran Khan","wiki":"Imran Khan","born":1952,"living":true,"region":"South Asia","role":"Cricketer and prime minister of Pakistan"}
+{"id":"benazir-bhutto","name":"Benazir Bhutto","wiki":"Benazir Bhutto","born":1953,"died":2007,"region":"South Asia","role":"Prime minister of Pakistan"}
+{"id":"kim-jong-un","name":"Kim Jong Un","wiki":"Kim Jong Un","born":1982,"bornCirca":true,"living":true,"region":"East Asia","role":"Leader of North Korea"}
+{"id":"shinzo-abe","name":"Shinzo Abe","wiki":"Shinzo Abe","born":1954,"died":2022,"region":"East Asia","role":"Longest-serving prime minister of Japan"}
+{"id":"aung-san-suu-kyi","name":"Aung San Suu Kyi","wiki":"Aung San Suu Kyi","born":1945,"living":true,"region":"Southeast Asia","role":"Burmese politician and Nobel peace laureate"}
+{"id":"jacinda-ardern","name":"Jacinda Ardern","wiki":"Jacinda Ardern","born":1980,"living":true,"region":"Oceania","role":"Prime minister of New Zealand, 2017 to 2023"}
+{"id":"justin-trudeau","name":"Justin Trudeau","wiki":"Justin Trudeau","born":1971,"living":true,"region":"North America","role":"Prime minister of Canada, 2015 to 2025"}
+{"id":"lula-da-silva","name":"Luiz Inácio Lula da Silva","wiki":"Luiz Inácio Lula da Silva","born":1945,"living":true,"region":"Latin America","role":"Trade unionist and president of Brazil"}
+{"id":"javier-milei","name":"Javier Milei","wiki":"Javier Milei","born":1970,"living":true,"region":"Latin America","role":"Economist and president of Argentina"}
+{"id":"evo-morales","name":"Evo Morales","wiki":"Evo Morales","born":1959,"living":true,"region":"Latin America","role":"President of Bolivia, 2006 to 2019"}
+{"id":"hugo-chavez","name":"Hugo Chávez","wiki":"Hugo Chávez","born":1954,"died":2013,"region":"Latin America","role":"President of Venezuela"}
+{"id":"paul-kagame","name":"Paul Kagame","wiki":"Paul Kagame","born":1957,"living":true,"region":"Sub-Saharan Africa","role":"President of Rwanda"}
+{"id":"ellen-johnson-sirleaf","name":"Ellen Johnson Sirleaf","wiki":"Ellen Johnson Sirleaf","born":1938,"living":true,"region":"Sub-Saharan Africa","role":"President of Liberia and Nobel peace laureate"}
+{"id":"thabo-mbeki","name":"Thabo Mbeki","wiki":"Thabo Mbeki","born":1942,"living":true,"region":"Sub-Saharan Africa","role":"President of South Africa, 1999 to 2008"}
+{"id":"cyril-ramaphosa","name":"Cyril Ramaphosa","wiki":"Cyril Ramaphosa","born":1952,"living":true,"region":"Sub-Saharan Africa","role":"Trade unionist and president of South Africa"}
+{"id":"olusegun-obasanjo","name":"Olusegun Obasanjo","wiki":"Olusegun Obasanjo","born":1937,"living":true,"region":"Sub-Saharan Africa","role":"Military ruler and later elected president of Nigeria"}
+{"id":"kofi-annan","name":"Kofi Annan","wiki":"Kofi Annan","born":1938,"died":2018,"region":"Sub-Saharan Africa","role":"Ghanaian diplomat and UN secretary-general"}
+{"id":"ban-ki-moon","name":"Ban Ki-moon","wiki":"Ban Ki-moon","born":1944,"living":true,"region":"East Asia","role":"South Korean diplomat and UN secretary-general"}
+{"id":"antonio-guterres","name":"António Guterres","wiki":"António Guterres","born":1949,"living":true,"region":"Europe","role":"Portuguese prime minister and UN secretary-general"}
+{"id":"volker-turk","name":"Volker Türk","wiki":"Volker Türk","born":1965,"living":true,"region":"Europe","role":"Austrian lawyer and UN human rights chief"}
+{"id":"ursula-von-der-leyen","name":"Ursula von der Leyen","wiki":"Ursula von der Leyen","born":1958,"living":true,"region":"Europe","role":"German politician and president of the European Commission"}
+{"id":"christine-lagarde","name":"Christine Lagarde","wiki":"Christine Lagarde","born":1956,"living":true,"region":"Europe","role":"French lawyer who led the IMF and the European Central Bank"}
+{"id":"mary-robinson","name":"Mary Robinson","wiki":"Mary Robinson","born":1944,"living":true,"region":"Europe","role":"First woman president of Ireland"}
+{"id":"gerry-adams","name":"Gerry Adams","wiki":"Gerry Adams","born":1948,"living":true,"region":"Europe","role":"Irish republican politician and long-time Sinn Féin president"}
+{"id":"lech-walesa","name":"Lech Wałęsa","wiki":"Lech Wałęsa","born":1943,"living":true,"region":"Europe","role":"Solidarity union leader and president of Poland"}
+{"id":"boris-yeltsin","name":"Boris Yeltsin","wiki":"Boris Yeltsin","born":1931,"died":2007,"region":"Europe","role":"First president of Russia"}
+{"id":"dmitry-medvedev","name":"Dmitry Medvedev","wiki":"Dmitry Medvedev","born":1965,"living":true,"region":"Europe","role":"President of Russia, 2008 to 2012"}
+{"id":"viktor-orban","name":"Viktor Orbán","wiki":"Viktor Orbán","born":1963,"living":true,"region":"Europe","role":"Long-serving prime minister of Hungary"}
+{"id":"giorgia-meloni","name":"Giorgia Meloni","wiki":"Giorgia Meloni","born":1977,"living":true,"region":"Europe","role":"First woman prime minister of Italy"}
+{"id":"silvio-berlusconi","name":"Silvio Berlusconi","wiki":"Silvio Berlusconi","born":1936,"died":2023,"region":"Europe","role":"Media owner and prime minister of Italy"}
+{"id":"pope-francis","name":"Pope Francis","wiki":"Pope Francis","born":1936,"died":2025,"region":"Latin America","role":"Argentine pope, 2013 to 2025"}
+{"id":"benedict-xvi","name":"Pope Benedict XVI","wiki":"Pope Benedict XVI","born":1927,"died":2022,"region":"Europe","role":"German pope, 2005 to 2013"}
+{"id":"leo-xiv","name":"Pope Leo XIV","wiki":"Pope Leo XIV","born":1955,"living":true,"region":"North America","role":"First pope from the United States"}
+{"id":"mohammed-bin-salman","name":"Mohammed bin Salman","wiki":"Mohammed bin Salman","born":1985,"living":true,"region":"West Asia","role":"Crown prince of Saudi Arabia"}
+{"id":"queen-rania","name":"Queen Rania of Jordan","wiki":"Queen Rania of Jordan","born":1970,"living":true,"region":"West Asia","role":"Queen of Jordan"}
+{"id":"abdullah-ii-jordan","name":"Abdullah II of Jordan","wiki":"Abdullah II of Jordan","born":1962,"living":true,"region":"West Asia","role":"King of Jordan"}
+{"id":"yasser-arafat","name":"Yasser Arafat","wiki":"Yasser Arafat","born":1929,"died":2004,"region":"West Asia","role":"Palestinian leader"}
+{"id":"shimon-peres","name":"Shimon Peres","wiki":"Shimon Peres","born":1923,"died":2016,"region":"West Asia","role":"Prime minister and president of Israel"}
+{"id":"yitzhak-rabin","name":"Yitzhak Rabin","wiki":"Yitzhak Rabin","born":1922,"died":1995,"region":"West Asia","role":"General and prime minister of Israel"}
+{"id":"mahathir-mohamad","name":"Mahathir Mohamad","wiki":"Mahathir Mohamad","born":1925,"living":true,"region":"Southeast Asia","role":"Prime minister of Malaysia"}
+{"id":"lee-hsien-loong","name":"Lee Hsien Loong","wiki":"Lee Hsien Loong","born":1952,"living":true,"region":"Southeast Asia","role":"Prime minister of Singapore, 2004 to 2024"}
+{"id":"joko-widodo","name":"Joko Widodo","wiki":"Joko Widodo","born":1961,"living":true,"region":"Southeast Asia","role":"President of Indonesia, 2014 to 2024"}
+{"id":"condoleezza-rice","name":"Condoleezza Rice","wiki":"Condoleezza Rice","born":1954,"living":true,"region":"North America","role":"US secretary of state, 2005 to 2009"}
+{"id":"colin-powell","name":"Colin Powell","wiki":"Colin Powell","born":1937,"died":2021,"region":"North America","role":"US general and secretary of state"}
+{"id":"john-mccain","name":"John McCain","wiki":"John McCain","born":1936,"died":2018,"region":"North America","role":"US senator from Arizona"}
+{"id":"alexandria-ocasio-cortez","name":"Alexandria Ocasio-Cortez","wiki":"Alexandria Ocasio-Cortez","born":1989,"living":true,"region":"North America","role":"US representative from New York"}
+{"id":"greta-thunberg","name":"Greta Thunberg","wiki":"Greta Thunberg","born":2003,"living":true,"region":"Europe","role":"Swedish climate activist"}
