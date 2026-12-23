@@ -1,1 +1,61 @@
-export function About() { return null }
+import audit from '../../data/audit.json'
+import { links, people, personById } from '../lib/data.ts'
+import { cutLinks, buildGraph, shortestPath } from '../lib/graph.ts'
+import { when } from '../lib/format.ts'
+import { DEFAULT } from './examples.ts'
+
+const count = (grade: string) => links.filter(l => l.grade === grade).length.toLocaleString('en')
+const graph = buildGraph(links)
+const longest = shortestPath(graph, DEFAULT.from, DEFAULT.to)
+const needed = longest ? cutLinks(graph, longest).sort((a, b) => a.start - b.start) : []
+const name = (id: string) => personById.get(id)!.name
+const faults = audit.links.filter(l => l.result !== 'right')
+const unfounded = faults.filter(l => l.result === 'wrong')
+const percent = (n: number) => `${Math.round((n / audit.links.length) * 100)}%`
+
+export function About() {
+  return (
+    <div className="about">
+      <section id="rule">
+        <h2>What counts as meeting</h2>
+        <p>Two people are linked only if they were in each other’s presence and dealt with each other. Letters don’t count. Nor does living in the same city, being alive at the same time, or being related to someone you may never have met. Everyone here has died.</p>
+        <dl>
+          <dt>Documented ({count('documented')})</dt>
+          <dd>A reliable source describes the meeting, or a relationship that could not happen at a distance, such as tutor and pupil.</dd>
+          <dt>Near certain ({count('near-certain')})</dt>
+          <dd>The source describes no meeting, but gives a relationship that makes one hard to doubt, such as spouses who lived together.</dd>
+          <dt>Disputed ({count('disputed')})</dt>
+          <dd>Sources conflict, historians doubt it, or the only early account was written more than 150 years later. These are left out unless you allow them.</dd>
+        </dl>
+        <p>The shortest chain always wins. If two chains are equally short, you get the one with more documented meetings. A shorter chain may exist through meetings we have not recorded.</p>
+      </section>
+
+      <section id="checked">
+        <h2>How it was checked</h2>
+        <p>The {links.length.toLocaleString('en')} meetings between {people.length.toLocaleString('en')} people were gathered and checked by AI agents, not by historians. Every meeting had to be found in a passage of a named source. A second agent then reopened that source and tried to prove the meeting wrong. Dates that cannot be true, such as a meeting before someone’s birth, are rejected automatically.</p>
+        <p>Last, {audit.links.length} meetings were drawn at random and read against their sources once more, also by AI. <strong>{faults.length} of the {audit.links.length} had a fault ({percent(faults.length)})</strong>. In {unfounded.length} of those, the meeting itself was not supported; in the rest, a detail was wrong. The faults found were corrected, so expect a similar share among meetings outside the sample.</p>
+        <details>
+          <summary>See all {audit.links.length} audited meetings</summary>
+          <table>
+            <thead><tr><th>Meeting</th><th>Result</th></tr></thead>
+            <tbody>
+              {audit.links.map(l => (
+                <tr key={l.a + l.b}><td>{l.names}</td><td>{l.result === 'right' ? 'Right' : l.note}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </details>
+      </section>
+
+      {longest && (
+        <section id="weakest">
+          <h2>Where the long chain could break</h2>
+          <p>The chain from {name(DEFAULT.from)} to {name(DEFAULT.to)} has {longest.links.length} meetings. For most of them we know another way round. For {needed.length} we don’t: if one of these is wrong, the chain breaks there.</p>
+          <ul>
+            {needed.map(l => <li key={l.a + l.b}>{name(l.a)} and {name(l.b)}, {when(l)}</li>)}
+          </ul>
+        </section>
+      )}
+    </div>
+  )
+}

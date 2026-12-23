@@ -21,7 +21,7 @@ export function Chain({ path, cuts }: { path: Path; cuts: Set<Link> }) {
                 <p className="where"><strong>{when(l)}, {l.place}</strong> <span className="grade">{GRADE[l.grade]}</span></p>
                 <p>{l.explain}</p>
                 <p className="source">
-                  Source: <a href={l.url ?? s.url} target="_blank" rel="noreferrer">{s.author}, <cite>{s.title}</cite></a>, {l.locator}
+                  Source: <a href={l.url ?? s.url} target="_blank" rel="noreferrer">{s.title.includes(s.author) ? '' : `${s.author}, `}<cite>{s.title}</cite></a>, {l.locator}
                 </p>
                 {cuts.has(l) && <p className="cut">We know of no way round this meeting. Without it, the chain breaks.</p>}
               </div>

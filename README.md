@@ -1,1 +1,81 @@
-# Working name: Same Room
+# Same Room
+
+Choose two people from history and see the shortest chain of people who met in person, with the evidence for every meeting.
+
+**Live site: LIVE_URL**
+
+NUMBERS
+
+## The rule
+
+Two people are linked only if they were in each other's presence and interacted.
+Letters, a shared city, overlapping lives, and family ties between people who may never have met do not count.
+Everyone in the data has died.
+
+| Grade | Meaning |
+| --- | --- |
+| Documented | A reliable source describes the meeting, or a relationship that needs one, such as tutor and pupil. |
+| Near certain | The source gives a relationship that makes contact hard to doubt, such as spouses who lived together. |
+| Disputed | Sources conflict, historians doubt it, or the only early account came more than 150 years later. Off by default. |
+
+The fewest links always wins. The grade only decides between chains of equal length.
+
+## How links are made and checked
+
+1. **Research.** AI agents, each covering a region and period, looked for meetings. The rule: open the source and read the passage first, then write the link in your own words. See [docs/RESEARCH.md](docs/RESEARCH.md).
+2. **Automatic checks.** `src/lib/validate.ts` rejects meetings outside either person's life, impossible lifespans, a year 0, missing fields, and Wikipedia or Wikidata used as a source. An early source written more than 150 years after the event must be graded disputed. Life dates are compared with Wikidata.
+3. **Citation check.** `npm run verify` reopens every cited page and looks for the stored search terms close together. This shows that the passage exists, not that it is true.
+4. **Disproof pass.** A second agent, which had not written the link, reopened the source and tried to break the claim. See [docs/REVIEW.md](docs/REVIEW.md). Every verdict is in `data/reviews/`.
+5. **Audit.** 50 links were drawn at random after all of that and read against their sources one by one. Every result is in `data/audit.json`.
+
+REVIEW_RESULTS
+
+### Audit result
+
+AUDIT_RESULT
+
+No historian has reviewed this data. The audit was done by AI too, so treat the error rate as an estimate.
+
+## Where the long chain is weakest
+
+WEAKEST
+
+## Data format
+
+One JSON object per line. BC years are negative and there is no year 0.
+
+- `data/people/*.jsonl`: id, name, birth and death years, region, role, and the Wikipedia title used to look up dates.
+- `data/links/*.jsonl`: both people, `start` and `end` year, place, grade, source id, `locator` (where in the source), one-sentence explanation, and the `terms` the citation check looks for.
+- `data/sources.jsonl`, `data/sources/*.jsonl`: title, author, year written, whether it is `primary` or `scholarly`, and the address.
+- `data/wikidata.json`: ids and life dates from Wikidata, for cross-checking only.
+
+The files are split by region and period to make them easier to work on. The split has no other meaning.
+
+## Commands
+
+Needs Node 22.18 or later.
+
+```
+npm install
+npm run dev                                  # run the site locally
+npm test                                     # date checks, path search, formatting
+npm run build                                # check the data, check types, build the site into dist/
+npm run chain -- elizabeth-ii cleopatra      # print a chain; add --disputed to allow disputed links
+npm run verify -- 10                         # reopen the sources for files starting with 10
+npm run evidence -- "<url>" "term" "term"    # find a passage on a page
+node scripts/check.ts 10                     # check the record format of files starting with 10
+node scripts/apply-reviews.ts                # apply the verdicts in data/reviews
+node scripts/wikidata.ts                     # fetch missing Wikidata ids and compare life dates
+node scripts/sample.ts 50 SEED                  # draw the audit sample again
+```
+
+## Sources
+
+SOURCES
+
+Every link names its own source and links to the page. Text from sources is not copied here: explanations are our own, and `terms` hold only a few words each.
+Sites that refuse automated reading were not used.
+
+## Built with
+
+Vite, React and TypeScript, as a static site with no server. Fonts: Alegreya and Alegreya Sans, under the SIL Open Font License.

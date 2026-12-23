@@ -1,0 +1,79 @@
+{"a": "hernan-cortes", "b": "moctezuma-ii", "verdict": "keep"}
+{"a": "la-malinche", "b": "hernan-cortes", "verdict": "keep"}
+{"a": "la-malinche", "b": "moctezuma-ii", "verdict": "keep"}
+{"a": "bernal-diaz", "b": "hernan-cortes", "verdict": "keep"}
+{"a": "bernal-diaz", "b": "moctezuma-ii", "verdict": "keep"}
+{"a": "hernan-cortes", "b": "cuauhtemoc", "verdict": "keep"}
+{"a": "hernan-cortes", "b": "charles-v", "verdict": "keep"}
+{"a": "bartolome-casas", "b": "charles-v", "verdict": "keep"}
+{"a": "catherine-aragon", "b": "henry-vii-england", "verdict": "keep"}
+{"a": "francisco-pizarro", "b": "atahualpa", "verdict": "keep"}
+{"a": "francisco-pizarro", "b": "charles-v", "verdict": "change", "kind": "overstated", "set": {"explain": "Charles received Pizarro at Toledo and examined the llama, woollen cloth, gold and silver he had brought from Peru.", "terms": ["graciously received by the emperor", "appearance of the llama"]}, "why": "The audience holds, but Prescott's tearful emperor is embroidery whose quoted support is Montesinos, writing a century later. The audience itself is safer told through the goods Pizarro showed."}
+{"a": "powhatan", "b": "john-smith", "verdict": "change", "kind": "terms", "set": {"terms": ["brought him to Meronocomo", "Powhatan and his trayne"]}, "why": "The stored term 'brought before Powhatan' matches two stones, not Smith. The arrival passage states the meeting plainly."}
+{"a": "powhatan", "b": "pocahontas", "verdict": "keep"}
+{"a": "pocahontas", "b": "john-smith", "verdict": "keep"}
+{"a": "pocahontas", "b": "john-rolfe", "verdict": "change", "kind": "overstated", "set": {"explain": "Rolfe and Pocahontas fell in love in Virginia, married in April 1614 and later travelled to England together."}, "why": "The passage says he had loved her long before the wedding; it does not place that at Jamestown or during her captivity."}
+{"a": "pocahontas", "b": "james-vi-i", "verdict": "change", "kind": "source", "set": {"source": "70-chamberlain", "locator": "Fol. 56", "explain": "A London letter of January 1617 reports that Pocahontas had been with the king, was kindly treated and had a good place at the court masque.", "terms": ["virginian woman Poca-huntas", "graciously vsed"]}, "why": "Smith gives this only as something he heard. Chamberlain's letter, written in London that month, reports it directly."}
+{"a": "pocahontas", "b": "anne-denmark", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "explain": "Smith heard that Queen Anne honoured Pocahontas at court, where she was a guest at the masques."}, "why": "Smith had already left London and says only 'as since I have heard'. Chamberlain names the king, not the queen."}
+{"a": "anne-denmark", "b": "james-vi-i", "verdict": "keep"}
+{"a": "squanto", "b": "massasoit", "verdict": "change", "kind": "overstated", "set": {"end": 1621, "locator": "March 1621", "explain": "Squanto came to Plymouth with Massasoit when the Wampanoag leader made peace with the colonists.", "terms": ["called Massasoyt", "and with Squanto"]}, "why": "Bradford does not say Squanto interpreted for Massasoit; he says he came with him to the treaty talks and stayed on as the colonists' interpreter."}
+{"a": "edward-winslow", "b": "massasoit", "verdict": "keep"}
+{"a": "edward-winslow", "b": "squanto", "verdict": "keep"}
+{"a": "squanto", "b": "william-bradford", "verdict": "keep"}
+{"a": "edward-winslow", "b": "william-bradford", "verdict": "keep"}
+{"a": "william-bradford", "b": "roger-williams", "verdict": "change", "kind": "source", "set": {"start": 1632, "end": 1632, "circa": false, "source": "70-knowles", "locator": "Winthrop's journal, autumn 1632", "explain": "At a Sunday meeting in Plymouth, Williams raised a question for discussion and Governor Bradford was among those who spoke to it.", "terms": ["Mr. Roger Williams (according to their custom)", "the Governor of Plymouth spake"]}, "why": "Bradford's passage shows only that Williams taught at Plymouth. Winthrop's journal, printed by Knowles, puts both men in one discussion."}
+{"a": "edward-winslow", "b": "william-laud", "verdict": "keep"}
+{"a": "william-laud", "b": "charles-i", "verdict": "keep"}
+{"a": "massasoit", "b": "metacom", "verdict": "keep"}
+{"a": "roger-williams", "b": "oliver-cromwell", "verdict": "change", "kind": "source", "set": {"source": "70-knowles", "locator": "Letter of Roger Williams, about 1660", "explain": "Williams recalled a private talk in which Cromwell admitted he still feared Catholic persecution of Protestants.", "terms": ["The late renowned Oliver confessed to me", "in close discourse"]}, "why": "Britannica gives only a friendship. Williams's own letter describes a private talk."}
+{"a": "roger-williams", "b": "john-milton", "verdict": "change", "kind": "source", "set": {"source": "70-knowles", "locator": "Letter of Roger Williams, 1654", "explain": "Williams read Dutch with Milton, who read him other languages in return.", "terms": ["The Secretary of the Council, (Mr. Milton)", "for my Dutch I read him"]}, "why": "Britannica gives only a friendship. Williams's own letter describes the two reading languages together."}
+{"a": "john-adams", "b": "george-iii", "verdict": "keep"}
+{"a": "john-adams", "b": "benjamin-franklin", "verdict": "keep"}
+{"a": "abigail-adams", "b": "john-adams", "verdict": "keep"}
+{"a": "abigail-adams", "b": "george-washington", "verdict": "keep"}
+{"a": "abigail-adams", "b": "benjamin-franklin", "verdict": "keep"}
+{"a": "alexander-hamilton", "b": "george-washington", "verdict": "keep"}
+{"a": "joseph-brant", "b": "george-iii", "verdict": "keep"}
+{"a": "joseph-brant", "b": "george-iv", "verdict": "keep"}
+{"a": "joseph-brant", "b": "james-boswell", "verdict": "keep"}
+{"a": "red-jacket", "b": "george-washington", "verdict": "keep"}
+{"a": "cornplanter", "b": "george-washington", "verdict": "keep"}
+{"a": "red-jacket", "b": "lafayette", "verdict": "keep"}
+{"a": "andrew-jackson", "b": "lafayette", "verdict": "keep"}
+{"a": "william-henry-harrison", "b": "lafayette", "verdict": "keep"}
+{"a": "thomas-jefferson", "b": "lafayette", "verdict": "keep"}
+{"a": "black-hawk", "b": "andrew-jackson", "verdict": "keep"}
+{"a": "phillis-wheatley", "b": "george-washington", "verdict": "keep"}
+{"a": "phillis-wheatley", "b": "benjamin-franklin", "verdict": "keep"}
+{"a": "sally-hemings", "b": "thomas-jefferson", "verdict": "keep"}
+{"a": "meriwether-lewis", "b": "thomas-jefferson", "verdict": "keep"}
+{"a": "meriwether-lewis", "b": "william-clark", "verdict": "keep"}
+{"a": "sacagawea", "b": "william-clark", "verdict": "keep"}
+{"a": "sacagawea", "b": "meriwether-lewis", "verdict": "keep"}
+{"a": "tecumseh", "b": "isaac-brock", "verdict": "keep"}
+{"a": "isaac-brock", "b": "horatio-nelson", "verdict": "change", "kind": "source", "set": {"source": "70-tupper", "locator": "Ch. 1, Copenhagen", "explain": "After the battle of Copenhagen, Brock went aboard Nelson's flagship and saw him write his letter to the Danish crown prince.", "terms": ["accompanied Captain Fremantle to the Elephant", "write his celebrated letter"]}, "why": "The DCB gives only a visit to the ship. Brock's nephew places him with Nelson, but as an onlooker, so near-certain is the ceiling."}
+{"a": "tecumseh", "b": "william-henry-harrison", "verdict": "keep"}
+{"a": "francisco-miranda", "b": "simon-bolivar", "verdict": "change", "kind": "overstated", "set": {"explain": "Bolívar found Miranda in London in 1810 and won him over to join the revolt in Venezuela.", "terms": ["Bolivar found him", "enlisting the services of the veteran"]}, "why": "Petre is wrong that they landed together: Robertson's Life of Miranda (ch. 18) shows Bolívar went ahead and Miranda landed from the Avon on 11 December. The London meeting stands."}
+{"a": "simon-bolivar", "b": "alexander-humboldt", "verdict": "keep"}
+{"a": "francisco-miranda", "b": "catherine-great", "verdict": "keep"}
+{"a": "francisco-miranda", "b": "alexander-hamilton", "verdict": "keep"}
+{"a": "jose-san-martin", "b": "simon-bolivar", "verdict": "keep"}
+{"a": "toussaint-louverture", "b": "isaac-louverture", "verdict": "keep"}
+{"a": "isaac-louverture", "b": "napoleon", "verdict": "keep"}
+{"a": "abraham-lincoln", "b": "frederick-douglass", "verdict": "keep"}
+{"a": "frederick-douglass", "b": "john-brown", "verdict": "keep"}
+{"a": "frederick-douglass", "b": "harriet-beecher-stowe", "verdict": "keep"}
+{"a": "harriet-tubman", "b": "john-brown", "verdict": "keep"}
+{"a": "harriet-tubman", "b": "wendell-phillips", "verdict": "keep"}
+{"a": "wendell-phillips", "b": "john-brown", "verdict": "keep"}
+{"a": "harriet-tubman", "b": "frederick-douglass", "verdict": "change", "kind": "overstated", "set": {"explain": "In a letter to Tubman, Douglass said he knew her in a way others did not and vouched for her character and work."}, "why": "The passage is a letter to Tubman, not a public statement."}
+{"a": "abraham-lincoln", "b": "ulysses-grant", "verdict": "keep"}
+{"a": "ulysses-grant", "b": "robert-e-lee", "verdict": "keep"}
+{"a": "elizabeth-keckley", "b": "mary-todd-lincoln", "verdict": "keep"}
+{"a": "elizabeth-keckley", "b": "abraham-lincoln", "verdict": "change", "kind": "overstated", "set": {"start": 1861, "end": 1865, "locator": "After the second inauguration, 1865", "explain": "Keckley congratulated Lincoln on his second inauguration, and he held her hand while he told her of the trials ahead.", "terms": ["He grasped my outstretched hand warmly", "Well, Madam Elizabeth"]}, "why": "The cited scene shows them in one room but not speaking, and he came in after she had dressed Mary. A later scene has them shaking hands and talking."}
+{"a": "mary-todd-lincoln", "b": "abraham-lincoln", "verdict": "keep"}
+{"a": "harriet-beecher-stowe", "b": "abraham-lincoln", "verdict": "keep"}
+{"a": "harriet-beecher-stowe", "b": "queen-victoria", "verdict": "change", "kind": "source", "set": {"locator": "Letter of Calvin Stowe, 29 August 1856", "explain": "Stowe's husband wrote that the queen seemed delighted to meet her at a railway station, in an encounter arranged to look accidental."}, "why": "The letter is by her husband Calvin Stowe, who was present, not by Stowe."}
+{"a": "sojourner-truth", "b": "abraham-lincoln", "verdict": "keep"}
+{"a": "susan-b-anthony", "b": "frederick-douglass", "verdict": "keep"}
+{"a": "booker-t-washington", "b": "queen-victoria", "verdict": "remove", "kind": "no-meeting", "why": "He says only that his party went to see the Queen and had tea. Ida Harper, who was there, describes hundreds lined along the drive as Victoria's carriage passed, with only a few presented; nothing shows contact with Washington."}
