@@ -1,0 +1,48 @@
+{"a": "carl-xvi-gustaf", "b": "barack-obama", "verdict": "keep"}
+{"a": "carl-xvi-gustaf", "b": "nelson-mandela", "verdict": "keep"}
+{"a": "carl-xvi-gustaf", "b": "kazuo-ishiguro", "verdict": "keep"}
+{"a": "carl-xvi-gustaf", "b": "katalin-kariko", "verdict": "keep"}
+{"a": "carl-xvi-gustaf", "b": "peter-higgs", "verdict": "keep"}
+{"a": "carl-xvi-gustaf", "b": "kip-thorne", "verdict": "keep"}
+{"a": "carl-xvi-gustaf", "b": "demis-hassabis", "verdict": "keep"}
+{"a": "carl-xvi-gustaf", "b": "geoffrey-hinton", "verdict": "keep"}
+{"a": "carl-xvi-gustaf", "b": "toni-morrison", "verdict": "keep"}
+{"a": "geoffrey-hinton", "b": "demis-hassabis", "verdict": "keep"}
+{"a": "stephen-hawking", "b": "barack-obama", "verdict": "keep"}
+{"a": "muhammad-yunus", "b": "barack-obama", "verdict": "keep"}
+{"a": "warren-buffett", "b": "barack-obama", "verdict": "keep"}
+{"a": "maya-angelou", "b": "barack-obama", "verdict": "keep"}
+{"a": "toni-morrison", "b": "barack-obama", "verdict": "keep"}
+{"a": "gloria-steinem", "b": "barack-obama", "verdict": "change", "kind": "source", "set": {"grade": "documented", "place": "Washington, D.C.", "source": "a6ra-steinem-ms", "locator": "Second and fourth paragraphs", "explain": "Obama praised Steinem's work for women and then put the Presidential Medal of Freedom around her neck.", "terms": ["bestowed by President Barack Obama on Steinem", "before placing the medal around Steinem"]}, "why": "The PBS transcript only shows Obama praising her. Ms. magazine's report from the day says he placed the medal around her neck, which makes it documented."}
+{"a": "stephen-king", "b": "barack-obama", "verdict": "change", "kind": "source", "set": {"place": "Washington, D.C.", "source": "a6ra-king-medal", "locator": "Paragraphs on King and on the presentation", "explain": "Obama handed King the National Medal of Arts at the 2015 ceremony.", "terms": ["of Bangor, Maine, also received an arts medal", "presented each awardee with a medal"]}, "why": "The cited transcript only has the citation being read out. The CBS/AP report says King received the medal and that the president presented one to each awardee."}
+{"a": "amartya-sen", "b": "barack-obama", "verdict": "change", "kind": "source", "set": {"place": "East Room, White House", "source": "a6ra-sen-remarks", "locator": "Presentation of the medals and closing note", "explain": "Obama mentioned Sen in his speech and gave him a National Humanities Medal at the ceremony.", "terms": ["the President presented the medals", "he referred to Amartya Sen"]}, "why": "The press release lists winners without showing Sen was there. The official transcript has Obama joking about having an economist on stage, a note naming him as Sen, and the president presenting the medals."}
+{"a": "neil-armstrong", "b": "barack-obama", "verdict": "keep"}
+{"a": "buzz-aldrin", "b": "barack-obama", "verdict": "keep"}
+{"a": "michael-collins-astronaut", "b": "barack-obama", "verdict": "keep"}
+{"a": "neil-armstrong", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "buzz-aldrin", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "neil-armstrong", "b": "valentina-tereshkova", "verdict": "keep"}
+{"a": "valentina-tereshkova", "b": "angela-davis", "verdict": "change", "kind": "source", "set": {"place": "Soviet Union", "source": "a6ra-davis-ussr", "locator": "Passage on the Soviet documentary"}, "why": "Same page, but it is dated 1 March 2019, not 2020. It describes a tour that took in Tashkent as well as Moscow, so the place is widened."}
+{"a": "angela-davis", "b": "noam-chomsky", "verdict": "keep"}
+{"a": "toni-morrison", "b": "oprah-winfrey", "verdict": "keep"}
+{"a": "toni-morrison", "b": "maya-angelou", "verdict": "change", "kind": "source", "set": {"start": 2012, "end": 2012, "circa": false, "place": "Virginia Tech, Blacksburg", "grade": "documented", "source": "a6ra-morrison-vt", "locator": "Opening photo caption and account of the evening", "explain": "Angelou helped to organise an evening in Morrison's honour and was among the writers on stage paying tribute to her in person.", "terms": ["welcomed Toni Morrison and Maya Angelou to campus", "gathered on the stage", "honor Morrison in person"]}, "why": "The garden party showed the two together only by inference and with an estimated date. This event is firmly dated 16 October 2012 and puts both there, Angelou as an organiser and Morrison as guest of honour."}
+{"a": "maya-angelou", "b": "oprah-winfrey", "verdict": "keep"}
+{"a": "maya-angelou", "b": "malcolm-x", "verdict": "change", "kind": "source", "set": {"source": "a6ra-angelou-ghana", "locator": "Passage before note 113", "explain": "On his visits to Ghana, Malcolm X spent time with the African Americans living there and grew close to Angelou.", "terms": ["Visiting Ghana in May and November 1964", "particularly close to Mayfield, Garvin and Angelou"]}, "why": "The cited biography gives no year for the meeting. This journal article dates his Ghana visits to May and November 1964 and says he became close to Angelou."}
+{"a": "maya-angelou", "b": "martin-luther-king-jr", "verdict": "keep"}
+{"a": "elon-musk", "b": "barack-obama", "verdict": "keep"}
+{"a": "elon-musk", "b": "donald-trump", "verdict": "keep"}
+{"a": "elon-musk", "b": "joe-rogan", "verdict": "change", "kind": "source", "set": {"start": 2023, "end": 2023, "place": "Place not recorded", "source": "a6ra-musk-rogan", "locator": "Second paragraph", "explain": "Musk brought a new Tesla truck to Rogan's podcast, and Rogan tested it with a bow and arrow before they talked.", "terms": ["Elon Musk stopped by the JRE podcast", "brought a Cybertruck with him"]}, "why": "The 2018 report dwells on drink and drugs, in its address as well as its text. Musk's 2023 visit is reported neutrally and shows more clearly that they were in one place."}
+{"a": "neil-degrasse-tyson", "b": "joe-rogan", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded"}, "why": "The page names no place, and the stored text describes an occasion. The rest holds: they sat down together after the podcast, with a photograph dated 2013."}
+{"a": "mark-zuckerberg", "b": "barack-obama", "verdict": "keep"}
+{"a": "mark-zuckerberg", "b": "jensen-huang", "verdict": "change", "kind": "place", "set": {"place": "SIGGRAPH 2024 conference", "explain": "They talked in front of an audience at a graphics conference and ended by swapping jackets."}, "why": "The cited page names the conference but not Denver, and does not mention a stage."}
+{"a": "mark-zuckerberg", "b": "yuval-noah-harari", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded"}, "why": "No page I could open says where it was filmed. Facebook says Zuckerberg 'sat down with' Harari, and Gizmodo describes the video as two men in an office, so one room is very likely. Near-certain stays."}
+{"a": "wangari-maathai", "b": "barack-obama", "verdict": "keep"}
+{"a": "bill-nye", "b": "barack-obama", "verdict": "keep"}
+{"a": "neil-degrasse-tyson", "b": "barack-obama", "verdict": "keep"}
+{"a": "bill-nye", "b": "neil-degrasse-tyson", "verdict": "change", "kind": "overstated", "set": {"explain": "Tyson and Nye helped to present a White House student film festival and were led in together to meet Obama."}, "why": "The source has both as presenters at the festival and escorted together to the Blue Room, but does not say they travelled there together."}
+{"a": "neil-degrasse-tyson", "b": "richard-dawkins", "verdict": "keep"}
+{"a": "neil-degrasse-tyson", "b": "brian-cox-physicist", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded"}, "why": "The page names no place. Tyson's remark that they do not usually manage it in person, and normally use Zoom, supports a face-to-face recording."}
+{"a": "anthony-fauci", "b": "barack-obama", "verdict": "change", "kind": "source", "set": {"source": "a6ra-fauci-tour", "locator": "Photo caption, 2 December 2014", "explain": "Fauci toured a vaccine research laboratory with Obama during the Ebola outbreak.", "terms": ["Dr. Anthony Fauci", "tour a lab at the Vaccine Research Center"]}, "why": "The speech thanks a list of people from the podium and does not say Fauci joined the tour. The official photo caption puts the two in the laboratory together."}
+{"a": "trevor-noah", "b": "barack-obama", "verdict": "keep"}
+{"a": "john-oliver", "b": "dalai-lama-14", "verdict": "keep"}
+{"a": "john-oliver", "b": "edward-snowden", "verdict": "keep"}

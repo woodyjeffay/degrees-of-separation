@@ -1,0 +1,47 @@
+{"a": "anderson-cooper", "b": "barack-obama", "verdict": "keep"}
+{"a": "christiane-amanpour", "b": "barack-obama", "verdict": "keep"}
+{"a": "larry-king", "b": "barack-obama", "verdict": "keep"}
+{"a": "barbara-walters", "b": "oprah-winfrey", "verdict": "change", "kind": "place", "set": {"place": "Taping of The View"}, "why": "The page does not name a city; it places the visit at the taping of The View."}
+{"a": "barbara-walters", "b": "hillary-clinton", "verdict": "change", "kind": "place", "set": {"place": "Taping of The View"}, "why": "The page does not name a city; it places the visit at the taping of The View."}
+{"a": "barbara-walters", "b": "anwar-sadat", "verdict": "change", "kind": "source", "set": {"source": "a6rb-walters-begin-center", "locator": "Start of the joint interview, 20 November 1977", "place": "Knesset, Jerusalem", "grade": "documented", "explain": "Walters interviewed Sadat and Begin together inside the Knesset, just after both had addressed it.", "terms": ["Interview between Begin, Barbara Walters and President Sadat", "We are in the Knesset itself"]}, "why": "The PBS transcript is garbled. This transcript of the interview has all three speaking to each other in the Knesset."}
+{"a": "barbara-walters", "b": "menachem-begin", "verdict": "change", "kind": "source", "set": {"source": "a6rb-walters-begin-center", "locator": "Start of the joint interview, 20 November 1977", "place": "Knesset, Jerusalem", "grade": "documented", "explain": "Begin sat with Sadat in the Knesset as Walters put questions to them both in their first joint interview.", "terms": ["Interview between Begin, Barbara Walters and President Sadat", "We are in the Knesset itself"]}, "why": "The PBS transcript is garbled. This transcript of the interview has all three speaking to each other in the Knesset."}
+{"a": "jane-goodall", "b": "joe-biden", "verdict": "keep"}
+{"a": "anna-wintour", "b": "joe-biden", "verdict": "keep"}
+{"a": "sonia-sotomayor", "b": "joe-biden", "verdict": "keep"}
+{"a": "sonia-sotomayor", "b": "ruth-bader-ginsburg", "verdict": "change", "kind": "source", "set": {"source": "a6rb-ginsburg-sotomayor", "locator": "Report of the panel discussion", "start": 2016, "end": 2016, "place": "Panel discussion, Washington", "grade": "documented", "explain": "The two justices shared a panel about the Supreme Court's food and dining customs.", "terms": ["panel discussion between Supreme Court justices Ruth Bader Ginsburg and Sonia Sotomayor", "according to Sotomayor and Ginsburg"]}, "why": "The old source was only a group photograph. This report describes a discussion between the two."}
+{"a": "ruth-bader-ginsburg", "b": "jimmy-carter", "verdict": "keep"}
+{"a": "tim-berners-lee", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "tim-berners-lee", "b": "kofi-annan", "verdict": "keep"}
+{"a": "vint-cerf", "b": "george-w-bush", "verdict": "keep"}
+{"a": "salman-rushdie", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "margaret-atwood", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "chris-hadfield", "b": "charles-iii", "verdict": "keep"}
+{"a": "muhammad-yunus", "b": "charles-iii", "verdict": "keep"}
+{"a": "kazuo-ishiguro", "b": "charles-iii", "verdict": "keep"}
+{"a": "stephen-hawking", "b": "nelson-mandela", "verdict": "keep"}
+{"a": "stephen-hawking", "b": "kip-thorne", "verdict": "keep"}
+{"a": "stephen-hawking", "b": "peter-higgs", "verdict": "keep"}
+{"a": "stephen-hawking", "b": "roger-penrose", "verdict": "change", "kind": "source", "set": {"source": "a6rb-hawking-memoir", "locator": "Sections on singularities and The Large Scale Structure of Space-Time", "place": "Place not recorded", "explain": "Discussions with Penrose helped inspire Hawking's theorem about the area of black holes, and they wrote a joint paper published in 1970.", "terms": ["black hole area theorem", "inspired by earlier discussions with Penrose"]}, "why": "The old source showed only a joint paper. This memoir, co-written by Penrose, records discussions between them, though not where or whether in person, so it stays near-certain. No place is given."}
+{"a": "chimamanda-ngozi-adichie", "b": "michelle-obama", "verdict": "keep"}
+{"a": "chimamanda-ngozi-adichie", "b": "angela-merkel", "verdict": "keep"}
+{"a": "chimamanda-ngozi-adichie", "b": "zadie-smith", "verdict": "keep"}
+{"a": "stephen-king", "b": "george-r-r-martin", "verdict": "keep"}
+{"a": "mary-beard", "b": "hillary-clinton", "verdict": "keep"}
+{"a": "jurgen-habermas", "b": "emmanuel-macron", "verdict": "keep"}
+{"a": "jurgen-habermas", "b": "benedict-xvi", "verdict": "keep"}
+{"a": "steve-jobs", "b": "steve-wozniak", "verdict": "change", "kind": "source", "set": {"source": "a6rb-fernandez-yc", "locator": "Answer on how Jobs and Woz met", "start": 1968, "end": 1972, "circa": true, "place": "Street in Wozniak's neighbourhood", "explain": "Bill Fernandez, a school friend of Jobs, introduced the pair when they came across Wozniak washing his car.", "terms": ["Woz was out on the street washing his car", "I introduced them"]}, "why": "The museum caption says they met in a garage. The friend who introduced them says it was in the street. He puts it in his and Jobs's high school years, before a prank on the class of 1972."}
+{"a": "steve-jobs", "b": "bill-gates", "verdict": "change", "kind": "source", "set": {"source": "a6rb-jobs-gates-cbs", "locator": "Opening paragraphs", "terms": ["together on the same stage at the same time", "Carlsbad, California"]}, "why": "Replaces a fan site with a news report from the day after."}
+{"a": "steve-jobs", "b": "tim-cook", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded", "explain": "Cook flew overnight to meet Jobs on a Saturday, and wanted to join Apple within five minutes.", "terms": ["took a redeye to meet Jobs on a Saturday", "five minutes into the conversation"]}, "why": "The place field held an event, and the page names no place. The new terms show they met in person."}
+{"a": "tim-cook", "b": "angela-merkel", "verdict": "keep"}
+{"a": "tim-cook", "b": "donald-trump", "verdict": "keep"}
+{"a": "linus-torvalds", "b": "bill-gates", "verdict": "keep"}
+{"a": "warren-buffett", "b": "bill-gates", "verdict": "change", "kind": "source", "set": {"source": "a6rb-buffett-gates-das", "locator": "Opening paragraphs", "place": "Hood Canal, Washington State", "explain": "Gates's mother talked him into a July 4 holiday where Buffett was a guest, and the two men took to each other at once.", "terms": ["spend the July 4 holiday at Hood Canal", "the two men hit it off immediately"]}, "why": "The place field held a date, and the old page named no place. This one gives the place and the summer of 1991."}
+{"a": "sam-altman", "b": "satya-nadella", "verdict": "keep"}
+{"a": "sam-altman", "b": "donald-trump", "verdict": "keep"}
+{"a": "sergey-brin", "b": "donald-trump", "verdict": "keep"}
+{"a": "larry-page", "b": "sergey-brin", "verdict": "keep"}
+{"a": "sundar-pichai", "b": "narendra-modi", "verdict": "keep"}
+{"a": "jeff-bezos", "b": "boris-johnson", "verdict": "keep"}
+{"a": "richard-branson", "b": "barack-obama", "verdict": "keep"}
+{"a": "martha-stewart", "b": "jimmy-fallon", "verdict": "change", "kind": "grade", "set": {"place": "The Tonight Show, New York", "grade": "documented", "locator": "Opening paragraphs and photo caption", "terms": ["when Stewart sat down with Jimmy Fallon on December 19", "Stewart told Fallon"]}, "why": "The page says she sat down with him before a studio audience, and captions a photo of the interview on the show."}
+{"a": "mrbeast", "b": "jimmy-fallon", "verdict": "keep"}
