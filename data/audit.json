@@ -622,6 +622,48 @@
      "b": "quincy-jones",
      "names": "Billie Holiday and Quincy Jones",
      "result": "right"
+    },
+    {
+     "a": "robert-falcon-scott",
+     "b": "ernest-shackleton",
+     "names": "Robert Falcon Scott and Ernest Shackleton",
+     "result": "right"
+    },
+    {
+     "a": "h-g-wells",
+     "b": "henry-james",
+     "names": "H. G. Wells and Henry James",
+     "result": "right"
+    },
+    {
+     "a": "edward-said",
+     "b": "daniel-barenboim",
+     "names": "Edward Said and Daniel Barenboim",
+     "result": "right"
+    },
+    {
+     "a": "theodore-roosevelt-jr",
+     "b": "theodore-roosevelt",
+     "names": "Theodore Roosevelt Jr. and Theodore Roosevelt",
+     "result": "right"
+    },
+    {
+     "a": "peter-jackson",
+     "b": "paul-mccartney",
+     "names": "Peter Jackson and Paul McCartney",
+     "result": "right"
+    },
+    {
+     "a": "shah-rukh-khan",
+     "b": "deepika-padukone",
+     "names": "Shah Rukh Khan and Deepika Padukone",
+     "result": "right"
+    },
+    {
+     "a": "arthur-conan-doyle",
+     "b": "oscar-wilde",
+     "names": "Arthur Conan Doyle and Oscar Wilde",
+     "result": "right"
     }
    ]
   }

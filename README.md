@@ -4,7 +4,7 @@ Choose two well-known people, living or dead, and see the shortest chain of peop
 
 **Live site: https://in-the-same-room.vercel.app**
 
-968 people, 1,322 meetings, 752 sources. The longest showcase chain runs from Elizabeth II to Cleopatra: 87 meetings, none disputed.
+2,288 people, 3,083 meetings, 2,200 sources. 445 of the people are living. The longest showcase chain runs from Elizabeth II to Cleopatra: 87 meetings, none disputed.
 
 ## The rule
 
@@ -20,27 +20,49 @@ For living people, a video call, a part in the same film or a place in the same 
 
 The fewest links always wins. The grade only decides between chains of equal length.
 
+## Who is in it
+
+The first 968 people had all died, and were chosen as good bridges between places and centuries. The 1,320 added later were drawn from Wikipedia's lists of vital articles and its most-read biographies, then balanced by region, period and field, plus a few people needed as bridges. Being famous was not enough: anyone without a meeting we could prove was left out.
+
+Living people appear only through public or professional meetings, or ones they have described themselves. No one under 18 is included except The Rizzler, and only for a television appearance.
+
+Wikipedia suggested people. It is never used as evidence that two people met.
+
 ## How links are made and checked
 
 1. **Research.** AI agents, each covering a region and period, looked for meetings. The rule: open the source and read the passage first, then write the link in your own words. See [docs/RESEARCH.md](docs/RESEARCH.md).
 2. **Automatic checks.** `src/lib/validate.ts` rejects meetings outside either person's life, impossible lifespans, a year 0, missing fields, and Wikipedia or Wikidata used as a source. An early source written more than 150 years after the event must be graded disputed. Life dates are compared with Wikidata, and so is whether someone is still alive. Fan sites and gossip sites are refused as sources.
-3. **Citation check.** `npm run verify` reopens every cited page and looks for the stored search terms close together. This shows that the passage exists, not that it is true. Three links cite recent books by their publisher or library page, which does not show the text, so this step skips them.
+3. **Citation check.** `npm run verify` reopens every cited page and looks for the stored search terms close together. This shows that the passage exists, not that it is true. Four links cite books by their publisher or library page, which does not show the text, so this step skips them.
 4. **Disproof pass.** A second agent, which had not written the link, reopened the source and tried to break the claim. See [docs/REVIEW.md](docs/REVIEW.md). Every verdict is in `data/reviews/`.
-5. **Audit.** 50 links were drawn at random after all of that and read against their sources one by one. Every result is in `data/audit.json`.
+5. **Audit.** Links were then drawn at random and read against their sources one by one: 50 from the first set of people, and 50 from those added later. Every result is in `data/audit.json`.
 
-The disproof pass covered 1,335 links. It kept 1,022 as written, corrected 300 and removed 13. The commonest problems were a weak source, a detail the source does not give, and too high a grade.
+The disproof pass covered every link. It kept 2,152 as written, corrected 931 and removed 24. The commonest problems were a weak source, a detail the source does not give, and too high a grade.
 
 ### Audit result
 
-**2 of 50 links had a fault (4%).** Both were dates given too loosely, and both are corrected. In all 50, the source supported the meeting. The same fault was then looked for in every link with a long date range, and two more were corrected.
+**3 of 100 links had a fault (3%).** In all 100, the source supported the meeting.
 
-The sample was drawn with seed 20261223, in proportion to size: 48 from the main set and 2 from the links added last. To draw it again: `node scripts/sample.ts 48 20261223 --not 16,17,18` and `node scripts/sample.ts 2 20261223 --only 16,17,18`.
+| Round | Sample | Faults | What was wrong | What was done about it |
+| --- | --- | --- | --- | --- |
+| First 1,322 links | 50 | 2 | Dates given too loosely | Every link with a long date range was checked, and two more were corrected |
+| Links added later | 50 | 1 | A place that was right but not in the source | Every new link was searched for the same fault. 53 were read again, and 24 were corrected |
+
+The samples and results are in `data/audit.json`. The second can be drawn again until the links change:
+
+```
+node scripts/sample.ts 43 20261224 --only a0,a1,a2,a3,a4,a5,a6,b1,b2,b4,b5,b6,b7,b8,b9,c1,c2,c3
+node scripts/sample.ts 7 20261224 --only a7,b3,c4,d1,d2
+```
+
+The first can no longer be drawn again, because links have been corrected and removed since.
+
+During the second round, a few sources turned out to have a description in place of their real title. All 1,411 new sources in hand at that point were compared with their pages, and about 60 titles were corrected. Later batches had the same check.
 
 No historian has reviewed this data. The audit was done by AI too, so treat the error rate as an estimate.
 
 ## Where the long chain is weakest
 
-Elizabeth II to Cleopatra has 28 meetings with no known way round them. `npm run chain -- elizabeth-ii cleopatra` marks them with `!`.
+Elizabeth II to Cleopatra has 26 meetings with no known way round them. `npm run chain -- elizabeth-ii cleopatra` marks them with `!`.
 
 The early Middle Ages were expected to break the chain, but Bede and the Frankish sources carry it. The thin place is the **third century**. The only undisputed way across leaves Rome: Shapur I of Persia captured the emperor Valerian in 260, and Shapur's great-grandson Hormizd fled to the Roman court. The three father-and-son steps between them are near certain, because no early source describes them together.
 

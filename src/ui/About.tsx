@@ -9,9 +9,10 @@ const graph = buildGraph(links)
 const longest = shortestPath(graph, DEFAULT.from, DEFAULT.to)
 const needed = longest ? cutLinks(graph, longest).sort((a, b) => a.start - b.start) : []
 const name = (id: string) => personById.get(id)!.name
-const faults = audit.links.filter(l => l.result !== 'right')
+const audited = audit.rounds.flatMap(r => r.links)
+const faults = audited.filter(l => l.result !== 'right')
 const unfounded = faults.filter(l => l.result === 'wrong')
-const percent = (n: number) => `${Math.round((n / audit.links.length) * 100)}%`
+const percent = (n: number) => `${Math.round((n / audited.length) * 100)}%`
 
 export function About() {
   return (
@@ -33,15 +34,15 @@ export function About() {
       <section id="checked">
         <h2>How it was checked</h2>
         <p>The {links.length.toLocaleString('en')} meetings between {people.length.toLocaleString('en')} people were gathered and checked by AI agents, not by historians. Every meeting had to be found in a passage of a named source. A second agent then reopened that source and tried to prove the meeting wrong. Dates that cannot be true, such as a meeting before someone’s birth, are rejected automatically.</p>
-        <p>Last, {audit.links.length} meetings were drawn at random and read against their sources once more, also by AI. <strong>{faults.length} of the {audit.links.length} had a fault ({percent(faults.length)})</strong>. {unfounded.length === 0
-          ? 'In each case a detail such as the date was wrong, but the source did support the meeting.'
-          : `In ${unfounded.length} of those, the source did not support the meeting at all. In the rest, a detail such as the date was wrong.`} We corrected what we found, so expect a similar share of faults among the meetings we did not sample.</p>
+        <p>Last, {audited.length} meetings were drawn at random and read against their sources once more, also by AI: {audit.rounds.map(r => `${r.links.length} ${r.of}`).join(' and ')}. <strong>{faults.length} of the {audited.length} had a fault ({percent(faults.length)})</strong>. {unfounded.length === 0
+          ? 'In each case a detail such as the date or place was wrong or unsupported, but the source did support the meeting.'
+          : `In ${unfounded.length} of those, the source did not support the meeting at all. In the rest, a detail such as the date or place was.`} We corrected what we found, so expect a similar share of faults among the meetings we did not sample.</p>
         <details>
-          <summary>See all {audit.links.length} audited meetings</summary>
+          <summary>See all {audited.length} audited meetings</summary>
           <table>
             <thead><tr><th>Meeting</th><th>Result</th></tr></thead>
             <tbody>
-              {audit.links.map(l => (
+              {audited.map(l => (
                 <tr key={l.a + l.b}><td>{l.names}</td><td>{l.result === 'right' ? 'Right' : l.note}</td></tr>
               ))}
             </tbody>
