@@ -5,7 +5,7 @@
 {"a": "booker-t-washington", "b": "theodore-roosevelt", "verdict": "keep"}
 {"a": "buffalo-bill", "b": "queen-victoria", "verdict": "keep"}
 {"a": "annie-oakley", "b": "queen-victoria", "verdict": "keep"}
-{"a": "annie-oakley", "b": "sitting-bull", "verdict": "change", "kind": "overstated", "set": {"explain": "Sitting Bull adopted Oakley as a daughter in a hotel ceremony in Saint Paul and gave her a gold nugget.", "terms": ["The ceremony took place in the hotel", "gave to the girl a golden nugget"]}, "why": "The photographs went back and forth by messenger, and he shouted the name from a theatre seat. The adoption ceremony a page later is the actual meeting."}
+{"a": "annie-oakley", "b": "sitting-bull", "verdict": "change", "kind": "overstated", "set": {"explain": "Sitting Bull adopted Oakley as a daughter in a hotel ceremony in Saint Paul and gave her a gold nugget.", "terms": ["The ceremony took place in the hotel", "gave to the girl a golden nugget"], "start": 1884, "end": 1884, "circa": true}, "why": "The photographs went back and forth by messenger, and he shouted the name from a theatre seat. The adoption ceremony a page later is the actual meeting."}
 {"a": "buffalo-bill", "b": "annie-oakley", "verdict": "keep"}
 {"a": "buffalo-bill", "b": "sitting-bull", "verdict": "keep"}
 {"a": "annie-oakley", "b": "edward-vii", "verdict": "keep"}
@@ -27,7 +27,7 @@
 {"a": "omai", "b": "james-cook", "verdict": "keep"}
 {"a": "tupaia", "b": "james-cook", "verdict": "keep"}
 {"a": "tupaia", "b": "joseph-banks", "verdict": "keep"}
-{"a": "bennelong", "b": "arthur-phillip", "verdict": "keep"}
+{"a": "bennelong", "b": "arthur-phillip", "verdict": "change", "set": {"start": 1790, "end": 1790}, "kind": "audit", "why": "Corrected during the final audit."}
 {"a": "bennelong", "b": "john-hunter", "verdict": "keep"}
 {"a": "john-hunter", "b": "matthew-flinders", "verdict": "keep"}
 {"a": "matthew-flinders", "b": "joseph-banks", "verdict": "keep"}

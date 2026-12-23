@@ -95,7 +95,7 @@ export function App() {
                   {path.links.length === 1 ? 'No go-between needed.' : `${plural(path.people.length - 2, 'person stands', 'people stand')} between them. Together, these lives span ${years.toLocaleString('en')} years.`}
                 </p>
                 <Cascade path={path} onPick={jump} />
-                <p className="key"><span className="k life">A life</span> <span className="k join">The year they met</span></p>
+                <p className="key"><span className="k life">A life</span> <span className="k join">When they met</span></p>
                 <Chain path={path} cuts={cuts} />
               </>
             ) : <NoChain q={q} go={go} />}

@@ -60,8 +60,8 @@
 {"a": "jose-san-martin", "b": "simon-bolivar", "verdict": "keep"}
 {"a": "toussaint-louverture", "b": "isaac-louverture", "verdict": "keep"}
 {"a": "isaac-louverture", "b": "napoleon", "verdict": "keep"}
-{"a": "abraham-lincoln", "b": "frederick-douglass", "verdict": "keep"}
-{"a": "frederick-douglass", "b": "john-brown", "verdict": "keep"}
+{"a": "abraham-lincoln", "b": "frederick-douglass", "verdict": "change", "set": {"start": 1865, "end": 1865}, "kind": "audit", "why": "Corrected during the final audit."}
+{"a": "frederick-douglass", "b": "john-brown", "verdict": "change", "set": {"start": 1847, "end": 1847}, "kind": "audit", "why": "Corrected during the final audit."}
 {"a": "frederick-douglass", "b": "harriet-beecher-stowe", "verdict": "keep"}
 {"a": "harriet-tubman", "b": "john-brown", "verdict": "keep"}
 {"a": "harriet-tubman", "b": "wendell-phillips", "verdict": "keep"}
