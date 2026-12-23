@@ -7,3 +7,4 @@ dist
 BLOCKERS.md
 *.log
 src/generated
+.claude

@@ -71,7 +71,13 @@ node scripts/sample.ts 50 SEED                  # draw the audit sample again
 
 ## Sources
 
-SOURCES
+Mostly free editions of the original texts, plus older scholarly reference works. The main hosts:
+
+- [Internet Archive](https://archive.org) and [Project Gutenberg](https://www.gutenberg.org): diaries, memoirs, letters, chronicles and biographies
+- [Wikisource](https://en.wikisource.org): Dictionary of National Biography, Encyclopædia Britannica (1911), Catholic Encyclopedia
+- [Fordham Sourcebooks](https://sourcebooks.fordham.edu), [New Advent](https://www.newadvent.org), [tertullian.org](https://www.tertullian.org), [LacusCurtius](https://penelope.uchicago.edu/Thayer/E/), [ToposText](https://topostext.org): ancient and medieval texts
+- [US Office of the Historian](https://history.state.gov), [American Presidency Project](https://www.presidency.ucsb.edu), [King Institute](https://kinginstitute.stanford.edu): 20th-century records
+- [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu) and other scholarly sites
 
 Every link names its own source and links to the page. Text from sources is not copied here: explanations are our own, and `terms` hold only a few words each.
 Sites that refuse automated reading were not used.
