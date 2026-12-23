@@ -4,7 +4,7 @@ Choose two well-known people, living or dead, and see the shortest chain of peop
 
 **Live site: https://degreesofseparation.vercel.app**
 
-2,288 people, 3,083 meetings, 2,200 sources. 445 of the people are living. The longest showcase chain runs from Elizabeth II to Cleopatra: 87 meetings, none disputed.
+2,288 people, 3,360 meetings, 2,357 sources. 445 of the people are living. The longest showcase chain runs from Cleopatra to Elizabeth II: 78 meetings, none disputed.
 
 ## The rule
 
@@ -36,7 +36,7 @@ Wikipedia suggested people. It counts as evidence only for close ties, such as s
 4. **Disproof pass.** A second agent, which had not written the link, reopened the source and tried to break the claim. See [docs/REVIEW.md](docs/REVIEW.md). Every verdict is in `data/reviews/`.
 5. **Audit.** Links were then drawn at random and read against their sources one by one: 50 from the first set of people, and 50 from those added later. Every result is in `data/audit.json`.
 
-The disproof pass covered every link. It kept 2,152 as written, corrected 931 and removed 24. The commonest problems were a weak source, a detail the source does not give, and too high a grade.
+The disproof pass covered every link. It kept 2,377 as written, corrected 983 and removed 30. The commonest problems were a weak source, a detail the source does not give, and too high a grade.
 
 ### Audit result
 
@@ -46,6 +46,8 @@ The disproof pass covered every link. It kept 2,152 as written, corrected 931 an
 | --- | --- | --- | --- | --- |
 | First 1,322 links | 50 | 2 | Dates given too loosely | Every link with a long date range was checked, and two more were corrected |
 | Links added later | 50 | 1 | A place that was right but not in the source | Every new link was searched for the same fault. 53 were read again, and 24 were corrected |
+
+The 277 links between relatives, spouses, teachers and pupils came after both rounds, so they have been through the disproof pass but not a random audit.
 
 The samples and results are in `data/audit.json`. The second can be drawn again until the links change:
 
@@ -62,7 +64,7 @@ No historian has reviewed this data. The audit was done by AI too, so treat the 
 
 ## Where the long chain is weakest
 
-Elizabeth II to Cleopatra has 26 meetings with no known way round them. `npm run chain -- elizabeth-ii cleopatra` marks them with `!`.
+Cleopatra to Elizabeth II has 19 meetings with no known way round them. `npm run chain -- elizabeth-ii cleopatra` marks them with `!`.
 
 The early Middle Ages were expected to break the chain, but Bede and the Frankish sources carry it. The thin place is the **third century**. The only undisputed way across leaves Rome: Shapur I of Persia captured the emperor Valerian in 260, and Shapur's great-grandson Hormizd fled to the Roman court. The three father-and-son steps between them are near certain, because no early source describes them together.
 
