@@ -2,7 +2,11 @@ import type { Link, Person } from './types.ts'
 
 export const year = (y: number) => (y < 0 ? `${-y} BC` : `${y}`)
 
+/** The death year, or this year for someone still alive. */
+export const lastYear = (p: Person) => p.died ?? new Date().getFullYear()
+
 export function lifespan(p: Person): string {
+  if (p.died === undefined) return `born ${p.bornCirca ? 'about ' : ''}${year(p.born)}`
   const b = (p.bornCirca ? 'c. ' : '') + (p.born < 0 && p.died < 0 && !p.diedCirca ? -p.born : year(p.born))
   const d = (p.diedCirca ? 'c. ' : '') + (p.born < 0 && p.died > 0 ? `AD ${p.died}` : year(p.died))
   return `${b}–${d}`

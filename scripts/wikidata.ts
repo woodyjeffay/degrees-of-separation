@@ -59,8 +59,9 @@ for (const p of people) {
   if (!w) { console.log(`NO MATCH  ${p.id}: no Wikidata item for "${p.wiki}"`); continue }
   if (!w.human) console.log(`NOT HUMAN ${p.id}: ${w.qid}`)
   const far = (ys: number[], y: number, slack: number) => ys.length && !ys.some(x => Math.abs(x - y) <= slack)
-  if (!w.died.length) console.log(`NO DEATH  ${p.id}: Wikidata has no death date`)
+  if (p.living && w.died.length) console.log(`HAS DIED  ${p.id}: Wikidata ${w.died}`)
+  if (!p.living && !w.died.length) console.log(`NO DEATH  ${p.id}: Wikidata has no death date`)
   if (far(w.born, p.born, p.bornCirca ? 12 : 1)) console.log(`BIRTH     ${p.id}: ours ${p.born}, Wikidata ${w.born}`)
-  if (far(w.died, p.died, p.diedCirca ? 12 : 1)) console.log(`DEATH     ${p.id}: ours ${p.died}, Wikidata ${w.died}`)
+  if (!p.living && far(w.died, p.died, p.diedCirca ? 12 : 1)) console.log(`DEATH     ${p.id}: ours ${p.died}, Wikidata ${w.died}`)
 }
 console.log(`${people.length} people checked`)

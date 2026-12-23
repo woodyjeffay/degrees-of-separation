@@ -9,6 +9,7 @@ describe('dates in words', () => {
   it('formats lives', () => {
     expect(lifespan(P({ born: -70, died: -30 }))).toBe('70–30 BC')
     expect(lifespan(P({ born: -63, died: 14 }))).toBe('63 BC–AD 14')
+    expect(lifespan(P({ born: 1961, died: undefined, living: true }))).toBe('born 1961')
     expect(lifespan(P({ born: 742, bornCirca: true, died: 814 }))).toBe('c. 742–814')
   })
   it('formats meetings', () => {

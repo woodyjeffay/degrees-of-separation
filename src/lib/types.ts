@@ -9,8 +9,9 @@ export interface Person {
   qid: string
   /** Earliest plausible birth year. */
   born: number
-  /** Latest plausible death year. */
-  died: number
+  /** Latest plausible death year. Absent only for people marked as living. */
+  died?: number
+  living?: true
   bornCirca?: boolean
   diedCirca?: boolean
   region: string
@@ -21,7 +22,7 @@ export interface Source {
   id: string
   title: string
   author: string
-  /** primary: written by a participant or an early historian. scholarly: modern reference work or history. */
+  /** primary: written by a participant, a reporter at the time or an early historian. scholarly: later reference work, history or biography. */
   kind: 'primary' | 'scholarly'
   /** Year the text was finished. */
   written: number

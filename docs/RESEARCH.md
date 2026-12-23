@@ -26,6 +26,19 @@ Do not use the Historia Augusta. Be wary of famous anecdotes: many celebrated me
 4. Record it only if the passage itself supports presence and interaction. If you cannot find such a passage, drop the link. **Never write from memory. Never invent a citation.**
 5. Write one plain sentence, in your own words, that says what happened. Do not copy the source's phrasing.
 
+## Living and recent people
+
+Everything above applies, and these rules too:
+
+- **In the same room.** A video call, a remote interview or a phone-in is not a meeting. Being in the same film, team, party or awards show is not one either, unless the source shows the two of them together: a scene they shot together, an on-stage handover, a match they played, a conversation.
+- **Interviews count** when the host and guest were face to face. A chat show, a panel show or a podcast recorded together is good evidence.
+- **Only public or professional meetings**, or ones a participant has described publicly. No rumours, no romances the pair have not confirmed, nothing about health, and nothing whose point is an accusation or a crime. If a link would embarrass someone by association, leave it out.
+- **Children.** Add nobody under 18 who is not already on your list. For a child on the list, use only their public professional appearances. Never mention home, school, family or location beyond the show or event.
+- **Good sources**: the participant's own interview, a broadcaster or newspaper report, an official record (White House, royal, parliamentary or UN archives, a prize or sports body), a museum or oral history archive.
+- **Not sources**: Wikipedia, fan wikis, IMDb, Know Your Meme, gossip sites, tabloids, content farms, AI-written pages, or social media posts by third parties.
+- A news report from the time is `primary`. A later profile, history or biography is `scholarly`. `written` is the year it was published.
+- `role` describes what they are known for, neutrally.
+
 ## Files
 
 Only edit files that start with your own cluster prefix. One JSON object per line.
@@ -35,7 +48,7 @@ Only edit files that start with your own cluster prefix. One JSON object per lin
 
 - `wiki` is the exact English Wikipedia title, used only to cross-check dates.
 - BC years are negative. Add `"bornCirca":true` or `"diedCirca":true` for estimates, and choose the earliest plausible birth and latest plausible death.
-- Everyone must have died.
+- For someone still alive, leave out `died` and add `"living":true`. Check that they are still alive: news moves faster than memory.
 - `region` is one of: Europe, North Africa, Sub-Saharan Africa, West Asia, Central Asia, South Asia, Southeast Asia, East Asia, Oceania, North America, Latin America. Use where they mainly belonged.
 - `role` is a few plain words, in sentence case.
 - Reuse ids that already exist: `grep -h '"id"' data/people/*.jsonl`.
@@ -74,4 +87,6 @@ These open from the command line:
 - Fordham Sourcebooks, New Advent (Church Fathers), tertullian.org, Perseus, LacusCurtius (`http://penelope.uchicago.edu/Thayer/E/`, use http), Livius, ToposText, Attalus.
 - Dictionary of Canadian Biography (`http://www.biographi.ca/en/bio/…`), Australian Dictionary of Biography (`adb.anu.edu.au`), Jewish Encyclopedia, Stanford Encyclopedia of Philosophy, Silk Road Seattle (`depts.washington.edu/silkroad/texts/…`), Avalon Project, `history.state.gov`, Miller Center, nobelprize.org, presidential libraries.
 
-Some sites (Britannica, Iranica, Oxford DNB, Founders Online, Te Ara) refuse automated reading. Do not try to get round that. Use another source.
+For the 20th and 21st centuries, these also open: CBS News, PBS (`www.pbs.org`), TIME, The Independent, Evening Standard, Irish Times, Times of India, South China Morning Post, Straits Times, Korea Herald, Premium Times, Channels TV, VOA, RFE/RL, Los Angeles Times, Smithsonian Magazine, Chortle (UK comedy), Time Out, Interview Magazine, Grammy.com, Rock Hall, NBC Insider (`www.nbc.com/nbc-insider`), Television Academy interviews (`interviews.televisionacademy.com`), Academy of Achievement (`achievement.org`), Formula1.com, Goal, Sky Sports, WTA, MLB, NHL, and the archived White House sites (`obamawhitehouse.archives.gov`, `bidenwhitehouse.archives.gov`, `trumpwhitehouse.archives.gov`, `georgewbush-whitehouse.archives.gov`), `2009-2017.state.gov`, `en.kremlin.ru`, `www.royal.uk`, `www.un.org`, `www.gov.uk`.
+
+The evidence tool obeys each site's robots.txt. If it says `BLOCKED` or returns 403, that site does not want us (BBC, CNN, Guardian, New York Times, AP, NPR, Variety, Rolling Stone, Britannica, Iranica, Oxford DNB and others). Do not get round it with another tool, a mirror, a cache or an archive copy, and do not cite it from a search snippet. Use another source. The same goes for a page that itself bans AI tools.

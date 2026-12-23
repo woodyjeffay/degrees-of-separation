@@ -1,8 +1,11 @@
 import type { Link, Person, Source } from './types.ts'
+import { lastYear } from './format.ts'
 
 const GRADES = ['documented', 'near-certain', 'disputed']
 /** These can suggest a link but never prove one. Wikisource is allowed: it hosts the original texts. */
 const NOT_SOURCES = /(^|\.)(wikipedia|wikidata|dbpedia|fandom|geni|quora|reddit)\.(org|com)$/i
+/** Fan-written or gossip sites. Living people deserve the same standard of evidence, or a higher one. */
+const UNRELIABLE = /(^|\.)(imdb|famousbirthdays|whosdatedwho|tmz|dailymail|thesun|knowyourmeme|everipedia|ethnicelebs|thefamouspeople|nationalenquirer)\.(com|co\.uk|org)$/i
 const MAX_LIFESPAN = 115
 /** An early source written longer than this after the event only supports a disputed link. */
 export const MAX_SOURCE_GAP = 150
@@ -16,10 +19,12 @@ export function validatePerson(p: Person): string[] {
   if (!p.name || !p.role || !p.region) e.push(`${p.id}: missing name, role or region`)
   if (!/^Q\d+$/.test(p.qid ?? '')) e.push(`${p.id}: missing Wikidata id`)
   if (!isYear(p.born)) e.push(`${p.id}: missing birth year`)
-  if (!isYear(p.died) || p.died > thisYear) e.push(`${p.id}: must have died`)
+  if (p.living && p.died !== undefined) e.push(`${p.id}: marked living but has a death year`)
+  if (!p.living && (!isYear(p.died) || p.died > thisYear)) e.push(`${p.id}: must have died, or be marked living`)
+  const end = lastYear(p)
   if (p.born === 0 || p.died === 0) e.push(`${p.id}: there is no year 0`)
-  if (p.died < p.born) e.push(`${p.id}: died before being born`)
-  if (p.died - p.born > MAX_LIFESPAN) e.push(`${p.id}: lived over ${MAX_LIFESPAN} years`)
+  if (end < p.born) e.push(`${p.id}: died before being born`)
+  if (end - p.born > MAX_LIFESPAN) e.push(`${p.id}: lived over ${MAX_LIFESPAN} years`)
   return e
 }
 
@@ -36,7 +41,7 @@ function checkUrl(url: string, at: string): string[] {
   try {
     const { hostname, protocol } = new URL(url)
     if (!/^https?:$/.test(protocol)) return [`${at}: bad source url`]
-    if (NOT_SOURCES.test(hostname)) return [`${at}: ${hostname} cannot be a source`]
+    if (NOT_SOURCES.test(hostname) || UNRELIABLE.test(hostname)) return [`${at}: ${hostname} cannot be a source`]
     return []
   } catch { return [`${at}: bad source url`] }
 }
@@ -53,7 +58,7 @@ export function validateLink(l: Link, people: Map<string, Person>, sources: Map<
     const p = people.get(id)
     if (!p) { e.push(`${at}: unknown person ${id}`); continue }
     if (l.start < p.born) e.push(`${at}: happens before ${id} was born (${p.born})`)
-    if (l.end > p.died) e.push(`${at}: happens after ${id} died (${p.died})`)
+    if (l.end > lastYear(p)) e.push(p.living ? `${at}: is in the future` : `${at}: happens after ${id} died (${p.died})`)
   }
   if (!l.place?.trim()) e.push(`${at}: missing place`)
   if (!l.explain?.trim()) e.push(`${at}: missing explanation`)

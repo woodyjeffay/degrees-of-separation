@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef, useState } from 'react'
 import type { Path } from '../lib/graph.ts'
-import { lifespan, year } from '../lib/format.ts'
+import { lastYear, lifespan, year } from '../lib/format.ts'
 import { personById } from '../lib/data.ts'
 
 /** Every life drawn to scale on one time axis. A yellow join marks the year two neighbours met. */
@@ -26,7 +26,7 @@ export function Cascade({ path, onPick }: { path: Path; onPick: (index: number) 
   const tall = n * row > 600
   const head = tall ? 24 : 0
   const from = Math.min(...lives.map(p => p.born))
-  const to = Math.max(...lives.map(p => p.died))
+  const to = Math.max(...lives.map(lastYear))
   const x = (y: number) => ((y - from) / (to - from || 1)) * width
   const step = [10, 20, 25, 50, 100, 200, 250, 500].find(s => (s / (to - from)) * width >= 58) ?? 1000
   const ticks: number[] = []
@@ -46,7 +46,7 @@ export function Cascade({ path, onPick }: { path: Path; onPick: (index: number) 
             </g>
           ))}
           {lives.map((p, i) => {
-            const x0 = x(p.born), w = Math.max(2, x(p.died) - x0)
+            const x0 = x(p.born), w = Math.max(2, x(lastYear(p)) - x0)
             const label = place(p.name, x0, w, width, named ? 16 : 14)
             return (
               <g key={p.id} className="life" style={{ animationDelay: `${Math.min(i * 14, 700)}ms` }} onClick={() => onPick(i)}>

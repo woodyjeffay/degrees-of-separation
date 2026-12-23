@@ -15,7 +15,12 @@ Read docs/RESEARCH.md first for the rule and the grades. Then, for each link:
    - Is the source honestly described: right author, right date of writing, right locator? A late source must be `disputed`.
    - Does the explanation say anything the passage does not?
    - Is the grade right? If the passage gives only a relationship that makes contact hard to doubt, it is `near-certain`, not `documented`.
-3. Record a verdict, one JSON object per line, in `data/reviews/<prefix>.jsonl`. Every link needs one.
+3. For living and recent people, also ask:
+   - Were they **in the same room**, or on a video link, or only in the same film, team or event?
+   - Is it a proper source, or a fan site, a tabloid, a content farm or a joke?
+   - Is it public or professional, neutral, and fair to both people? Remove anything that is rumour or guilt by association. For a child, remove anything beyond a public professional appearance.
+   - Is a person marked `living` still alive?
+4. Record a verdict, one JSON object per line, in `data/reviews/<prefix>.jsonl`. Every link needs one.
 
 ```
 {"a":"x","b":"y","verdict":"keep"}

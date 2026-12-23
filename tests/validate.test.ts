@@ -64,6 +64,19 @@ describe('evidence checks', () => {
 
 describe('people', () => {
   it('rejects anyone without a death year', () => expect(validatePerson({ ...P('x', 1900, 1980), died: undefined as never }).join()).toMatch(/must have died/))
+  it('accepts a living person only when marked as living', () => {
+    const { died: _, ...alive } = P('x', 1961, 2000)
+    expect(validatePerson({ ...alive, living: true })).toEqual([])
+    expect(validatePerson({ ...P('x', 1961, 2000), living: true }).join()).toMatch(/living but has a death year/)
+    expect(validatePerson({ ...alive, born: 1850, living: true }).join()).toMatch(/lived over/)
+  })
+  it('rejects a meeting with a living person in the future', () => {
+    const { died: _, ...alive } = P('caesar', 1961, 2000)
+    const now = new Map([['caesar', { ...alive, living: true as const }], ['cleopatra', P('cleopatra', 1950, 2020)]])
+    expect(validateLink(L({ start: 2999, end: 2999 }), now).join()).toMatch(/in the future/)
+  })
+  it('rejects fan sites and gossip sites as sources', () =>
+    expect(validateSource({ id: 's', title: 'T', author: 'A', kind: 'primary', written: 2020, url: 'https://www.imdb.com/name/x' }).join()).toMatch(/cannot be a source/))
   it('rejects a death in the future', () => expect(validatePerson(P('x', 1900, 2999)).join()).toMatch(/must have died/))
   it('rejects impossible lifespans', () => {
     expect(validatePerson(P('x', 1900, 1850))).not.toEqual([])

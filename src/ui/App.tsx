@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { buildGraph, cutLinks, shortestPath } from '../lib/graph.ts'
 import { links, people, personById } from '../lib/data.ts'
-import { yearsBetween } from '../lib/format.ts'
+import { lastYear, yearsBetween } from '../lib/format.ts'
 import { PersonPicker } from './PersonPicker.tsx'
 import { Cascade } from './Cascade.tsx'
 import { Chain } from './Chain.tsx'
@@ -58,7 +58,7 @@ export function App() {
   let years = 0
   if (path) {
     const mids = path.people.map(id => personById.get(id)!)
-    years = yearsBetween(Math.min(...mids.map(p => p.born)), Math.max(...mids.map(p => p.died)))
+    years = yearsBetween(Math.min(...mids.map(p => p.born)), Math.max(...mids.map(lastYear)))
   }
 
   return (

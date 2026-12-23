@@ -19,8 +19,10 @@ describe('the published data', () => {
     }
     expect(links.filter(l => !['keep', 'change'].includes(verdicts.get(pair(l)) ?? '')).map(pair)).toEqual([])
   })
-  it('includes nobody who might be alive', () =>
-    expect(people.filter(p => !p.died || (p.born > 1900 && !wikidata[p.wiki]?.died.length)).map(p => p.id)).toEqual([]))
+  it('agrees with Wikidata on who is still alive', () => {
+    const dead = (p: (typeof people)[number]) => !!wikidata[p.wiki]?.died.length
+    expect(people.filter(p => (p.living ? dead(p) : p.born > 1900 && !dead(p))).map(p => p.id)).toEqual([])
+  })
   it('joins the 20th century to Cleopatra without disputed links', () => {
     const path = shortestPath(buildGraph(links), 'elizabeth-ii', 'cleopatra')
     expect(path).not.toBeNull()
