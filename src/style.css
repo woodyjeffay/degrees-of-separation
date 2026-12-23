@@ -72,11 +72,10 @@ h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); margin-top: clamp(1rem, 4v
 .life .bar { fill: var(--life); }
 .life text { font: 700 16px var(--sans); fill: var(--ink); }
 .life text.inside { fill: #fff; }
-.life text.small { font-size: 14px; }
 .life:hover .hit { fill: rgb(27 71 176 / 0.1); }
 .join { fill: var(--meet); pointer-events: none; }
 .join.disputed { fill: var(--doubt); }
-.life .bar, .join { animation: arrive 260ms ease-out backwards; animation-delay: inherit; }
+.cascade .bar, .cascade .join { animation: arrive 260ms ease-out backwards; animation-delay: inherit; }
 @keyframes arrive { from { opacity: 0; } }
 .key { display: flex; gap: 1.5rem; margin-top: 0.5rem; color: var(--soft); }
 .k::before { content: ''; display: inline-block; margin-right: 0.5rem; }
@@ -127,4 +126,4 @@ h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); margin-top: clamp(1rem, 4v
   .chain > li:not(.last)::after { left: 0.45rem; }
   .meeting { padding: 0.8rem 0.9rem 0.9rem; }
 }
-@media (prefers-reduced-motion: reduce) { .life .bar, .join { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .cascade .bar, .cascade .join { animation: none; } }

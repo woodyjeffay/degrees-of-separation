@@ -7,7 +7,10 @@ import { personById } from '../lib/data.ts'
 export function Cascade({ path, onPick }: { path: Path; onPick: (index: number) => void }) {
   const box = useRef<HTMLDivElement>(null)
   const [width, setWidth] = useState(0)
+  const [, fontsReady] = useState(false)
+  useLayoutEffect(() => { document.fonts?.ready.then(() => fontsReady(true)) }, [])
   useLayoutEffect(() => {
+    setWidth(box.current!.clientWidth)
     const ro = new ResizeObserver(([e]) => setWidth(Math.round(e.contentRect.width)))
     ro.observe(box.current!)
     return () => ro.disconnect()
@@ -44,13 +47,13 @@ export function Cascade({ path, onPick }: { path: Path; onPick: (index: number) 
           ))}
           {lives.map((p, i) => {
             const x0 = x(p.born), w = Math.max(2, x(p.died) - x0)
-            const label = place(p.name, x0, w, width)
+            const label = place(p.name, x0, w, width, named ? 16 : 14)
             return (
               <g key={p.id} className="life" style={{ animationDelay: `${Math.min(i * 14, 700)}ms` }} onClick={() => onPick(i)}>
                 <title>{`${p.name}, ${lifespan(p)}`}</title>
                 <rect className="hit" x={0} y={head + i * row} width={width} height={row} />
                 <rect className="bar" x={x0} y={head + i * row + (row - bar) / 2} width={w} height={bar} />
-                {showName(i) && <text className={[label.inside && 'inside', !named && 'small'].filter(Boolean).join(' ')} x={label.x} textAnchor={label.anchor} y={head + i * row + row / 2} dominantBaseline="central">{label.text}</text>}
+                {showName(i) && <text className={label.inside ? 'inside' : undefined} style={{ fontSize: label.size }} x={label.x} textAnchor={label.anchor} y={head + i * row + row / 2} dominantBaseline="central">{label.text}</text>}
               </g>
             )
           })}
@@ -66,19 +69,29 @@ export function Cascade({ path, onPick }: { path: Path; onPick: (index: number) 
   )
 }
 
-/** Put a name after its bar, or before it, or on it. Shorten it only if none of those fit. */
-function place(name: string, x0: number, w: number, width: number) {
-  const need = name.length * 7.6 + 10
+const pen = document.createElement('canvas').getContext('2d')
+function measure(text: string, size: number) {
+  if (!pen) return text.length * size * 0.5
+  pen.font = `700 ${size}px "Alegreya Sans", "Gill Sans", sans-serif`
+  return pen.measureText(text).width
+}
+
+interface Label { x: number; anchor: 'start' | 'end'; text: string; inside: boolean; size: number }
+
+/** Put a name after its bar, or before it, or on it. If none of those fit, use smaller type, then shorten it. */
+function place(name: string, x0: number, w: number, width: number, size: number): Label {
+  const need = measure(name, size) + 8
   const after = width - x0 - w
-  if (need <= after) return { x: x0 + w + 7, anchor: 'start' as const, text: name, inside: false }
-  if (need <= x0) return { x: x0 - 7, anchor: 'end' as const, text: name, inside: false }
-  if (need <= w) return { x: x0 + 8, anchor: 'start' as const, text: name, inside: true }
+  if (need <= after) return { x: x0 + w + 7, anchor: 'start', text: name, inside: false, size }
+  if (need <= x0) return { x: x0 - 7, anchor: 'end', text: name, inside: false, size }
+  if (need + 4 <= w) return { x: x0 + 6, anchor: 'start', text: name, inside: true, size }
+  if (size > 14) return place(name, x0, w, width, 14)
   const room = Math.max(after, x0)
   // Cut between words only: "Tiberius I…" would name a different emperor.
   const words = name.split(' ')
-  while (words.length > 1 && words.join(' ').length * 8 + 18 > room) words.pop()
+  while (words.length > 1 && measure(words.join(' ') + '…', size) + 8 > room) words.pop()
   const text = words.join(' ') + '…'
   return after >= x0
-    ? { x: x0 + w + 7, anchor: 'start' as const, text, inside: false }
-    : { x: x0 - 7, anchor: 'end' as const, text, inside: false }
+    ? { x: x0 + w + 7, anchor: 'start', text, inside: false, size }
+    : { x: x0 - 7, anchor: 'end', text, inside: false, size }
 }
