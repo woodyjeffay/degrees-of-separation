@@ -1,0 +1,48 @@
+{"a":"barack-obama","b":"tom-hanks","verdict":"keep"}
+{"a":"barack-obama","b":"robert-de-niro","verdict":"keep"}
+{"a":"barack-obama","b":"ellen-degeneres","verdict":"keep"}
+{"a":"barack-obama","b":"al-pacino","verdict":"keep"}
+{"a":"barack-obama","b":"mel-brooks","verdict":"change","kind":"terms","set":{"locator":"Reception remarks, December 2009, passage on Mel Brooks","explain":"President Obama received Mel Brooks at the White House as a Kennedy Center honoree and said he had been telling him about seeing Blazing Saddles as a boy.","terms":["I was telling him that I went to see Blazing Saddles","And he pointed out that"]},"why":"The stored term is only a roll-call of honourees. The same speech reports an exchange between the two."}
+{"a":"barack-obama","b":"david-letterman","verdict":"keep"}
+{"a":"barack-obama","b":"meryl-streep","verdict":"keep"}
+{"a":"barack-obama","b":"steven-spielberg","verdict":"keep"}
+{"a":"barack-obama","b":"leonardo-dicaprio","verdict":"keep"}
+{"a":"barack-obama","b":"george-lucas","verdict":"keep"}
+{"a":"barack-obama","b":"stephen-colbert","verdict":"keep"}
+{"a":"barack-obama","b":"jon-stewart","verdict":"change","kind":"place","set":{"locator":"Report on the interview of 21 July 2015; a White House photograph of the same date places it in New York (obamawhitehouse.archives.gov, \"President Obama talks with Jon Stewart between segments\")"},"why":"The CBS report gives no city. The White House photo caption supplies it."}
+{"a":"barack-obama","b":"jerry-seinfeld","verdict":"change","kind":"overstated","set":{"explain":"Jerry Seinfeld and President Obama rode in a 1963 Corvette and strolled the White House grounds, talking about money and world leaders, for Seinfeld's online show."},"why":"The page does not describe a slow drive round the grounds, or a talk over coffee."}
+{"a":"barack-obama","b":"george-clooney","verdict":"change","kind":"terms","set":{"locator":"Photo caption, 12 October 2010, and report","terms":["with actor George Clooney during a meeting outside the Oval Office","Oct. 12, 2010"]},"why":"The page now carries a 2012 date stamp, so the terms should include the dated caption."}
+{"a":"barack-obama","b":"jay-leno","verdict":"keep"}
+{"a":"barack-obama","b":"whoopi-goldberg","verdict":"change","kind":"place","set":{"place":"ABC Studios, New York","locator":"Transcript, 28 July 2010; a White House photograph names ABC Studios, New York (obamawhitehouse.archives.gov/node/24882)"},"why":"The transcript gives no city. The White House photo caption names the studio and pictures Goldberg with the president."}
+{"a":"joe-biden","b":"denzel-washington","verdict":"keep"}
+{"a":"joe-biden","b":"mark-hamill","verdict":"keep"}
+{"a":"michelle-obama","b":"julia-roberts","verdict":"change","kind":"overstated","set":{"explain":"Michelle Obama, accompanied by Julia Roberts, visited a school in southern Vietnam, where they listened to pupils talk about their studies.","terms":["accompanied by actresses Julia Roberts","listened to the students talk"]},"why":"The page does not say they sat down together. The report itself shows the joint visit better than the caption."}
+{"a":"ronald-reagan","b":"clint-eastwood","verdict":"keep"}
+{"a":"ronald-reagan","b":"sylvester-stallone","verdict":"keep"}
+{"a":"ronald-reagan","b":"steven-spielberg","verdict":"keep"}
+{"a":"ronald-reagan","b":"carol-burnett","verdict":"keep"}
+{"a":"ronald-reagan","b":"arnold-schwarzenegger","verdict":"change","kind":"source","set":{"source":"a3ra-reagan-c23742","place":"Dallas Convention Center","locator":"Roll record: personal reference and keywords","explain":"President Reagan met Arnold Schwarzenegger at a party after his convention speech in Dallas, in a set of photographs catalogued as handshakes.","terms":["President Reagan, Arnold Schwarzenegger","Shaking hands"]},"why":"Posing for a photograph is not enough under the rules. The library record for the same roll gives handshakes at a small party."}
+{"a":"elizabeth-ii","b":"julie-andrews","verdict":"keep"}
+{"a":"elizabeth-ii","b":"kate-winslet","verdict":"keep"}
+{"a":"elizabeth-ii","b":"angelina-jolie","verdict":"keep"}
+{"a":"charles-iii","b":"christopher-nolan","verdict":"keep"}
+{"a":"gorbachev","b":"werner-herzog","verdict":"change","kind":"place","set":{"source":"a3ra-rte-gorbachev","place":"Gorbachev's foundation, Russia","locator":"Opening paragraphs and photo caption; The Nation, 24 May 2019, dates the talks to 2017 and 2018","explain":"Werner Herzog met Mikhail Gorbachev three times and interviewed him face to face for a film portrait, bringing him sugar-free chocolates.","terms":["Seated face to face with Herzog","met Mikhail Gorbachev on three occasions"]},"why":"No Film School gives neither place nor date. RTÉ gives the setting and The Nation (thenation.com/?p=313812) the years."}
+{"a":"wim-wenders","b":"werner-herzog","verdict":"keep"}
+{"a":"nelson-mandela","b":"morgan-freeman","verdict":"keep"}
+{"a":"nelson-mandela","b":"spike-lee","verdict":"keep"}
+{"a":"dalai-lama-14","b":"martin-scorsese","verdict":"keep"}
+{"a":"shah-rukh-khan","b":"jackie-chan","verdict":"keep"}
+{"a":"charlie-chaplin","b":"sophia-loren","verdict":"change","kind":"place","set":{"place":"Pinewood Studios, England","locator":"Passage on A Countess from Hong Kong; LIFE photographs on Google Arts & Culture show each of them on the set at Pinewood in February 1966"},"why":"TCM gives only the release year, 1967. The LIFE captions supply the place and the 1966 date."}
+{"a":"jimmy-fallon","b":"brad-pitt","verdict":"keep"}
+{"a":"jimmy-fallon","b":"ryan-gosling","verdict":"keep"}
+{"a":"jimmy-fallon","b":"scarlett-johansson","verdict":"keep"}
+{"a":"jimmy-fallon","b":"emma-stone","verdict":"keep"}
+{"a":"jimmy-fallon","b":"timothee-chalamet","verdict":"keep"}
+{"a":"jimmy-fallon","b":"zendaya","verdict":"keep"}
+{"a":"jimmy-fallon","b":"eddie-murphy","verdict":"change","kind":"terms","set":{"locator":"Quoted interview and photo caption, 20 December 2019","terms":["Eddie Murphy and host Jimmy Fallon on","December 20, 2019"]},"why":"The stored term is about an audience reaction. The caption shows both men and the date."}
+{"a":"jimmy-fallon","b":"adam-sandler","verdict":"change","kind":"overstated","set":{"source":"a3ra-nbc-sandler","locator":"Report on the show of 20 August 2024","explain":"Adam Sandler told Jimmy Fallon on The Tonight Show about his plans for a sequel to Happy Gilmore.","terms":["during his August 20 visit to","Adam Sandler during an interview with host Jimmy Fallon"]},"why":"Fallon credited Sandler in a 2026 talk with Sandler's teenage daughter, not to Sandler. The cited page is about her."}
+{"a":"jimmy-fallon","b":"tina-fey","verdict":"change","kind":"terms","set":{"locator":"Report on the show of 12 February 2025","terms":["The comedy queens walked out onto the stage","You think you can do better"]},"why":"The stored term is from the subheading and names neither guest. The show was on 12 February."}
+{"a":"tina-fey","b":"amy-poehler","verdict":"change","kind":"date","set":{"start":1993,"end":1993,"circa":false,"locator":"Passage headed \"How did Tina Fey and Amy Poehler meet?\"","explain":"Tina Fey and Amy Poehler were introduced as young improvisers at a Chicago comedy theatre in 1993, and later toured together with Second City.","terms":["ImprovOlympic in 1993","Fast friends"]},"why":"The page dates the first meeting exactly, so no estimate is needed."}
+{"a":"jimmy-fallon","b":"harrison-ford","verdict":"keep"}
+{"a":"jimmy-fallon","b":"tom-cruise","verdict":"keep"}
+{"a":"jimmy-fallon","b":"cate-blanchett","verdict":"keep"}

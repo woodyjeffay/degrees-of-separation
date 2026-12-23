@@ -1,0 +1,79 @@
+{"id":"tom-hanks","name":"Tom Hanks","wiki":"Tom Hanks","born":1956,"living":true,"region":"North America","role":"American film actor"}
+{"id":"robert-de-niro","name":"Robert De Niro","wiki":"Robert De Niro","born":1943,"living":true,"region":"North America","role":"American film actor"}
+{"id":"ellen-degeneres","name":"Ellen DeGeneres","wiki":"Ellen DeGeneres","born":1958,"living":true,"region":"North America","role":"American comedian and talk show host"}
+{"id":"al-pacino","name":"Al Pacino","wiki":"Al Pacino","born":1940,"living":true,"region":"North America","role":"American film and stage actor"}
+{"id":"mel-brooks","name":"Mel Brooks","wiki":"Mel Brooks","born":1926,"living":true,"region":"North America","role":"American comedy film-maker"}
+{"id":"david-letterman","name":"David Letterman","wiki":"David Letterman","born":1947,"living":true,"region":"North America","role":"American late-night television host"}
+{"id":"meryl-streep","name":"Meryl Streep","wiki":"Meryl Streep","born":1949,"living":true,"region":"North America","role":"American film actor"}
+{"id":"steven-spielberg","name":"Steven Spielberg","wiki":"Steven Spielberg","born":1946,"living":true,"region":"North America","role":"American film director"}
+{"id":"leonardo-dicaprio","name":"Leonardo DiCaprio","wiki":"Leonardo DiCaprio","born":1974,"living":true,"region":"North America","role":"American film actor and environmental campaigner"}
+{"id":"george-lucas","name":"George Lucas","wiki":"George Lucas","born":1944,"living":true,"region":"North America","role":"American film-maker, creator of Star Wars"}
+{"id":"stephen-colbert","name":"Stephen Colbert","wiki":"Stephen Colbert","born":1964,"living":true,"region":"North America","role":"American comedian and late-night host"}
+{"id":"jon-stewart","name":"Jon Stewart","wiki":"Jon Stewart","born":1962,"living":true,"region":"North America","role":"American comedian and host of The Daily Show"}
+{"id":"jerry-seinfeld","name":"Jerry Seinfeld","wiki":"Jerry Seinfeld","born":1954,"living":true,"region":"North America","role":"American comedian and co-creator of Seinfeld"}
+{"id":"larry-david","name":"Larry David","wiki":"Larry David","born":1947,"living":true,"region":"North America","role":"American comedian and co-creator of Seinfeld"}
+{"id":"george-clooney","name":"George Clooney","wiki":"George Clooney","born":1961,"living":true,"region":"North America","role":"American actor and film-maker"}
+{"id":"jay-leno","name":"Jay Leno","wiki":"Jay Leno","born":1950,"living":true,"region":"North America","role":"American comedian and host of The Tonight Show"}
+{"id":"whoopi-goldberg","name":"Whoopi Goldberg","wiki":"Whoopi Goldberg","born":1955,"living":true,"region":"North America","role":"American actor and television host"}
+{"id":"denzel-washington","name":"Denzel Washington","wiki":"Denzel Washington","born":1954,"living":true,"region":"North America","role":"American film and stage actor"}
+{"id":"julia-roberts","name":"Julia Roberts","wiki":"Julia Roberts","born":1967,"living":true,"region":"North America","role":"American film actor"}
+{"id":"clint-eastwood","name":"Clint Eastwood","wiki":"Clint Eastwood","born":1930,"died":2026,"region":"North America","role":"American film actor and director"}
+{"id":"sylvester-stallone","name":"Sylvester Stallone","wiki":"Sylvester Stallone","born":1946,"living":true,"region":"North America","role":"American actor and writer of Rocky"}
+{"id":"carol-burnett","name":"Carol Burnett","wiki":"Carol Burnett","born":1933,"living":true,"region":"North America","role":"American comedian and variety show host"}
+{"id":"arnold-schwarzenegger","name":"Arnold Schwarzenegger","wiki":"Arnold Schwarzenegger","born":1947,"living":true,"region":"North America","role":"Austrian-American actor and governor of California"}
+{"id":"julie-andrews","name":"Julie Andrews","wiki":"Julie Andrews","born":1935,"living":true,"region":"Europe","role":"English actor and singer"}
+{"id":"kate-winslet","name":"Kate Winslet","wiki":"Kate Winslet","born":1975,"living":true,"region":"Europe","role":"English film actor"}
+{"id":"angelina-jolie","name":"Angelina Jolie","wiki":"Angelina Jolie","born":1975,"living":true,"region":"North America","role":"American actor and refugee envoy"}
+{"id":"christopher-nolan","name":"Christopher Nolan","wiki":"Christopher Nolan","born":1970,"living":true,"region":"Europe","role":"British-American film director"}
+{"id":"robin-williams","name":"Robin Williams","wiki":"Robin Williams","born":1951,"died":2014,"region":"North America","role":"American actor and comedian"}
+{"id":"werner-herzog","name":"Werner Herzog","wiki":"Werner Herzog","born":1942,"living":true,"region":"Europe","role":"German film director"}
+{"id":"wim-wenders","name":"Wim Wenders","wiki":"Wim Wenders","born":1945,"living":true,"region":"Europe","role":"German film director"}
+{"id":"morgan-freeman","name":"Morgan Freeman","wiki":"Morgan Freeman","born":1937,"living":true,"region":"North America","role":"American film actor"}
+{"id":"will-smith","name":"Will Smith","wiki":"Will Smith","born":1968,"living":true,"region":"North America","role":"American actor and rapper"}
+{"id":"spike-lee","name":"Spike Lee","wiki":"Spike Lee","born":1957,"living":true,"region":"North America","role":"American film director"}
+{"id":"martin-scorsese","name":"Martin Scorsese","wiki":"Martin Scorsese","born":1942,"living":true,"region":"North America","role":"American film director"}
+{"id":"jackie-chan","name":"Jackie Chan","wiki":"Jackie Chan","born":1954,"living":true,"region":"East Asia","role":"Hong Kong actor and martial artist"}
+{"id":"sophia-loren","name":"Sophia Loren","wiki":"Sophia Loren","born":1934,"living":true,"region":"Europe","role":"Italian film actor"}
+{"id":"brad-pitt","name":"Brad Pitt","wiki":"Brad Pitt","born":1963,"living":true,"region":"North America","role":"American film actor and producer"}
+{"id":"ryan-gosling","name":"Ryan Gosling","wiki":"Ryan Gosling","born":1980,"living":true,"region":"North America","role":"Canadian film actor"}
+{"id":"scarlett-johansson","name":"Scarlett Johansson","wiki":"Scarlett Johansson","born":1984,"living":true,"region":"North America","role":"American film actor"}
+{"id":"emma-stone","name":"Emma Stone","wiki":"Emma Stone","born":1988,"living":true,"region":"North America","role":"American film actor"}
+{"id":"timothee-chalamet","name":"Timothée Chalamet","wiki":"Timothée Chalamet","born":1995,"living":true,"region":"North America","role":"American-French film actor"}
+{"id":"zendaya","name":"Zendaya","wiki":"Zendaya","born":1996,"living":true,"region":"North America","role":"American actor and singer"}
+{"id":"eddie-murphy","name":"Eddie Murphy","wiki":"Eddie Murphy","born":1961,"living":true,"region":"North America","role":"American comedian and actor"}
+{"id":"adam-sandler","name":"Adam Sandler","wiki":"Adam Sandler","born":1966,"living":true,"region":"North America","role":"American comedian and actor"}
+{"id":"tina-fey","name":"Tina Fey","wiki":"Tina Fey","born":1970,"living":true,"region":"North America","role":"American comedy writer and actor"}
+{"id":"amy-poehler","name":"Amy Poehler","wiki":"Amy Poehler","born":1971,"living":true,"region":"North America","role":"American comedian and actor"}
+{"id":"harrison-ford","name":"Harrison Ford","wiki":"Harrison Ford","born":1942,"living":true,"region":"North America","role":"American film actor"}
+{"id":"mark-hamill","name":"Mark Hamill","wiki":"Mark Hamill","born":1951,"living":true,"region":"North America","role":"American actor, Luke Skywalker in Star Wars"}
+{"id":"quentin-tarantino","name":"Quentin Tarantino","wiki":"Quentin Tarantino","born":1963,"living":true,"region":"North America","role":"American film director"}
+{"id":"bong-joon-ho","name":"Bong Joon-ho","wiki":"Bong Joon-ho","born":1969,"living":true,"region":"East Asia","role":"South Korean film director"}
+{"id":"ang-lee","name":"Ang Lee","wiki":"Ang Lee","born":1954,"living":true,"region":"East Asia","role":"Taiwanese film director"}
+{"id":"david-lynch","name":"David Lynch","wiki":"David Lynch","born":1946,"died":2025,"region":"North America","role":"American film director"}
+{"id":"francis-ford-coppola","name":"Francis Ford Coppola","wiki":"Francis Ford Coppola","born":1939,"living":true,"region":"North America","role":"American film director"}
+{"id":"james-cameron","name":"James Cameron","wiki":"James Cameron","born":1954,"living":true,"region":"North America","role":"Canadian film director"}
+{"id":"nicole-kidman","name":"Nicole Kidman","wiki":"Nicole Kidman","born":1967,"living":true,"region":"Oceania","role":"Australian film actor"}
+{"id":"wong-kar-wai","name":"Wong Kar-wai","wiki":"Wong Kar-wai","born":1958,"living":true,"region":"East Asia","role":"Hong Kong film director"}
+{"id":"dick-van-dyke","name":"Dick Van Dyke","wiki":"Dick Van Dyke","born":1925,"living":true,"region":"North America","role":"American comic actor and dancer"}
+{"id":"samuel-l-jackson","name":"Samuel L. Jackson","wiki":"Samuel L. Jackson","born":1948,"living":true,"region":"North America","role":"American film actor"}
+{"id":"jack-nicholson","name":"Jack Nicholson","wiki":"Jack Nicholson","born":1937,"living":true,"region":"North America","role":"American film actor"}
+{"id":"conan-obrien","name":"Conan O'Brien","wiki":"Conan O'Brien","born":1963,"living":true,"region":"North America","role":"American comedian and late-night host"}
+{"id":"jim-carrey","name":"Jim Carrey","wiki":"Jim Carrey","born":1962,"living":true,"region":"North America","role":"Canadian-American actor and comedian"}
+{"id":"tom-cruise","name":"Tom Cruise","wiki":"Tom Cruise","born":1962,"living":true,"region":"North America","role":"American film actor and producer"}
+{"id":"cate-blanchett","name":"Cate Blanchett","wiki":"Cate Blanchett","born":1969,"living":true,"region":"Oceania","role":"Australian film and stage actor"}
+{"id":"keanu-reeves","name":"Keanu Reeves","wiki":"Keanu Reeves","born":1964,"living":true,"region":"North America","role":"Canadian film actor"}
+{"id":"steve-martin","name":"Steve Martin","wiki":"Steve Martin","born":1945,"living":true,"region":"North America","role":"American comedian, actor and writer"}
+{"id":"guillermo-del-toro","name":"Guillermo del Toro","wiki":"Guillermo del Toro","born":1964,"living":true,"region":"Latin America","role":"Mexican film director"}
+{"id":"alfonso-cuaron","name":"Alfonso Cuarón","wiki":"Alfonso Cuarón","born":1961,"living":true,"region":"Latin America","role":"Mexican film director"}
+{"id":"woody-allen","name":"Woody Allen","wiki":"Woody Allen","born":1935,"living":true,"region":"North America","role":"American film director and comedian"}
+{"id":"viola-davis","name":"Viola Davis","wiki":"Viola Davis","born":1965,"living":true,"region":"North America","role":"American film and stage actor"}
+{"id":"jane-fonda","name":"Jane Fonda","wiki":"Jane Fonda","born":1937,"living":true,"region":"North America","role":"American actor and activist"}
+{"id":"margot-robbie","name":"Margot Robbie","wiki":"Margot Robbie","born":1990,"living":true,"region":"Oceania","role":"Australian film actor and producer"}
+{"id":"greta-gerwig","name":"Greta Gerwig","wiki":"Greta Gerwig","born":1983,"living":true,"region":"North America","role":"American film director and actor"}
+{"id":"pedro-almodovar","name":"Pedro Almodóvar","wiki":"Pedro Almodóvar","born":1949,"living":true,"region":"Europe","role":"Spanish film director"}
+{"id":"penelope-cruz","name":"Penélope Cruz","wiki":"Penélope Cruz","born":1974,"living":true,"region":"Europe","role":"Spanish film actor"}
+{"id":"antonio-banderas","name":"Antonio Banderas","wiki":"Antonio Banderas","born":1960,"living":true,"region":"Europe","role":"Spanish film actor"}
+{"id":"ryan-reynolds","name":"Ryan Reynolds","wiki":"Ryan Reynolds","born":1976,"living":true,"region":"North America","role":"Canadian actor and football club owner"}
+{"id":"hugh-jackman","name":"Hugh Jackman","wiki":"Hugh Jackman","born":1968,"living":true,"region":"Oceania","role":"Australian actor and singer"}
+{"id":"akira-kurosawa","name":"Akira Kurosawa","wiki":"Akira Kurosawa","born":1910,"died":1998,"region":"East Asia","role":"Japanese film director"}
+{"id":"hayao-miyazaki","name":"Hayao Miyazaki","wiki":"Hayao Miyazaki","born":1941,"living":true,"region":"East Asia","role":"Japanese animator and film director"}
