@@ -1,0 +1,40 @@
+{"a":"woodrow-wilson","b":"georges-clemenceau","verdict":"keep"}
+{"a":"woodrow-wilson","b":"david-lloyd-george","verdict":"keep"}
+{"a":"woodrow-wilson","b":"george-v","verdict":"change","kind":"source","set":{"place":"Buckingham Palace, London","source":"b9ra-wilson-palace","locator":"Closing toast and editors’ note, 27 December 1918","explain":"At Buckingham Palace, weeks after the armistice, Wilson thanked George V for his welcome and proposed a toast to his health.","terms":["propose your own health and the health of the Queen","addressed his remarks to King George V"]},"why":"The State Department travel list has no firm date of writing. The speech itself is dated and shows the two together."}
+{"a":"david-lloyd-george","b":"hitler","verdict":"keep"}
+{"a":"david-lloyd-george","b":"michael-collins-irish","verdict":"change","kind":"terms","set":{"terms":["I did not see Mr. Lloyd George until 9.30","Mr. Lloyd George opened the conversation"]},"why":"One stored term, \"This conversation took place\", refers to a talk between Jones and Griffith, not to this meeting. The new terms come from the interview itself."}
+{"a":"michael-collins-irish","b":"winston-churchill","verdict":"keep"}
+{"a":"eamon-de-valera","b":"winston-churchill","verdict":"keep"}
+{"a":"subhas-chandra-bose","b":"gandhi","verdict":"change","kind":"source","set":{"source":"b9ra-bose-struggle","locator":"Chapter on 1921, pages 57–58"},"why":"The passage and the 1934 date are right, but the title ran to 1942. The editors say Bose wrote the 1920–1934 part first, and it was published in January 1935. The source is now described that way."}
+{"a":"subhas-chandra-bose","b":"hitler","verdict":"change","kind":"source","set":{"place":"Reich Chancellery, Berlin","source":"b9ra-bose-hitler-record","locator":"Record of 29 May 1942, pages 102–104, with editors’ note on date and place","explain":"Bose thanked Hitler for receiving him and asked his advice, and they talked about India, Britain and Bose’s plan to travel to East Asia.","terms":["At the outset Bose greeted the F","The meeting took place in the Reich Chancellory in Berlin"]},"why":"The news article gave no place and called this their only meeting, which another account disputes. The official German record is a contemporary source for the talk."}
+{"a":"subhas-chandra-bose","b":"hideki-tojo","verdict":"change","kind":"source","set":{"source":"b9ra-chattopadhyay-bose","locator":"Chapter 13, opening paragraph","explain":"After travelling from Germany by submarine, Bose had a long first talk with Tojo, who told parliament days later that Japan would help India gain independence.","terms":["had his first meeting in Tokyo with Tojo","Both had a long discussion"]},"why":"A biography replaces the news article. Sources differ on the day (10, 12 or 14 June 1943) but agree on the month and city."}
+{"a":"neville-chamberlain","b":"hitler","verdict":"keep"}
+{"a":"clement-attlee","b":"harry-truman","verdict":"change","kind":"source","set":{"place":"The White House, Washington, D.C.","source":"b9ra-attlee-1950","locator":"Heading and list of participants, 4 December 1950","terms":["Truman–Attlee Conversations, First Meeting, The White House","The President Prime Minister Attlee"]},"why":"The State Department visits list has no firm date of writing. The minutes of the meeting do."}
+{"a":"clement-attlee","b":"aung-san","verdict":"keep"}
+{"a":"bernard-montgomery","b":"winston-churchill","verdict":"keep"}
+{"a":"bernard-montgomery","b":"george-marshall","verdict":"keep"}
+{"a":"bernard-montgomery","b":"georgy-zhukov","verdict":"keep"}
+{"a":"georgy-zhukov","b":"dwight-eisenhower","verdict":"keep"}
+{"a":"george-marshall","b":"mao-zedong","verdict":"keep"}
+{"a":"george-marshall","b":"dwight-eisenhower","verdict":"keep"}
+{"a":"george-patton","b":"dwight-eisenhower","verdict":"keep"}
+{"a":"erwin-rommel","b":"hitler","verdict":"change","kind":"source","set":{"place":"Near Soissons, France","source":"b9ra-harrison","locator":"Chapter 10, on 16–17 June 1944","explain":"Hitler flew to France after the Normandy landings and met Rommel and Gerd von Rundstedt in an unused command bunker.","terms":["near Soissons where he met Rundstedt and Rommel","gathered in a concrete bunker"]},"why":"The US Army’s official history replaces a magazine article that quoted another history second hand."}
+{"a":"hermann-goring","b":"edward-viii","verdict":"keep"}
+{"a":"hermann-goring","b":"philippe-petain","verdict":"keep"}
+{"a":"george-h-w-bush","b":"gorbachev","verdict":"keep"}
+{"a":"joseph-goebbels","b":"hitler","verdict":"keep"}
+{"a":"philippe-petain","b":"hitler","verdict":"keep"}
+{"a":"vyacheslav-molotov","b":"hitler","verdict":"keep"}
+{"a":"ferdinand-foch","b":"georges-clemenceau","verdict":"keep"}
+{"a":"ferdinand-foch","b":"john-j-pershing","verdict":"keep"}
+{"a":"john-j-pershing","b":"philippe-petain","verdict":"keep"}
+{"a":"paul-von-hindenburg","b":"wilhelm-ii","verdict":"keep"}
+{"a":"arthur-balfour","b":"chaim-weizmann","verdict":"keep"}
+{"a":"pancho-villa","b":"john-j-pershing","verdict":"change","kind":"source","set":{"place":"Fort Bliss, Texas","source":"b9ra-eisenhower-intervention","locator":"Entry for September 1914","explain":"Villa and Álvaro Obregón went together to visit Pershing at his Texas post, two years before Pershing was sent into Mexico to hunt for Villa.","terms":["Together they visit Pershing in Fort Bliss","visits Villa in Chihuahua"]},"why":"The photograph caption showed them side by side but described no meeting. This chronology from a published history describes the visit and names the place."}
+{"a":"pancho-villa","b":"emiliano-zapata","verdict":"keep"}
+{"a":"leonid-brezhnev","b":"richard-nixon","verdict":"keep"}
+{"a":"leonid-brezhnev","b":"gerald-ford","verdict":"keep"}
+{"a":"lyndon-johnson","b":"martin-luther-king-jr","verdict":"change","kind":"source","set":{"place":"Oval Office, White House, Washington, D.C.","source":"b9ra-king-johnson","locator":"Caption to the main photograph","terms":["met with President Lyndon Johnson in the Oval Office on January 18, 1964","Martin Luther King, Jr. (center)"]},"why":"The King Institute chronology gives no place and has no firm date of writing. The National Archives post gives the place and is dated 2011."}
+{"a":"lyndon-johnson","b":"king-hussein","verdict":"keep"}
+{"a":"robert-f-kennedy","b":"martin-luther-king-jr","verdict":"keep"}
+{"a":"robert-f-kennedy","b":"sukarno","verdict":"keep"}

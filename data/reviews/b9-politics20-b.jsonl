@@ -1,0 +1,40 @@
+{"a": "jacqueline-kennedy", "b": "john-xxiii", "verdict": "keep"}
+{"a": "john-xxiii", "b": "dwight-eisenhower", "verdict": "change", "kind": "source", "set": {"source": "b9rb-john-eisenhower", "locator": "Address of 6 December 1959", "explain": "John XXIII welcomed Eisenhower to the Vatican, and in his greeting pointed out that he shared a name with the president's son John.", "terms": ["The visit which you are kindly making to Us, Mr. President", "As We greet and welcome in Your Excellency"]}, "why": "The cited travel list gives one line with no date of writing. The pope's own dated address to Eisenhower, on the Vatican's site, shows the two together."}
+{"a": "sheikh-mujibur-rahman", "b": "gerald-ford", "verdict": "keep"}
+{"a": "sheikh-mujibur-rahman", "b": "henry-kissinger", "verdict": "keep"}
+{"a": "zulfikar-ali-bhutto", "b": "henry-kissinger", "verdict": "keep"}
+{"a": "zulfikar-ali-bhutto", "b": "indira-gandhi", "verdict": "keep"}
+{"a": "suharto", "b": "gerald-ford", "verdict": "keep"}
+{"a": "kenneth-kaunda", "b": "gerald-ford", "verdict": "keep"}
+{"a": "kenneth-kaunda", "b": "nelson-mandela", "verdict": "keep"}
+{"a": "julius-nyerere", "b": "nelson-mandela", "verdict": "keep"}
+{"a": "george-h-w-bush", "b": "vaclav-havel", "verdict": "keep"}
+{"a": "george-h-w-bush", "b": "helmut-kohl", "verdict": "keep"}
+{"a": "helmut-kohl", "b": "erich-honecker", "verdict": "keep"}
+{"a": "helmut-kohl", "b": "francois-mitterrand", "verdict": "keep"}
+{"a": "francois-mitterrand", "b": "thomas-sankara", "verdict": "keep"}
+{"a": "konrad-adenauer", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "willy-brandt", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "pierre-trudeau", "b": "richard-nixon", "verdict": "change", "kind": "place", "set": {"place": "Prime Minister's office, Ottawa"}, "why": "The memorandum places the meeting in the Prime Minister's office and never mentions Parliament Hill."}
+{"a": "hosni-mubarak", "b": "ronald-reagan", "verdict": "keep"}
+{"a": "corazon-aquino", "b": "ronald-reagan", "verdict": "keep"}
+{"a": "moshe-dayan", "b": "ben-gurion", "verdict": "keep"}
+{"a": "moshe-dayan", "b": "anwar-sadat", "verdict": "keep"}
+{"a": "mohammad-reza-pahlavi", "b": "winston-churchill", "verdict": "keep"}
+{"a": "mohammad-reza-pahlavi", "b": "franklin-roosevelt", "verdict": "keep"}
+{"a": "mohammad-mosaddegh", "b": "harry-truman", "verdict": "keep"}
+{"a": "ruhollah-khomeini", "b": "yasser-arafat", "verdict": "keep"}
+{"a": "muammar-gaddafi", "b": "nelson-mandela", "verdict": "keep"}
+{"a": "muammar-gaddafi", "b": "gamal-abdel-nasser", "verdict": "keep"}
+{"a": "vallabhbhai-patel", "b": "gandhi", "verdict": "change", "kind": "source", "set": {"source": "b9rb-gandhi-48-hours"}, "why": "Same page and passage, but it states its own last update as 19 April 2019, so 2020 was wrong."}
+{"a": "rajiv-gandhi", "b": "deng-xiaoping", "verdict": "keep"}
+{"a": "bhumibol-adulyadej", "b": "elvis-presley", "verdict": "change", "kind": "source", "set": {"source": "b9rb-sinthuphan-kings", "locator": "Chapter 3, summary", "explain": "The Thai king met Elvis on the Paramount set of the film G.I. Blues while on a state visit to the United States.", "terms": ["The meeting took place during King Bhumibol", "on the set of the movie musical G.I. Blues"]}, "why": "The source was a coin dealer's newspaper column promoting an auction. A Cambridge University Press chapter on this very meeting gives the year and studio."}
+{"a": "bhumibol-adulyadej", "b": "dwight-eisenhower", "verdict": "change", "kind": "source", "set": {"place": "Washington National Airport", "source": "b9rb-eisenhower-thailand", "locator": "Remarks and reply, 28 June 1960", "explain": "Eisenhower welcomed the Thai king and queen at the airport at the start of their state visit to Washington, and the king replied.", "terms": ["it is indeed a great privilege to welcome you to this country", "Thank you so much, Mr. President"]}, "why": "Replaces an auction column with the record of what each man said to the other, which also gives the place and date."}
+{"a": "puyi", "b": "hirohito", "verdict": "keep"}
+{"a": "soong-ching-ling", "b": "sun-yat-sen", "verdict": "change", "kind": "date", "set": {"start": 1914, "end": 1914, "circa": true}, "why": "Hahn puts the handover of the secretary's job around a 1914 trip and gives no year for the marriage, so 1915 was unsupported by the passage. Wesleyan College's history also dates the job to 1914."}
+{"a": "mobutu-sese-seko", "b": "john-f-kennedy", "verdict": "change", "kind": "place", "set": {"place": "Washington, D.C."}, "why": "The memorandum is headed Washington and does not name the White House."}
+{"a": "robert-mugabe", "b": "jimmy-carter", "verdict": "keep"}
+{"a": "salvador-allende", "b": "fidel-castro", "verdict": "keep"}
+{"a": "augusto-pinochet", "b": "henry-kissinger", "verdict": "keep"}
+{"a": "eva-peron", "b": "franco", "verdict": "change", "kind": "overstated", "set": {"explain": "Franco presented Eva Perón with a high Spanish honour in the throne room during her tour of Europe."}, "why": "The extract says he presented the honour, not that he pinned it on. Grade stays near-certain because the book is only readable as an extract on a hotel site."}
+{"a": "billy-graham", "b": "martin-luther-king-jr", "verdict": "keep"}
