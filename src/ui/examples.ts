@@ -1,5 +1,7 @@
 export const DEFAULT = { from: 'elizabeth-ii', to: 'cleopatra' }
 export const EXAMPLES = [
-  { from: 'charlemagne', to: 'hadrian' },
-  { from: 'gregory-great', to: 'claudius' },
+  { from: 'frida-kahlo', to: 'mozart' },
+  { from: 'moctezuma-ii', to: 'elizabeth-i' },
+  { from: 'muhammad-ali', to: 'napoleon' },
+  { from: 'nelson-mandela', to: 'kublai-khan' },
 ]
