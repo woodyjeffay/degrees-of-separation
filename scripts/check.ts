@@ -10,7 +10,7 @@ const ids = new Set([...ps.map(p => p.id), ...ls.flatMap(l => [l.a, l.b])])
 const pair = (l: any) => [l.a, l.b].sort().join('|')
 const pairs = new Set(ls.map(pair))
 const all = validateAll(
-  people.filter(p => ids.has(p.id)).map(p => ({ ...p, qid: p.qid ?? 'unknown-' + p.id })),
+  people.filter(p => ids.has(p.id)).map(p => ({ ...p, qid: p.qid ?? 'Q0' + people.indexOf(p) })),
   links.filter(l => pairs.has(pair(l))),
   new Map([...sources].filter(([id]) => ls.some(l => l.source === id))),
 )
