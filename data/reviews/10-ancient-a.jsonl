@@ -15,7 +15,7 @@
 {"a": "cicero", "b": "augustus", "verdict": "keep"}
 {"a": "cicero", "b": "marcus-brutus", "verdict": "keep"}
 {"a": "cicero", "b": "pompey", "verdict": "keep"}
-{"a": "cicero", "b": "posidonius", "verdict": "change", "kind": "source", "set": {"locator": "On the Nature of the Gods 1.3 (1.6), in the same volume", "explain": "Cicero names Posidonius among the philosophers who taught him and talked with him daily.", "terms": ["conversed daily with me", "Antiochus, and Posidonius", "under whom I was bred"]}, "why": "Tusculans 2.61 says only that he had often seen him. The same volume has Cicero's own statement that Posidonius taught him. Neither passage names Rhodes or a year, so the date stays an estimate."}
+{"a": "cicero", "b": "posidonius", "verdict": "change", "kind": "source", "set": {"locator": "Passage on the Nature of the Gods 1.3 (1.6), in the same volume", "explain": "Cicero names Posidonius among the philosophers who taught him and talked with him daily.", "terms": ["conversed daily with me", "Antiochus, and Posidonius", "under whom I was bred"]}, "why": "Tusculans 2.61 says only that he had often seen him. The same volume has Cicero's own statement that Posidonius taught him. Neither passage names Rhodes or a year, so the date stays an estimate."}
 {"a": "pompey", "b": "posidonius", "verdict": "keep"}
 {"a": "posidonius", "b": "panaetius", "verdict": "keep"}
 {"a": "panaetius", "b": "scipio-aemilianus", "verdict": "keep"}

@@ -1,0 +1,74 @@
+{"a": "franklin-roosevelt", "b": "soong-mei-ling", "verdict": "keep"}
+{"a": "franklin-roosevelt", "b": "charles-de-gaulle", "verdict": "keep"}
+{"a": "winston-churchill", "b": "george-vi", "verdict": "change", "kind": "date", "set": {"source": "90-finest-hour", "locator": "Chapter \"London Can Take It\"", "place": "Buckingham Palace", "explain": "Churchill lunched with the king every Tuesday through most of the war, and in raids they carried their plates down to the shelter.", "terms": ["lunch with him every Tuesday", "weekly luncheons became a regular institution"]}, "why": "The cited telegram only shows Churchill hoping to be back for one lunch in 1942; it cannot carry 1940-45. Volume 2 describes the lunches themselves."}
+{"a": "winston-churchill", "b": "stalin", "verdict": "keep"}
+{"a": "winston-churchill", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "george-vi", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "winston-churchill", "b": "charlie-chaplin", "verdict": "keep"}
+{"a": "dwight-eisenhower", "b": "winston-churchill", "verdict": "change", "kind": "date", "set": {"start": 1942, "end": 1942, "place": "10 Downing Street and Chequers", "locator": "Passage on planning the African invasion, 1942", "explain": "While planning the North African landings, Eisenhower lunched with Churchill on Tuesdays and dined with him on Fridays.", "terms": ["meeting with the Prime Minister twice each week", "On Tuesdays we would have luncheon at 10, Downing Street"]}, "why": "The Chequers anecdote is undated, so 1942-45 is not in the passage. The same book dates twice-weekly meetings to 1942."}
+{"a": "harry-truman", "b": "stalin", "verdict": "keep"}
+{"a": "harry-truman", "b": "douglas-macarthur", "verdict": "keep"}
+{"a": "hirohito", "b": "douglas-macarthur", "verdict": "change", "kind": "place", "set": {"place": "Tokyo"}, "why": "The page never mentions the embassy."}
+{"a": "hitler", "b": "franco", "verdict": "keep"}
+{"a": "hitler", "b": "mussolini", "verdict": "keep"}
+{"a": "ataturk", "b": "reza-shah", "verdict": "keep"}
+{"a": "nehru", "b": "josip-broz-tito", "verdict": "change", "kind": "overstated", "set": {"explain": "Nehru met Tito and Nasser on an Adriatic island, and later grumbled about the publicity it had been given."}, "why": "The passage says Nehru later complained about the publicity, not that he played it down at the time."}
+{"a": "nehru", "b": "gamal-abdel-nasser", "verdict": "keep"}
+{"a": "josip-broz-tito", "b": "gamal-abdel-nasser", "verdict": "keep"}
+{"a": "w-e-b-du-bois", "b": "mao-zedong", "verdict": "keep"}
+{"a": "w-e-b-du-bois", "b": "zhou-enlai", "verdict": "keep"}
+{"a": "w-e-b-du-bois", "b": "khrushchev", "verdict": "keep"}
+{"a": "mao-zedong", "b": "stalin", "verdict": "change", "kind": "overstated", "set": {"explain": "Mao and Stalin discussed a new treaty between their countries, in the year Mao took power."}, "why": "The meeting was eleven weeks after the People's Republic was proclaimed, not a few."}
+{"a": "mao-zedong", "b": "zhou-enlai", "verdict": "keep"}
+{"a": "richard-nixon", "b": "mao-zedong", "verdict": "keep"}
+{"a": "richard-nixon", "b": "zhou-enlai", "verdict": "keep"}
+{"a": "henry-kissinger", "b": "zhou-enlai", "verdict": "keep"}
+{"a": "henry-kissinger", "b": "mao-zedong", "verdict": "keep"}
+{"a": "henry-kissinger", "b": "anwar-sadat", "verdict": "keep"}
+{"a": "henry-kissinger", "b": "jomo-kenyatta", "verdict": "keep"}
+{"a": "richard-nixon", "b": "henry-kissinger", "verdict": "keep"}
+{"a": "richard-nixon", "b": "indira-gandhi", "verdict": "keep"}
+{"a": "richard-nixon", "b": "haile-selassie", "verdict": "keep"}
+{"a": "richard-nixon", "b": "fidel-castro", "verdict": "change", "kind": "overstated", "set": {"place": "US Capitol, Washington", "explain": "Nixon, then vice president, talked with Castro in his office at the Capitol and came away with mixed feelings about him.", "terms": ["Vice President Nixon met in the Vice President’s formal office", "with Fidel Castro"]}, "why": "Nixon called his own appraisal 'somewhat mixed'. The document also places the meeting in his office at the Capitol, and the old terms were a third party's report."}
+{"a": "richard-nixon", "b": "lee-kuan-yew", "verdict": "keep"}
+{"a": "richard-nixon", "b": "josip-broz-tito", "verdict": "keep"}
+{"a": "richard-nixon", "b": "franco", "verdict": "keep"}
+{"a": "richard-nixon", "b": "anwar-sadat", "verdict": "keep"}
+{"a": "richard-nixon", "b": "hirohito", "verdict": "keep"}
+{"a": "richard-nixon", "b": "martin-luther-king-jr", "verdict": "change", "kind": "source", "set": {"source": "90-king-ghana", "locator": "Entry on the Ghana trip", "explain": "At a reception in Accra before Ghana's independence, King invited Nixon to come and see Alabama too.", "terms": ["arrived in Accra", "he met then Vice President Richard Nixon", "King told Nixon"]}, "why": "The cited entry says only Ghana. The Ghana Trip entry gives Accra, the reception and what King said."}
+{"a": "john-f-kennedy", "b": "khrushchev", "verdict": "keep"}
+{"a": "john-f-kennedy", "b": "kwame-nkrumah", "verdict": "keep"}
+{"a": "john-f-kennedy", "b": "golda-meir", "verdict": "keep"}
+{"a": "john-f-kennedy", "b": "haile-selassie", "verdict": "keep"}
+{"a": "john-f-kennedy", "b": "sukarno", "verdict": "keep"}
+{"a": "john-f-kennedy", "b": "charles-de-gaulle", "verdict": "keep"}
+{"a": "john-f-kennedy", "b": "martin-luther-king-jr", "verdict": "change", "kind": "source", "set": {"source": "90-king-march", "locator": "Entry on the March on Washington", "place": "White House, Washington", "explain": "After the March on Washington, Kennedy received King and other leaders at the White House to discuss civil rights law.", "terms": ["King and other civil rights leaders met with President Kennedy", "at the White House"]}, "why": "The cited passage gives no place. The March on Washington entry puts King and Kennedy together at the White House."}
+{"a": "dwight-eisenhower", "b": "franco", "verdict": "keep"}
+{"a": "dwight-eisenhower", "b": "nehru", "verdict": "keep"}
+{"a": "dwight-eisenhower", "b": "khrushchev", "verdict": "keep"}
+{"a": "dwight-eisenhower", "b": "ben-gurion", "verdict": "keep"}
+{"a": "dwight-eisenhower", "b": "gamal-abdel-nasser", "verdict": "change", "kind": "source", "set": {"source": "90-frus-1958-60v13-d264", "locator": "Document 264", "place": "Waldorf Towers Hotel, New York", "explain": "Eisenhower and Nasser posed for pictures, then talked about the United Nations and Palestinian refugees.", "terms": ["Conversation with President Nasser", "After the picture-taking session"]}, "why": "The cited memo is Eisenhower telling others what Nasser had said. The record of the meeting itself is in volume 13."}
+{"a": "dwight-eisenhower", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "martin-luther-king-jr", "b": "malcolm-x", "verdict": "keep"}
+{"a": "martin-luther-king-jr", "b": "kwame-nkrumah", "verdict": "keep"}
+{"a": "martin-luther-king-jr", "b": "nehru", "verdict": "change", "kind": "source", "set": {"source": "90-king-gandhi-trip", "locator": "Passage on industry and village crafts", "explain": "King wrote that Nehru told him India needed some heavy industry, though he also backed village crafts.", "terms": ["Prime Minister Nehru, who is at once an intellectual", "In our talk with him he indicated"]}, "why": "King's own published account describes the talk, which the encyclopedia entry only mentions."}
+{"a": "martin-luther-king-jr", "b": "muhammad-ali", "verdict": "change", "kind": "source", "set": {"source": "90-zirin", "locator": "Passage on Louisville and photograph caption", "explain": "Ali and King appeared together at a fair-housing rally in Ali's home town, where Ali declared that he was with him.", "terms": ["The two men also appeared together at a fair-housing rally", "Louisville, Kentucky"]}, "why": "Popular website replaced by a national magazine, which also carries the AP photograph of the two with reporters. The passage does not mention cameras at the rally."}
+{"a": "malcolm-x", "b": "muhammad-ali", "verdict": "change", "kind": "source", "set": {"source": "90-npr-ali-malcolm", "start": 1964, "end": 1964, "place": "Accra", "locator": "Passage on Ghana", "explain": "Their friendship was already broken when they met by chance in Accra, where Ali rebuked Malcolm X and walked away.", "terms": ["Both men were in Africa, in Ghana", "Brother Malcolm, you shouldn't have crossed"]}, "why": "Popular website, and accounts of the first meeting conflict: Detroit there, a Chicago rally in NPR's interview with the same book's author. The 1964 encounter in Accra has a direct exchange of words."}
+{"a": "malcolm-x", "b": "fidel-castro", "verdict": "keep"}
+{"a": "fidel-castro", "b": "che-guevara", "verdict": "keep"}
+{"a": "anwar-sadat", "b": "menachem-begin", "verdict": "keep"}
+{"a": "jimmy-carter", "b": "anwar-sadat", "verdict": "keep"}
+{"a": "jimmy-carter", "b": "menachem-begin", "verdict": "keep"}
+{"a": "jimmy-carter", "b": "deng-xiaoping", "verdict": "keep"}
+{"a": "ronald-reagan", "b": "gorbachev", "verdict": "keep"}
+{"a": "ronald-reagan", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "ronald-reagan", "b": "mother-teresa", "verdict": "change", "kind": "overstated", "set": {"explain": "Reagan presented Mother Teresa with the Presidential Medal of Freedom at the White House."}, "why": "The passage names the Presidential Medal of Freedom but does not call it the highest civilian honour."}
+{"a": "ronald-reagan", "b": "john-paul-ii", "verdict": "keep"}
+{"a": "ronald-reagan", "b": "desmond-tutu", "verdict": "change", "kind": "source", "set": {"source": "90-reagan-c26199", "locator": "Photographs 7-16, 7 December 1984", "explain": "Tutu met Reagan in the Oval Office, and White House photographs of the visit are indexed as showing handshakes.", "terms": ["President Reagan, George Bush, Bishop Desmond Tutu", "shaking hands"]}, "why": "The gallery caption is replaced by the library's own record for the roll, which lists both men and the keyword 'shaking hands'."}
+{"a": "john-paul-ii", "b": "mother-teresa", "verdict": "change", "kind": "date", "set": {"source": "90-nirmal-hriday", "start": 1986, "end": 1986, "place": "Calcutta", "locator": "Introductory note", "explain": "The pope visited Mother Teresa at her Nirmal Hriday home in Calcutta and spoke to the patients there.", "terms": ["the Holy Father visited Mother Theresa", "3 February 1986"]}, "why": "The homily gives no dates and no place, so 1978-97 and Vatican City were guesses. The 1986 visit is dated and placed."}
+{"a": "john-paul-ii", "b": "gorbachev", "verdict": "keep"}
+{"a": "nelson-mandela", "b": "haile-selassie", "verdict": "keep"}
+{"a": "nelson-mandela", "b": "princess-diana", "verdict": "change", "kind": "source", "set": {"source": "90-saho-diana", "locator": "Opening paragraph", "place": "South Africa", "explain": "Diana met President Mandela in March 1997, while she was in South Africa to see her brother.", "terms": ["had come to visit him in South Africa in March 1997", "Nelson Mandela during this time"]}, "why": "Popular website replaced by South African History Online. It gives South Africa but not Cape Town, and does not mention AIDS as a topic of the meeting."}
+{"a": "nelson-mandela", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "nelson-mandela", "b": "muhammad-ali", "verdict": "change", "kind": "source", "set": {"start": 1993, "end": 1993, "place": "South Africa", "locator": "Passage on the meeting after Chris Hani's death", "explain": "Mandela poured tea for Ali, one of his heroes, when the boxer visited South Africa in the tense days after Chris Hani's murder.", "terms": ["there came the summit with Mandela himself", "Mandela poured him tea"]}, "why": "The link rested on a photo caption. The article's own text describes a meeting in South Africa in 1993, just after Chris Hani was killed."}
+{"a": "nelson-mandela", "b": "oliver-tambo", "verdict": "keep"}

@@ -1,95 +1,95 @@
-{"a":"saladin","b":"baha-ad-din","verdict":"keep"}
-{"a":"saladin","b":"al-adil","verdict":"keep"}
-{"a":"saladin","b":"reynald-chatillon","verdict":"keep"}
-{"a":"saladin","b":"guy-lusignan","verdict":"keep"}
-{"a":"al-adil","b":"richard-i","verdict":"keep"}
-{"a":"usama","b":"fulk","verdict":"keep"}
-{"a":"usama","b":"zengi","verdict":"change","kind":"overstated","set":{"start":1137,"end":1137,"circa":true,"place":"Rafaniyya, Syria","explain":"While besieging Rafaniyya, Zengi called Usama to him and asked about a captured Frankish horse, which Usama then handed over.","terms":["in the presence of the atabek","what has become of thy horse"]},"why":"The passage is one conversation at the siege of Rafaniyya, c. 1137, when Usama was about 42, not \"a young officer\"."}
-{"a":"usama","b":"nur-ad-din","verdict":"keep"}
-{"a":"usama","b":"saladin","verdict":"change","kind":"overstated","set":{"explain":"Saladin called the elderly Usama back to Damascus, gave him a palace there and valued his advice.","terms":["installed him in a palace in Damascus","in matters of counsel and advice"]},"why":"Hitti calls Usama’s son Saladin’s table companion; of Usama himself he says only that Saladin prized his counsel."}
-{"a":"al-fadil","b":"saladin","verdict":"keep"}
-{"a":"maimonides","b":"al-fadil","verdict":"keep"}
-{"a":"avicenna","b":"al-juzjani","verdict":"keep"}
-{"a":"avicenna","b":"ala-al-dawla","verdict":"keep"}
-{"a":"ibn-tufayl","b":"abu-yaqub-yusuf","verdict":"keep"}
-{"a":"averroes","b":"abu-yaqub-yusuf","verdict":"keep"}
-{"a":"averroes","b":"ibn-tufayl","verdict":"keep"}
-{"a":"ibn-arabi","b":"averroes","verdict":"keep"}
-{"a":"nizam-al-mulk","b":"alp-arslan","verdict":"keep"}
-{"a":"nizam-al-mulk","b":"malik-shah","verdict":"keep"}
-{"a":"alp-arslan","b":"malik-shah","verdict":"keep"}
-{"a":"al-ghazali","b":"nizam-al-mulk","verdict":"keep"}
-{"a":"al-ghazali","b":"malik-shah","verdict":"keep"}
-{"a":"alp-arslan","b":"romanos-iv","verdict":"keep"}
-{"a":"romanos-iv","b":"alexios-i","verdict":"keep"}
-{"a":"charlemagne","b":"jesse-amiens","verdict":"keep"}
-{"a":"jesse-amiens","b":"irene-athens","verdict":"remove","kind":"no-meeting","why":"The annals say only that Jesse was sent. No account names him in Irene’s presence, she fell soon after the Frankish envoys arrived, and Jesse’s Wikipedia article, citing modern scholarship, says they never met her."}
-{"a":"irene-athens","b":"staurakios-eunuch","verdict":"keep"}
-{"a":"staurakios-eunuch","b":"harun-al-rashid","verdict":"remove","kind":"no-meeting","why":"Theophanes says \"the Arabs\" seized Staurakios when he came to negotiate. It never puts him before Harun, and the gifts passed between Harun and Irene."}
-{"a":"al-mahdi","b":"harun-al-rashid","verdict":"change","kind":"source","set":{"start":780,"end":780,"place":"Mesopotamia, Syria and Cilicia","grade":"documented","source":"40-eb-caliphate","locator":"The Abbasids, Reign of Mahdi","explain":"Al-Mahdi took his son Harun with him when he led his army north to Cilicia in 780, then gave him a force of his own.","terms":["taking with him his second son H","early spring of 780"]},"why":"The cited page gives only kinship and a succession plan; the Caliphate article describes them travelling together."}
-{"a":"al-adil","b":"al-kamil","verdict":"keep"}
-{"a":"harun-al-rashid","b":"al-mamun","verdict":"change","kind":"place","set":{"start":808,"end":809,"circa":false,"place":"On the road from Baghdad to Khorasan","grade":"documented","locator":"The Abbasids, Reign of Harun","explain":"Harun took his son al-Ma’mun with him when he set out to deal with a revolt in the east, and died on the journey.","terms":["taking with him his second son Mamun","set out himself to Khorasan"]},"why":"The oath passage never says father and son were together in Mecca, only that the deed was hung in the Kaaba. The same article describes them setting out together."}
-{"a":"timothy-i","b":"al-mahdi","verdict":"keep"}
-{"a":"john-grammarian","b":"theophilos","verdict":"keep"}
-{"a":"john-grammarian","b":"al-mamun","verdict":"keep"}
-{"a":"ibn-battuta","b":"andronikos-iii","verdict":"change","kind":"grade","set":{"grade":"disputed","explain":"Ibn Battuta says he was searched, led before the emperor and questioned about the holy places, but he misnames the royal family and some critics think he never made the trip."},"why":"Gibb’s foreword says some critics regard the Constantinople journey as fictitious, though he accepts it. The text calls the emperor son of \"Jirjis\" and describes meeting a former emperor who was already dead."}
-{"a":"ibn-battuta","b":"orhan","verdict":"keep"}
-{"a":"ibn-battuta","b":"ozbeg-khan","verdict":"keep"}
-{"a":"ibn-battuta","b":"mansa-sulayman","verdict":"keep"}
-{"a":"ibn-battuta","b":"abu-inan","verdict":"change","kind":"overstated","set":{"explain":"Back in Morocco after his travels in the East, Ibn Battuta presented himself to Abu Inan in Fez and was struck by the sultan’s dignity."},"why":"His travels did not end in 1349: he went on to Spain and Mali."}
-{"a":"andronikos-iii","b":"andronikos-ii","verdict":"keep"}
-{"a":"andronikos-iii","b":"john-vi-kantakouzenos","verdict":"keep"}
-{"a":"orhan","b":"john-vi-kantakouzenos","verdict":"keep"}
-{"a":"ibn-khaldun","b":"abu-inan","verdict":"keep"}
-{"a":"ibn-khaldun","b":"peter-castile","verdict":"keep"}
-{"a":"ibn-khaldun","b":"ibn-al-khatib","verdict":"keep"}
-{"a":"ibn-khaldun","b":"timur","verdict":"keep"}
-{"a":"mansa-musa","b":"al-nasir-muhammad","verdict":"keep"}
-{"a":"abulfeda","b":"al-nasir-muhammad","verdict":"keep"}
-{"a":"clavijo","b":"timur","verdict":"keep"}
-{"a":"schiltberger","b":"bayezid-i","verdict":"change","kind":"grade","set":{"grade":"near-certain","explain":"Captured at Nicopolis as a teenager, Schiltberger was taken into Bayezid’s palace and made one of the runners who went before him."},"why":"The relationship makes contact hard to doubt, but no exchange between them is described; it was the sultan’s son who spared him. His count of twelve years is impossible, so \"rode with him for years\" is unsafe."}
-{"a":"schiltberger","b":"timur","verdict":"remove","kind":"no-meeting","why":"He says only that he became Timur’s prisoner and rode after him, as one captive in a huge army. No contact between the two is described."}
-{"a":"bayezid-i","b":"timur","verdict":"change","kind":"source","set":{"start":1402,"end":1402,"place":"Near Ankara","source":"40-gibbons","locator":"Ch. 4, section 17","explain":"Captured at the battle of Ankara, Bayezid was brought before Timur that night and at first treated with the honour due to a ruler.","terms":["Bayezid was brought before his conqueror","accorded him every honour"]},"why":"Schiltberger reports the capture but no face-to-face meeting; Gibbons describes one."}
-{"a":"manuel-ii","b":"bayezid-i","verdict":"change","kind":"no-meeting","set":{"start":1393,"end":1395,"circa":true,"place":"Serres","explain":"Bayezid summoned Manuel and his relatives before him at Serres, ordered their deaths and then changed his mind.","terms":["He summoned before him Manuel","ordered the death of all the Palaeologi"]},"why":"The campaign passage says Manuel was too insignificant to share the feasts and shows no contact. The Serres summons in the same chapter does. Gibbons dates it 1395; later scholars prefer winter 1393–94."}
-{"a":"bayezid-i","b":"john-fearless","verdict":"keep"}
-{"a":"broquiere","b":"philip-good","verdict":"change","kind":"grade","set":{"start":1433,"end":1433,"place":"Abbey of Pothières, Burgundy","grade":"documented","locator":"End of the journey","explain":"Back from the East in Syrian clothes, Broquière came before Duke Philip and gave him his horse, his robes and a Koran.","terms":["My lord received me with much kindness","abbey of Poictiers"]},"why":"The prologue gives only his office; the closing pages describe the meeting itself."}
-{"a":"broquiere","b":"durad-brankovic","verdict":"keep"}
-{"a":"mehmed-ii","b":"gennadios","verdict":"keep"}
-{"a":"mehmed-ii","b":"gentile-bellini","verdict":"keep"}
-{"a":"gentile-bellini","b":"giovanni-bellini","verdict":"keep"}
-{"a":"suleiman","b":"roxelana","verdict":"change","kind":"overstated","set":{"explain":"Suleiman settled a dowry on Roxelana, once a slave in his household, and so made her his lawful wife."},"why":"Busbecq says she gained freedom by law after bearing a son, not that Suleiman chose to free her."}
-{"a":"suleiman","b":"ibrahim-pasha","verdict":"keep"}
-{"a":"suleiman","b":"barbarossa","verdict":"keep"}
-{"a":"suleiman","b":"lisle-adam","verdict":"keep"}
-{"a":"lisle-adam","b":"henry-viii","verdict":"keep"}
-{"a":"busbecq","b":"suleiman","verdict":"keep"}
-{"a":"busbecq","b":"rustem-pasha","verdict":"keep"}
-{"a":"leo-africanus","b":"leo-x","verdict":"keep"}
-{"a":"dallam","b":"mehmed-iii","verdict":"keep"}
-{"a":"sidi-ali","b":"suleiman","verdict":"keep"}
-{"a":"sidi-ali","b":"humayun","verdict":"keep"}
-{"a":"sidi-ali","b":"akbar","verdict":"keep"}
-{"a":"jenkinson","b":"ivan-iv","verdict":"keep"}
-{"a":"jenkinson","b":"tahmasp-i","verdict":"keep"}
-{"a":"anthony-sherley","b":"shah-abbas","verdict":"keep"}
-{"a":"robert-sherley","b":"shah-abbas","verdict":"keep"}
-{"a":"anthony-sherley","b":"robert-sherley","verdict":"keep"}
-{"a":"anthony-sherley","b":"rudolf-ii","verdict":"keep"}
-{"a":"robert-sherley","b":"paul-v","verdict":"keep"}
-{"a":"robert-sherley","b":"james-vi-i","verdict":"keep"}
-{"a":"robert-sherley","b":"charles-i","verdict":"keep"}
-{"a":"della-valle","b":"shah-abbas","verdict":"keep"}
-{"a":"sidi-ali","b":"tahmasp-i","verdict":"keep"}
-{"a":"hasdai","b":"abd-al-rahman-iii","verdict":"keep"}
-{"a":"hasdai","b":"sancho-i-leon","verdict":"keep"}
-{"a":"hasdai","b":"toda-navarre","verdict":"keep"}
-{"a":"sancho-i-leon","b":"abd-al-rahman-iii","verdict":"keep"}
-{"a":"toda-navarre","b":"abd-al-rahman-iii","verdict":"keep"}
-{"a":"alvares","b":"lebna-dengel","verdict":"keep"}
-{"a":"alvares","b":"covilha","verdict":"keep"}
-{"a":"covilha","b":"john-ii-portugal","verdict":"keep"}
-{"a":"covilha","b":"manuel-i-portugal","verdict":"keep"}
-{"a":"idrisi","b":"roger-ii","verdict":"keep"}
-{"a":"francis-assisi","b":"al-kamil","verdict":"keep"}
-{"a":"frederick-ii","b":"fakhr-ad-din","verdict":"keep"}
-{"a":"fakhr-ad-din","b":"al-kamil","verdict":"change","kind":"overstated","set":{"start":1228,"end":1229,"place":"Nablus","explain":"Al-Kamil, camped at Nablus with his army, sent his emir Fakhr ad-Din to Frederick with gifts and used him as his negotiator."},"why":"Kantorowicz only guesses that Fakhr ad-Din told his master about Frederick, and these pages do not support a start in 1226."}
+{"a": "saladin", "b": "baha-ad-din", "verdict": "keep"}
+{"a": "saladin", "b": "al-adil", "verdict": "keep"}
+{"a": "saladin", "b": "reynald-chatillon", "verdict": "keep"}
+{"a": "saladin", "b": "guy-lusignan", "verdict": "keep"}
+{"a": "al-adil", "b": "richard-i-england", "verdict": "keep"}
+{"a": "usama", "b": "fulk", "verdict": "keep"}
+{"a": "usama", "b": "zengi", "verdict": "change", "kind": "overstated", "set": {"start": 1137, "end": 1137, "circa": true, "place": "Rafaniyya, Syria", "explain": "While besieging Rafaniyya, Zengi called Usama to him and asked about a captured Frankish horse, which Usama then handed over.", "terms": ["in the presence of the atabek", "what has become of thy horse"]}, "why": "The passage is one conversation at the siege of Rafaniyya, c. 1137, when Usama was about 42, not \"a young officer\"."}
+{"a": "usama", "b": "nur-ad-din", "verdict": "keep"}
+{"a": "usama", "b": "saladin", "verdict": "change", "kind": "overstated", "set": {"explain": "Saladin called the elderly Usama back to Damascus, gave him a palace there and valued his advice.", "terms": ["installed him in a palace in Damascus", "in matters of counsel and advice"]}, "why": "Hitti calls Usama’s son Saladin’s table companion; of Usama himself he says only that Saladin prized his counsel."}
+{"a": "al-fadil", "b": "saladin", "verdict": "keep"}
+{"a": "maimonides", "b": "al-fadil", "verdict": "keep"}
+{"a": "avicenna", "b": "al-juzjani", "verdict": "keep"}
+{"a": "avicenna", "b": "ala-al-dawla", "verdict": "keep"}
+{"a": "ibn-tufayl", "b": "abu-yaqub-yusuf", "verdict": "keep"}
+{"a": "averroes", "b": "abu-yaqub-yusuf", "verdict": "keep"}
+{"a": "averroes", "b": "ibn-tufayl", "verdict": "keep"}
+{"a": "ibn-arabi", "b": "averroes", "verdict": "keep"}
+{"a": "nizam-al-mulk", "b": "alp-arslan", "verdict": "keep"}
+{"a": "nizam-al-mulk", "b": "malik-shah", "verdict": "keep"}
+{"a": "alp-arslan", "b": "malik-shah", "verdict": "keep"}
+{"a": "al-ghazali", "b": "nizam-al-mulk", "verdict": "keep"}
+{"a": "al-ghazali", "b": "malik-shah", "verdict": "keep"}
+{"a": "alp-arslan", "b": "romanos-iv", "verdict": "keep"}
+{"a": "romanos-iv", "b": "alexios-i", "verdict": "keep"}
+{"a": "charlemagne", "b": "jesse-amiens", "verdict": "keep"}
+{"a": "jesse-amiens", "b": "irene-athens", "verdict": "remove", "kind": "no-meeting", "why": "The annals say only that Jesse was sent. No account names him in Irene’s presence, she fell soon after the Frankish envoys arrived, and Jesse’s Wikipedia article, citing modern scholarship, says they never met her."}
+{"a": "irene-athens", "b": "staurakios-eunuch", "verdict": "keep"}
+{"a": "staurakios-eunuch", "b": "harun-al-rashid", "verdict": "remove", "kind": "no-meeting", "why": "Theophanes says \"the Arabs\" seized Staurakios when he came to negotiate. It never puts him before Harun, and the gifts passed between Harun and Irene."}
+{"a": "al-mahdi", "b": "harun-al-rashid", "verdict": "change", "kind": "source", "set": {"start": 780, "end": 780, "place": "Mesopotamia, Syria and Cilicia", "grade": "documented", "source": "40-eb-caliphate", "locator": "The Abbasids, Reign of Mahdi", "explain": "Al-Mahdi took his son Harun with him when he led his army north to Cilicia in 780, then gave him a force of his own.", "terms": ["taking with him his second son H", "early spring of 780"]}, "why": "The cited page gives only kinship and a succession plan; the Caliphate article describes them travelling together."}
+{"a": "al-adil", "b": "al-kamil", "verdict": "keep"}
+{"a": "harun-al-rashid", "b": "al-mamun", "verdict": "change", "kind": "place", "set": {"start": 808, "end": 809, "circa": false, "place": "On the road from Baghdad to Khorasan", "grade": "documented", "locator": "The Abbasids, Reign of Harun", "explain": "Harun took his son al-Ma’mun with him when he set out to deal with a revolt in the east, and died on the journey.", "terms": ["taking with him his second son Mamun", "set out himself to Khorasan"]}, "why": "The oath passage never says father and son were together in Mecca, only that the deed was hung in the Kaaba. The same article describes them setting out together."}
+{"a": "timothy-i", "b": "al-mahdi", "verdict": "keep"}
+{"a": "john-grammarian", "b": "theophilos", "verdict": "keep"}
+{"a": "john-grammarian", "b": "al-mamun", "verdict": "keep"}
+{"a": "ibn-battuta", "b": "andronikos-iii", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "explain": "Ibn Battuta says he was searched, led before the emperor and questioned about the holy places, but he misnames the royal family and some critics think he never made the trip."}, "why": "Gibb’s foreword says some critics regard the Constantinople journey as fictitious, though he accepts it. The text calls the emperor son of \"Jirjis\" and describes meeting a former emperor who was already dead."}
+{"a": "ibn-battuta", "b": "orhan", "verdict": "keep"}
+{"a": "ibn-battuta", "b": "ozbeg-khan", "verdict": "keep"}
+{"a": "ibn-battuta", "b": "mansa-sulayman", "verdict": "keep"}
+{"a": "ibn-battuta", "b": "abu-inan", "verdict": "change", "kind": "overstated", "set": {"explain": "Back in Morocco after his travels in the East, Ibn Battuta presented himself to Abu Inan in Fez and was struck by the sultan’s dignity."}, "why": "His travels did not end in 1349: he went on to Spain and Mali."}
+{"a": "andronikos-iii", "b": "andronikos-ii", "verdict": "keep"}
+{"a": "andronikos-iii", "b": "john-vi-kantakouzenos", "verdict": "keep"}
+{"a": "orhan", "b": "john-vi-kantakouzenos", "verdict": "keep"}
+{"a": "ibn-khaldun", "b": "abu-inan", "verdict": "keep"}
+{"a": "ibn-khaldun", "b": "peter-castile", "verdict": "keep"}
+{"a": "ibn-khaldun", "b": "ibn-al-khatib", "verdict": "keep"}
+{"a": "ibn-khaldun", "b": "timur", "verdict": "keep"}
+{"a": "mansa-musa", "b": "al-nasir-muhammad", "verdict": "keep"}
+{"a": "abulfeda", "b": "al-nasir-muhammad", "verdict": "keep"}
+{"a": "clavijo", "b": "timur", "verdict": "keep"}
+{"a": "schiltberger", "b": "bayezid-i", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "explain": "Captured at Nicopolis as a teenager, Schiltberger was taken into Bayezid’s palace and made one of the runners who went before him."}, "why": "The relationship makes contact hard to doubt, but no exchange between them is described; it was the sultan’s son who spared him. His count of twelve years is impossible, so \"rode with him for years\" is unsafe."}
+{"a": "schiltberger", "b": "timur", "verdict": "remove", "kind": "no-meeting", "why": "He says only that he became Timur’s prisoner and rode after him, as one captive in a huge army. No contact between the two is described."}
+{"a": "bayezid-i", "b": "timur", "verdict": "change", "kind": "source", "set": {"start": 1402, "end": 1402, "place": "Near Ankara", "source": "40-gibbons", "locator": "Ch. 4, section 17", "explain": "Captured at the battle of Ankara, Bayezid was brought before Timur that night and at first treated with the honour due to a ruler.", "terms": ["Bayezid was brought before his conqueror", "accorded him every honour"]}, "why": "Schiltberger reports the capture but no face-to-face meeting; Gibbons describes one."}
+{"a": "manuel-ii", "b": "bayezid-i", "verdict": "change", "kind": "no-meeting", "set": {"start": 1393, "end": 1395, "circa": true, "place": "Serres", "explain": "Bayezid summoned Manuel and his relatives before him at Serres, ordered their deaths and then changed his mind.", "terms": ["He summoned before him Manuel", "ordered the death of all the Palaeologi"]}, "why": "The campaign passage says Manuel was too insignificant to share the feasts and shows no contact. The Serres summons in the same chapter does. Gibbons dates it 1395; later scholars prefer winter 1393–94."}
+{"a": "bayezid-i", "b": "john-fearless", "verdict": "keep"}
+{"a": "broquiere", "b": "philip-good", "verdict": "change", "kind": "grade", "set": {"start": 1433, "end": 1433, "place": "Abbey of Pothières, Burgundy", "grade": "documented", "locator": "End of the journey", "explain": "Back from the East in Syrian clothes, Broquière came before Duke Philip and gave him his horse, his robes and a Koran.", "terms": ["My lord received me with much kindness", "abbey of Poictiers"]}, "why": "The prologue gives only his office; the closing pages describe the meeting itself."}
+{"a": "broquiere", "b": "durad-brankovic", "verdict": "keep"}
+{"a": "mehmed-ii", "b": "gennadios", "verdict": "keep"}
+{"a": "mehmed-ii", "b": "gentile-bellini", "verdict": "keep"}
+{"a": "gentile-bellini", "b": "giovanni-bellini", "verdict": "keep"}
+{"a": "suleiman", "b": "roxelana", "verdict": "change", "kind": "overstated", "set": {"explain": "Suleiman settled a dowry on Roxelana, once a slave in his household, and so made her his lawful wife."}, "why": "Busbecq says she gained freedom by law after bearing a son, not that Suleiman chose to free her."}
+{"a": "suleiman", "b": "ibrahim-pasha", "verdict": "keep"}
+{"a": "suleiman", "b": "barbarossa", "verdict": "keep"}
+{"a": "suleiman", "b": "lisle-adam", "verdict": "keep"}
+{"a": "lisle-adam", "b": "henry-viii", "verdict": "keep"}
+{"a": "busbecq", "b": "suleiman", "verdict": "keep"}
+{"a": "busbecq", "b": "rustem-pasha", "verdict": "keep"}
+{"a": "leo-africanus", "b": "leo-x", "verdict": "keep"}
+{"a": "dallam", "b": "mehmed-iii", "verdict": "keep"}
+{"a": "sidi-ali", "b": "suleiman", "verdict": "keep"}
+{"a": "sidi-ali", "b": "humayun", "verdict": "keep"}
+{"a": "sidi-ali", "b": "akbar", "verdict": "keep"}
+{"a": "jenkinson", "b": "ivan-iv", "verdict": "keep"}
+{"a": "jenkinson", "b": "tahmasp-i", "verdict": "keep"}
+{"a": "anthony-sherley", "b": "shah-abbas", "verdict": "keep"}
+{"a": "robert-sherley", "b": "shah-abbas", "verdict": "keep"}
+{"a": "anthony-sherley", "b": "robert-sherley", "verdict": "keep"}
+{"a": "anthony-sherley", "b": "rudolf-ii", "verdict": "keep"}
+{"a": "robert-sherley", "b": "paul-v", "verdict": "keep"}
+{"a": "robert-sherley", "b": "james-vi-i", "verdict": "keep"}
+{"a": "robert-sherley", "b": "charles-i", "verdict": "keep"}
+{"a": "della-valle", "b": "shah-abbas", "verdict": "keep"}
+{"a": "sidi-ali", "b": "tahmasp-i", "verdict": "keep"}
+{"a": "hasdai", "b": "abd-al-rahman-iii", "verdict": "keep"}
+{"a": "hasdai", "b": "sancho-i-leon", "verdict": "keep"}
+{"a": "hasdai", "b": "toda-navarre", "verdict": "keep"}
+{"a": "sancho-i-leon", "b": "abd-al-rahman-iii", "verdict": "keep"}
+{"a": "toda-navarre", "b": "abd-al-rahman-iii", "verdict": "keep"}
+{"a": "alvares", "b": "lebna-dengel", "verdict": "keep"}
+{"a": "alvares", "b": "covilha", "verdict": "keep"}
+{"a": "covilha", "b": "john-ii-portugal", "verdict": "keep"}
+{"a": "covilha", "b": "manuel-i-portugal", "verdict": "keep"}
+{"a": "idrisi", "b": "roger-ii", "verdict": "keep"}
+{"a": "francis-assisi", "b": "al-kamil", "verdict": "keep"}
+{"a": "frederick-ii", "b": "fakhr-ad-din", "verdict": "keep"}
+{"a": "fakhr-ad-din", "b": "al-kamil", "verdict": "change", "kind": "overstated", "set": {"start": 1228, "end": 1229, "place": "Nablus", "explain": "Al-Kamil, camped at Nablus with his army, sent his emir Fakhr ad-Din to Frederick with gifts and used him as his negotiator."}, "why": "Kantorowicz only guesses that Fakhr ad-Din told his master about Frederick, and these pages do not support a start in 1226."}

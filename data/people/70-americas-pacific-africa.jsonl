@@ -40,7 +40,7 @@
 {"id": "simon-bolivar", "name": "Simón Bolívar", "wiki": "Simón Bolívar", "born": 1783, "died": 1830, "region": "Latin America", "role": "Liberator of northern South America"}
 {"id": "jose-san-martin", "name": "José de San Martín", "wiki": "José de San Martín", "born": 1778, "died": 1850, "region": "Latin America", "role": "Liberator of Argentina, Chile and Peru"}
 {"id": "toussaint-louverture", "name": "Toussaint Louverture", "wiki": "Toussaint Louverture", "born": 1743, "died": 1803, "region": "Latin America", "role": "Leader of the Haitian Revolution"}
-{"id": "isaac-louverture", "name": "Isaac Louverture", "wiki": "Isaac Louverture", "born": 1784, "died": 1854, "bornCirca": true, "diedCirca": true, "region": "Latin America", "role": "Son of Toussaint Louverture"}
+{"id": "isaac-louverture", "name": "Isaac Louverture", "wiki": "Isaac Louverture", "born": 1786, "died": 1854, "bornCirca": true, "diedCirca": true, "region": "Latin America", "role": "Son of Toussaint Louverture", "qid": "Q111127822"}
 {"id": "john-brown", "name": "John Brown", "wiki": "John Brown (abolitionist)", "born": 1800, "died": 1859, "region": "North America", "role": "Militant abolitionist"}
 {"id": "harriet-beecher-stowe", "name": "Harriet Beecher Stowe", "wiki": "Harriet Beecher Stowe", "born": 1811, "died": 1896, "region": "North America", "role": "Author of Uncle Tom's Cabin"}
 {"id": "harriet-tubman", "name": "Harriet Tubman", "wiki": "Harriet Tubman", "born": 1820, "died": 1913, "bornCirca": true, "region": "North America", "role": "Rescuer of enslaved people"}

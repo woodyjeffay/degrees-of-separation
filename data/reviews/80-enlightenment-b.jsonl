@@ -1,0 +1,81 @@
+{"a": "joseph-haydn", "b": "beethoven", "verdict": "keep"}
+{"a": "goethe", "b": "beethoven", "verdict": "change", "kind": "overstated", "set": {"explain": "They met at the spa town of Teplitz and went on an outing together. Goethe spent two evenings with Beethoven and praised his playing."}, "why": "The passage has evenings on 21 and 23 July but notes playing on one of them only."}
+{"a": "beethoven", "b": "ignaz-moscheles", "verdict": "keep"}
+{"a": "ignaz-moscheles", "b": "felix-mendelssohn", "verdict": "keep"}
+{"a": "ignaz-moscheles", "b": "frederic-chopin", "verdict": "keep"}
+{"a": "ignaz-moscheles", "b": "walter-scott", "verdict": "change", "kind": "terms", "set": {"explain": "Scott, lame with gout, opened his own front door to Moscheles and his wife and gave them breakfast.", "terms": ["He opened the door himself", "We sat down to breakfast"]}, "why": "The cited sentence only says they became acquainted. The next page describes the visit itself; only Moscheles was performing."}
+{"a": "goethe", "b": "felix-mendelssohn", "verdict": "change", "kind": "overstated", "set": {"locator": "Weimar, letter of 21 to 24 May 1830", "explain": "Mendelssohn stayed on in Weimar at the old poet's request, saw him every day and played the piano for him.", "terms": ["I have consequently been with him every day", "I am to play over to him to-day"]}, "why": "The stored phrase is a plan for later that day. The same letter shows daily visits and playing already done."}
+{"a": "goethe", "b": "clara-schumann", "verdict": "keep"}
+{"a": "goethe", "b": "friedrich-schiller", "verdict": "keep"}
+{"a": "goethe", "b": "alexander-humboldt", "verdict": "keep"}
+{"a": "goethe", "b": "madame-de-stael", "verdict": "keep"}
+{"a": "friedrich-schiller", "b": "madame-de-stael", "verdict": "keep"}
+{"a": "clara-schumann", "b": "franz-liszt", "verdict": "keep"}
+{"a": "clara-schumann", "b": "frederic-chopin", "verdict": "keep"}
+{"a": "clara-schumann", "b": "johannes-brahms", "verdict": "change", "kind": "overstated", "set": {"explain": "Brahms played his own music to the Schumanns in the afternoon and dined with them that evening."}, "why": "He played in the afternoon and dined that evening; the diary does not say he stayed on between."}
+{"a": "hans-christian-andersen", "b": "clara-schumann", "verdict": "change", "kind": "overstated", "set": {"explain": "Andersen spent an evening at the Schumanns' in Leipzig, where Clara made music with a singer while he and Robert were the only listeners."}, "why": "The passage does not say that the songs performed that night were the ones set to Andersen's words."}
+{"a": "hans-christian-andersen", "b": "victor-hugo", "verdict": "keep"}
+{"a": "hans-christian-andersen", "b": "charles-dickens", "verdict": "keep"}
+{"a": "hans-christian-andersen", "b": "felix-mendelssohn", "verdict": "change", "kind": "source", "set": {"locator": "Ch. 8, 1846 journey"}, "why": "The passage is in chapter 8, not chapter 7."}
+{"a": "frederic-chopin", "b": "franz-liszt", "verdict": "keep"}
+{"a": "frederic-chopin", "b": "george-sand", "verdict": "change", "kind": "terms", "set": {"explain": "Chopin caught up with Sand and her children at Perpignan, and they sailed on together to Majorca.", "terms": ["Chopin arrived at Perpignan last night", "took ship for Palma"]}, "why": "The cited line gives only an intention to travel. Sand's letter a few pages on shows them together on the way."}
+{"a": "richard-wagner", "b": "heinrich-heine", "verdict": "change", "kind": "overstated", "set": {"explain": "At the writer Heinrich Laube's home in Paris, Heine joked so good-naturedly about Wagner's odd situation that Wagner laughed too."}, "why": "The jokes were about Wagner's odd situation; it was Laube who talked about his hopes in Paris. \"Penniless\" is not in the passage."}
+{"a": "richard-wagner", "b": "franz-liszt", "verdict": "keep"}
+{"a": "richard-wagner", "b": "johannes-brahms", "verdict": "keep"}
+{"a": "richard-wagner", "b": "ivan-turgenev", "verdict": "change", "kind": "date", "set": {"start": 1863, "end": 1863, "circa": false}, "why": "The visit fell between the Karlsruhe concert of 14 November and its repeat a week later, in 1863."}
+{"a": "richard-wagner", "b": "friedrich-nietzsche", "verdict": "keep"}
+{"a": "tchaikovsky", "b": "johannes-brahms", "verdict": "keep"}
+{"a": "tchaikovsky", "b": "leo-tolstoy", "verdict": "keep"}
+{"a": "leo-tolstoy", "b": "ivan-turgenev", "verdict": "keep"}
+{"a": "george-eliot", "b": "franz-liszt", "verdict": "keep"}
+{"a": "george-eliot", "b": "charles-dickens", "verdict": "keep"}
+{"a": "george-eliot", "b": "thomas-huxley", "verdict": "keep"}
+{"a": "charles-dickens", "b": "victor-hugo", "verdict": "keep"}
+{"a": "charles-dickens", "b": "thomas-carlyle", "verdict": "keep"}
+{"a": "charles-dickens", "b": "thackeray", "verdict": "keep"}
+{"a": "thomas-carlyle", "b": "giuseppe-mazzini", "verdict": "keep"}
+{"a": "giuseppe-mazzini", "b": "giuseppe-garibaldi", "verdict": "change", "kind": "date", "set": {"start": 1854, "end": 1854, "circa": false, "source": "80-trevelyan-thousand", "locator": "Ch. 1, February 1854", "explain": "When his ship reached London, Garibaldi went to find Mazzini, who wanted him to lead a rising in Sicily.", "terms": ["landed in London docks", "interview with Mazzini"]}, "why": "King gives no date and the stored range starts two years too early. Trevelyan dates the meeting to February 1854, when Garibaldi's ship reached London."}
+{"a": "gladstone", "b": "giuseppe-garibaldi", "verdict": "keep"}
+{"a": "gladstone", "b": "william-wordsworth", "verdict": "keep"}
+{"a": "karl-marx", "b": "friedrich-engels", "verdict": "keep"}
+{"a": "lord-byron", "b": "percy-shelley", "verdict": "keep"}
+{"a": "lord-byron", "b": "mary-shelley", "verdict": "change", "kind": "source", "set": {"start": 1816, "end": 1816, "place": "Lake Geneva", "source": "80-frankenstein-1831", "locator": "Author's introduction", "explain": "Kept indoors by rain, Byron proposed that each of the party write a ghost story, and Mary's attempt became Frankenstein.", "terms": ["We will each write a ghost story", "There were four of us"]}, "why": "Trelawny says only that both lived at Albaro and that Byron treated her badly over money. Her own 1831 introduction describes their time together."}
+{"a": "lord-byron", "b": "madame-de-stael", "verdict": "keep"}
+{"a": "lord-byron", "b": "george-iv", "verdict": "keep"}
+{"a": "lord-byron", "b": "walter-scott", "verdict": "keep"}
+{"a": "lord-byron", "b": "ali-pasha-ioannina", "verdict": "keep"}
+{"a": "mary-shelley", "b": "william-godwin", "verdict": "keep"}
+{"a": "mary-shelley", "b": "percy-shelley", "verdict": "keep"}
+{"a": "mary-wollstonecraft", "b": "william-godwin", "verdict": "keep"}
+{"a": "samuel-taylor-coleridge", "b": "william-wordsworth", "verdict": "keep"}
+{"a": "samuel-taylor-coleridge", "b": "john-keats", "verdict": "keep"}
+{"a": "samuel-taylor-coleridge", "b": "humphry-davy", "verdict": "keep"}
+{"a": "william-wordsworth", "b": "walter-scott", "verdict": "keep"}
+{"a": "walter-scott", "b": "george-iv", "verdict": "keep"}
+{"a": "walter-scott", "b": "duke-wellington", "verdict": "keep"}
+{"a": "walter-scott", "b": "humphry-davy", "verdict": "change", "kind": "place", "set": {"place": "Near Newark Castle, Yarrow"}, "why": "The fall happened on the hills by Newark Castle, not at Abbotsford itself."}
+{"a": "walter-scott", "b": "mary-somerville", "verdict": "keep"}
+{"a": "humphry-davy", "b": "michael-faraday", "verdict": "keep"}
+{"a": "humphry-davy", "b": "alexander-humboldt", "verdict": "keep"}
+{"a": "michael-faraday", "b": "prince-albert", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "The passage records a private lecture for the prince but no exchange between the two."}
+{"a": "charles-babbage", "b": "ada-lovelace", "verdict": "keep"}
+{"a": "charles-babbage", "b": "alexander-humboldt", "verdict": "change", "kind": "overstated", "set": {"explain": "Humboldt invited Babbage to breakfast in Berlin and told him about a great meeting of scientists due there in a few weeks."}, "why": "The breakfast came some weeks before the gathering, not during it."}
+{"a": "charles-babbage", "b": "prince-albert", "verdict": "keep"}
+{"a": "charles-babbage", "b": "mary-somerville", "verdict": "keep"}
+{"a": "mary-somerville", "b": "ada-lovelace", "verdict": "change", "kind": "overstated", "set": {"explain": "Ada often came to stay with Somerville, who advised her to study mathematics."}, "why": "The passage says Ada asked for explanations in writing, so the help was not given face to face."}
+{"a": "mary-somerville", "b": "georges-cuvier", "verdict": "keep"}
+{"a": "mary-somerville", "b": "lafayette", "verdict": "keep"}
+{"a": "charles-darwin", "b": "alexander-humboldt", "verdict": "keep"}
+{"a": "charles-darwin", "b": "charles-babbage", "verdict": "keep"}
+{"a": "charles-darwin", "b": "thomas-carlyle", "verdict": "keep"}
+{"a": "charles-darwin", "b": "charles-lyell", "verdict": "keep"}
+{"a": "charles-darwin", "b": "joseph-hooker", "verdict": "keep"}
+{"a": "charles-darwin", "b": "thomas-huxley", "verdict": "keep"}
+{"a": "thomas-huxley", "b": "joseph-hooker", "verdict": "change", "kind": "grade", "set": {"start": 1860, "end": 1860, "circa": false, "place": "Oxford", "grade": "documented", "locator": "Ch. 14", "explain": "After the famous debate on evolution at Oxford they walked away together, and Huxley said it had changed his mind about public speaking.", "terms": ["Hooker and I walked away from the meeting together"]}, "why": "The cited line only calls them friends. A letter by Huxley in the same volume describes the two together after the 1860 debate."}
+{"a": "thomas-huxley", "b": "alfred-russel-wallace", "verdict": "keep"}
+{"a": "thomas-huxley", "b": "thomas-carlyle", "verdict": "keep"}
+{"a": "ira-aldridge", "b": "taras-shevchenko", "verdict": "keep"}
+{"a": "joseph-banks", "b": "johann-ludwig-burckhardt", "verdict": "change", "kind": "source", "set": {"source": "80-burckhardt-nubia", "locator": "Memoir, pp. iv to v", "explain": "Burckhardt came to London with a letter of introduction to Banks, got to know leaders of the African Association and offered Banks his services as an explorer.", "terms": ["acquaintance with some of the leading members", "his services to Sir Joseph Banks"], "place": "London"}, "why": "The dictionary mentions only a letter of introduction. The memoir in Travels in Nubia says he made his offer to Banks, though it describes no meeting."}
+{"a": "johann-ludwig-burckhardt", "b": "muhammad-ali-egypt", "verdict": "change", "kind": "terms", "set": {"locator": "Residence at Tayf, August 1814", "explain": "At Taif Burckhardt kissed the pasha's hand, sat down beside a judge, and later talked politics with him for two or three hours.", "terms": ["and kissed his hand", "He made a sign for me to sit down"]}, "why": "The cited line recalls earlier visits in Cairo. The interview at Taif is described in full later."}
+{"a": "rifaa-al-tahtawi", "b": "silvestre-de-sacy", "verdict": "keep"}
+{"a": "rifaa-al-tahtawi", "b": "muhammad-ali-egypt", "verdict": "remove", "kind": "no-meeting", "why": "The encyclopedia says he submitted a translation and was paid and promoted, which could all have been done through officials. No source I could open puts the two together."}
