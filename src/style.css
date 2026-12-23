@@ -112,6 +112,7 @@ h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); margin-top: clamp(1rem, 4v
 .about p, .about ul, .about dl { margin: 0.75rem 0 0; }
 .about dt { font-weight: 700; margin-top: 0.6rem; }
 .about dd { margin: 0; }
+.about details { margin-top: 0.9rem; }
 .about summary { cursor: pointer; font-weight: 700; color: var(--life); }
 .about table { margin-top: 1rem; border-collapse: collapse; width: 100%; font-size: 1.0625rem; line-height: 1.3; }
 .about th, .about td { text-align: left; vertical-align: top; padding: 0.45rem 0.75rem 0.45rem 0; border-top: 1px solid var(--line); }

@@ -33,7 +33,9 @@ export function About() {
       <section id="checked">
         <h2>How it was checked</h2>
         <p>The {links.length.toLocaleString('en')} meetings between {people.length.toLocaleString('en')} people were gathered and checked by AI agents, not by historians. Every meeting had to be found in a passage of a named source. A second agent then reopened that source and tried to prove the meeting wrong. Dates that cannot be true, such as a meeting before someone’s birth, are rejected automatically.</p>
-        <p>Last, {audit.links.length} meetings were drawn at random and read against their sources once more, also by AI. <strong>{faults.length} of the {audit.links.length} had a fault ({percent(faults.length)})</strong>. In {unfounded.length} of those, the meeting itself was not supported; in the rest, a detail was wrong. The faults found were corrected, so expect a similar share among meetings outside the sample.</p>
+        <p>Last, {audit.links.length} meetings were drawn at random and read against their sources once more, also by AI. <strong>{faults.length} of the {audit.links.length} had a fault ({percent(faults.length)})</strong>. {unfounded.length === 0
+          ? 'In each case a detail such as the date was wrong, but the source did support the meeting.'
+          : `In ${unfounded.length} of those, the source did not support the meeting at all. In the rest, a detail such as the date was wrong.`} We corrected what we found, so expect a similar share of faults among the meetings we did not sample.</p>
         <details>
           <summary>See all {audit.links.length} audited meetings</summary>
           <table>
@@ -51,7 +53,7 @@ export function About() {
         <section id="weakest">
           <h2>Where the long chain could break</h2>
           <p>The chain from {name(DEFAULT.from)} to {name(DEFAULT.to)} has {longest.links.length} meetings, and none is disputed. We expected it to break in the early Middle Ages, but Bede and the Frankish writers carry it through.</p>
-          <p>The thinnest stretch is the third century. The only undisputed way we found across it leaves Rome: Persia’s King Shapur I captured the emperor Valerian in 260, and Shapur’s great-grandson Hormizd later fled to the Roman court. The three steps from Shapur to that Hormizd are fathers and sons, graded near certain because no source describes them together.</p>
+          <p>The thinnest stretch is the third century. The only undisputed way we found across it leaves Rome: Persia’s King Shapur I captured the emperor Valerian in 260, and Shapur’s great-grandson Hormizd later fled to the Roman court. The three steps from Shapur to that Hormizd are fathers and sons, graded near certain because no early source describes them together.</p>
           <p>If that fails, two people might bridge the gap. The philosopher Iamblichus may have studied under Porphyry, but the account was written about a century later and scholars disagree about it. A priest named Faustus suffered with Bishop Peter of Alexandria around 311, and a Faustus stood trial beside an earlier bishop in 257, but nobody can be sure they were the same man.</p>
           <details>
             <summary>See the {needed.length} meetings with no way round them</summary>
