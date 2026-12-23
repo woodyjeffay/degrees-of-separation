@@ -1,0 +1,49 @@
+export type Grade = 'documented' | 'near-certain' | 'disputed'
+
+/** Years are integers. BC years are negative: 44 BC is -44. There is no year 0. */
+export interface Person {
+  id: string
+  name: string
+  /** English Wikipedia title. Used only to look up dates on Wikidata for cross-checking. */
+  wiki: string
+  qid: string
+  /** Earliest plausible birth year. */
+  born: number
+  /** Latest plausible death year. */
+  died: number
+  bornCirca?: boolean
+  diedCirca?: boolean
+  region: string
+  role: string
+}
+
+export interface Source {
+  id: string
+  title: string
+  author: string
+  /** primary: written by a participant or an early historian. scholarly: modern reference work or history. */
+  kind: 'primary' | 'scholarly'
+  /** Year the text was finished. */
+  written: number
+  url: string
+}
+
+export interface Link {
+  a: string
+  b: string
+  start: number
+  end: number
+  /** True when the year is an estimate rather than given by the source. */
+  circa?: boolean
+  place: string
+  grade: Grade
+  /** Id of the source, and where in it to look. */
+  source: string
+  locator: string
+  /** The exact page, when it differs from the source's main address. */
+  url?: string
+  /** One sentence, in our own words. */
+  explain: string
+  /** Words that must occur close together in the source text. Used by the source checker. */
+  terms: string[]
+}

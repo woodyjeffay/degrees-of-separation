@@ -1,0 +1,29 @@
+{"id":"plutarch-antony","title":"Life of Antony","author":"Plutarch","kind":"primary","written":110,"url":"http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Antony*.html"}
+{"id":"suet-julius","title":"The Deified Julius","author":"Suetonius","kind":"primary","written":121,"url":"http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html"}
+{"id":"suet-claudius","title":"The Deified Claudius","author":"Suetonius","kind":"primary","written":121,"url":"http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html"}
+{"id":"suet-vespasian","title":"The Deified Vespasian","author":"Suetonius","kind":"primary","written":121,"url":"http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Vespasian*.html"}
+{"id":"pliny-letters","title":"Letters","author":"Pliny the Younger","kind":"primary","written":112,"url":"https://www.gutenberg.org/cache/epub/2811/pg2811.txt"}
+{"id":"dio-69","title":"Roman History, Book 69","author":"Cassius Dio","kind":"primary","written":229,"url":"http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/69*.html"}
+{"id":"dio-72","title":"Roman History, Book 72","author":"Cassius Dio","kind":"primary","written":229,"url":"http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/72*.html"}
+{"id":"dio-73","title":"Roman History, Book 73","author":"Cassius Dio","kind":"primary","written":229,"url":"http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/73*.html"}
+{"id":"dio-80","title":"Roman History, Book 80","author":"Cassius Dio","kind":"primary","written":229,"url":"http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/80*.html"}
+{"id":"eusebius-he6","title":"Church History, Book 6","author":"Eusebius of Caesarea","kind":"primary","written":325,"url":"https://www.newadvent.org/fathers/250106.htm"}
+{"id":"eusebius-vc4","title":"Life of Constantine, Book 4","author":"Eusebius of Caesarea","kind":"primary","written":339,"url":"https://www.newadvent.org/fathers/25024.htm"}
+{"id":"eunapius","title":"Lives of the Philosophers and Sophists","author":"Eunapius","kind":"primary","written":399,"url":"https://www.tertullian.org/fathers/eunapius_02_text.htm"}
+{"id":"ammianus-15","title":"Roman History, Book 15","author":"Ammianus Marcellinus","kind":"primary","written":391,"url":"http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/15*.html"}
+{"id":"socrates-3","title":"Church History, Book 3","author":"Socrates of Constantinople","kind":"primary","written":439,"url":"https://www.newadvent.org/fathers/26013.htm"}
+{"id":"socrates-5","title":"Church History, Book 5","author":"Socrates of Constantinople","kind":"primary","written":439,"url":"https://www.newadvent.org/fathers/26015.htm"}
+{"id":"sozomen-7","title":"Church History, Book 7","author":"Sozomen","kind":"primary","written":443,"url":"https://www.newadvent.org/fathers/26027.htm"}
+{"id":"sozomen-9","title":"Church History, Book 9","author":"Sozomen","kind":"primary","written":443,"url":"https://www.newadvent.org/fathers/26029.htm"}
+{"id":"procopius-wars3","title":"History of the Wars, Book 3","author":"Procopius","kind":"primary","written":551,"url":"https://www.gutenberg.org/cache/epub/16765/pg16765.txt"}
+{"id":"procopius-secret","title":"Secret History","author":"Procopius","kind":"primary","written":550,"url":"https://sourcebooks.fordham.edu/basis/procop-anec.asp"}
+{"id":"evagrius-2","title":"Ecclesiastical History, Book 2","author":"Evagrius Scholasticus","kind":"primary","written":593,"url":"https://www.tertullian.org/fathers/evagrius_2_book2.htm"}
+{"id":"evagrius-3","title":"Ecclesiastical History, Book 3","author":"Evagrius Scholasticus","kind":"primary","written":593,"url":"https://www.tertullian.org/fathers/evagrius_3_book3.htm"}
+{"id":"evagrius-5","title":"Ecclesiastical History, Book 5","author":"Evagrius Scholasticus","kind":"primary","written":593,"url":"https://www.tertullian.org/fathers/evagrius_5_book5.htm"}
+{"id":"gregory-moralia14","title":"Morals on the Book of Job, Book 14","author":"Gregory the Great","kind":"primary","written":595,"url":"http://www.lectionarycentral.com/GregoryMoralia/Book14.html"}
+{"id":"bede-1","title":"Ecclesiastical History, Book 1","author":"Bede","kind":"primary","written":731,"url":"https://sourcebooks.fordham.edu/basis/bede-book1.asp"}
+{"id":"bede-2","title":"Ecclesiastical History, Book 2","author":"Bede","kind":"primary","written":731,"url":"https://sourcebooks.fordham.edu/basis/bede-book2.asp"}
+{"id":"bede-3","title":"Ecclesiastical History, Book 3","author":"Bede","kind":"primary","written":731,"url":"https://sourcebooks.fordham.edu/basis/bede-book3.asp"}
+{"id":"bede-5","title":"Ecclesiastical History, Book 5","author":"Bede","kind":"primary","written":731,"url":"https://sourcebooks.fordham.edu/basis/bede-book5.asp"}
+{"id":"alcuin-willibrord","title":"Life of Willibrord","author":"Alcuin","kind":"primary","written":796,"url":"https://sourcebooks.fordham.edu/basis/Alcuin-willbrord.asp"}
+{"id":"einhard","title":"Life of Charlemagne","author":"Einhard","kind":"primary","written":826,"url":"https://sourcebooks.fordham.edu/basis/einhard.asp"}

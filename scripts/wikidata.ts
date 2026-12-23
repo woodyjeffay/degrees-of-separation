@@ -1,0 +1,56 @@
+// Looks up each person's Wikidata id and life dates, so ours can be cross-checked. Results are kept in data/wikidata.json.
+import { writeFileSync } from 'node:fs'
+import { load, wikidata, type WikidataRow } from './load.ts'
+
+const UA = { 'User-Agent': 'history-source-checker/1.0' }
+const get = async (u: string): Promise<any> => {
+  for (let i = 0; ; i++) {
+    const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(20000) })
+    if (r.ok) return r.json()
+    if (i === 3) throw new Error(`HTTP ${r.status}`)
+    await new Promise(f => setTimeout(f, 1500 * (i + 1)))
+  }
+}
+const chunk = <T>(xs: T[], n: number) => Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n))
+
+const { people } = load()
+const todo = [...new Set(people.map(p => p.wiki))].filter(t => t && !wikidata[t])
+const qids = new Map<string, string>()
+await Promise.all(chunk(todo, 50).map(async titles => {
+  const r = await get(`https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageprops&ppprop=wikibase_item&titles=${encodeURIComponent(titles.join('|'))}`)
+  const alias = new Map<string, string>()
+  for (const x of [...(r.query.normalized ?? []), ...(r.query.redirects ?? [])]) alias.set(x.from, x.to)
+  const byTitle = new Map(Object.values<any>(r.query.pages).map(p => [p.title, p.pageprops?.wikibase_item]))
+  for (const t of titles) {
+    let x = t
+    while (alias.has(x)) x = alias.get(x)!
+    if (byTitle.get(x)) qids.set(t, byTitle.get(x))
+  }
+}))
+const years = (claims: any[] = []) => claims.filter(c => c.rank !== 'deprecated').flatMap(c => {
+  const v = c.mainsnak.datavalue?.value
+  return v && v.precision >= 7 ? [+v.time.slice(0, v.time.indexOf('-', 1))] : []
+})
+await Promise.all(chunk([...qids], 50).map(async part => {
+  const r = await get(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${part.map(p => p[1]).join('|')}`)
+  for (const [title, qid] of part) {
+    const c = r.entities[qid]?.claims ?? {}
+    wikidata[title] = {
+      qid, born: years(c.P569), died: years(c.P570),
+      human: (c.P31 ?? []).some((x: any) => x.mainsnak.datavalue?.value?.id === 'Q5'),
+    } satisfies WikidataRow
+  }
+}))
+const sorted = Object.fromEntries(Object.entries(wikidata).sort(([a], [b]) => a < b ? -1 : 1))
+writeFileSync(new URL('../data/wikidata.json', import.meta.url), JSON.stringify(sorted, null, 0).replaceAll('},"', '},\n"') + '\n')
+
+for (const p of people) {
+  const w = wikidata[p.wiki]
+  if (!w) { console.log(`NO MATCH  ${p.id}: no Wikidata item for "${p.wiki}"`); continue }
+  if (!w.human) console.log(`NOT HUMAN ${p.id}: ${w.qid}`)
+  const far = (ys: number[], y: number, slack: number) => ys.length && !ys.some(x => Math.abs(x - y) <= slack)
+  if (!w.died.length) console.log(`NO DEATH  ${p.id}: Wikidata has no death date`)
+  if (far(w.born, p.born, p.bornCirca ? 12 : 1)) console.log(`BIRTH     ${p.id}: ours ${p.born}, Wikidata ${w.born}`)
+  if (far(w.died, p.died, p.diedCirca ? 12 : 1)) console.log(`DEATH     ${p.id}: ours ${p.died}, Wikidata ${w.died}`)
+}
+console.log(`${people.length} people checked`)
