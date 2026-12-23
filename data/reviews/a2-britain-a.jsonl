@@ -1,0 +1,40 @@
+{"a": "prince-william", "b": "jk-rowling", "verdict": "keep"}
+{"a": "prince-william", "b": "billy-connolly", "verdict": "keep"}
+{"a": "prince-william", "b": "grayson-perry", "verdict": "keep"}
+{"a": "prince-william", "b": "catherine-wales", "verdict": "keep"}
+{"a": "prince-harry", "b": "meghan-sussex", "verdict": "keep"}
+{"a": "prince-william", "b": "prince-harry", "verdict": "keep"}
+{"a": "charles-iii", "b": "meghan-sussex", "verdict": "keep"}
+{"a": "barack-obama", "b": "prince-william", "verdict": "keep"}
+{"a": "oprah-winfrey", "b": "prince-harry", "verdict": "keep"}
+{"a": "oprah-winfrey", "b": "meghan-sussex", "verdict": "keep"}
+{"a": "charles-iii", "b": "queen-camilla", "verdict": "keep"}
+{"a": "queen-camilla", "b": "paul-ogrady", "verdict": "change", "kind": "source", "set": {"source": "a2ra-ogrady-kent", "locator": "Report of 4 February 2022", "place": "Brands Hatch, Kent", "explain": "Camilla and O’Grady visited a rescue centre in Kent together, where her dog beat his in a training contest.", "terms": ["joined Paul O'Grady for a trip", "Beth went head to head with O'Grady's dog Sausage"]}, "why": "The charity’s tribute shows only that both featured in a programme, with no meeting described and no filming place. This report has them visiting the centre together. Royal.uk’s 2021-22 annual review also records the contest between their dogs."}
+{"a": "princess-anne", "b": "daniel-craig", "verdict": "keep"}
+{"a": "princess-anne", "b": "olivia-colman", "verdict": "keep"}
+{"a": "princess-anne", "b": "richard-osman", "verdict": "keep"}
+{"a": "margaret-thatcher", "b": "ronald-reagan", "verdict": "keep"}
+{"a": "margaret-thatcher", "b": "nelson-mandela", "verdict": "keep"}
+{"a": "theresa-may", "b": "elizabeth-ii", "verdict": "change", "kind": "date", "set": {"locator": "Opening paragraph"}, "why": "The page carries a publication date of 12/07/2016, so the old locator, an announcement of 13 July, does not match it. The audience itself and the year are sound."}
+{"a": "theresa-may", "b": "angela-merkel", "verdict": "keep"}
+{"a": "elizabeth-ii", "b": "mo-farah", "verdict": "keep"}
+{"a": "elizabeth-ii", "b": "terry-wogan", "verdict": "keep"}
+{"a": "elizabeth-ii", "b": "lenny-henry", "verdict": "change", "kind": "source", "set": {"source": "a2ra-henry-courier", "locator": "Report of 4 December 2015", "explain": "The queen knighted Henry for his work in drama and charity.", "terms": ["receiving a knighthood from the Queen at Windsor Castle", "recognised for services to drama and charity"]}, "why": "A dated news agency report replaces a picture library caption."}
+{"a": "charles-iii", "b": "victoria-wood", "verdict": "change", "kind": "overstated", "set": {"locator": "Photograph caption, 12 December 1997", "explain": "Charles gave Wood her OBE at the palace on behalf of the queen."}, "why": "The old sentence mentioned her young children, which the rules on children exclude. The caption is dated on the page, and the Irish Times of 13 December 1997 confirms she received the OBE the day before."}
+{"a": "elizabeth-ii", "b": "rowan-atkinson", "verdict": "change", "kind": "source", "set": {"source": "a2ra-dickens-palace", "start": 2012, "end": 2012, "place": "Buckingham Palace", "grade": "documented", "locator": "Report of the Dickens bicentenary reception", "explain": "The queen greeted Atkinson at a palace reception marking 200 years since the birth of Charles Dickens.", "terms": ["hosted a reception at Buckingham Palace", "The monarch greeted actors including Johnny English star Rowan Atkinson"]}, "why": "The diplomat’s blog never says who gave Atkinson his CBE. This report says the queen greeted him in person at an earlier event. The year follows from the bicentenary of Dickens’s birth in 1812."}
+{"a": "elizabeth-ii", "b": "danny-boyle", "verdict": "keep"}
+{"a": "charles-iii", "b": "tracey-emin", "verdict": "keep"}
+{"a": "charles-iii", "b": "idris-elba", "verdict": "keep"}
+{"a": "charles-iii", "b": "philip-pullman", "verdict": "keep"}
+{"a": "mary-berry", "b": "catherine-wales", "verdict": "keep"}
+{"a": "mary-berry", "b": "paul-hollywood", "verdict": "change", "kind": "date", "set": {"source": "a2ra-hollywood-friendship", "start": 2016, "end": 2016, "place": "Place not recorded", "locator": "Report of 18 October 2016", "explain": "Berry and Hollywood judged their last baking series together, and he said he often dropped in to see her.", "terms": ["the last one with both Mary and Paul judging", "normally I pop in to see her"]}, "why": "The old page gives no dates for their work together, so 2010 to 2016 was unsupported, and it names no place. This one ties their joint judging to the 2016 series and has Hollywood describing visits to her."}
+{"a": "nigella-lawson", "b": "paul-hollywood", "verdict": "keep"}
+{"a": "harry-hill", "b": "paul-hollywood", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded"}, "why": "The preview shows the two together on the show but does not say where it was recorded."}
+{"a": "harry-hill", "b": "louis-theroux", "verdict": "keep"}
+{"a": "harry-hill", "b": "grayson-perry", "verdict": "keep"}
+{"a": "harry-hill", "b": "jack-dee", "verdict": "keep"}
+{"a": "jack-dee", "b": "jo-brand", "verdict": "keep"}
+{"a": "sarah-millican", "b": "jo-brand", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "place": "Place not recorded", "explain": "Millican did a gig with Brand in December 2012 and noticed how excited the audience was to see her."}, "why": "Millican says they did a gig together, which makes contact hard to doubt, but she describes no exchange between them. No place is given."}
+{"a": "louis-theroux", "b": "eric-idle", "verdict": "keep"}
+{"a": "louis-theroux", "b": "tracey-emin", "verdict": "keep"}
+{"a": "louis-theroux", "b": "steve-coogan", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "The notes say Theroux sits down with Coogan, but unlike the Idle and Emin episodes they mention no studio or visit, so being in one room is likely rather than stated."}

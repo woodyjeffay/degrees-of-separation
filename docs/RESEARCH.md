@@ -31,7 +31,7 @@ Do not use the Historia Augusta. Be wary of famous anecdotes: many celebrated me
 Everything above applies, and these rules too:
 
 - **In the same room.** A video call, a remote interview or a phone-in is not a meeting. Being in the same film, team, party or awards show is not one either, unless the source shows the two of them together: a scene they shot together, an on-stage handover, a match they played, a conversation.
-- **Interviews count** when the host and guest were face to face. A chat show, a panel show or a podcast recorded together is good evidence.
+- **Interviews count** when the host and guest were face to face. A chat show, a panel show or a podcast recorded together is good evidence. Programme notes for a podcast are not enough by themselves: something must show they were in the same place.
 - **Only public or professional meetings**, or ones a participant has described publicly. No rumours, no romances the pair have not confirmed, nothing about health, and nothing whose point is an accusation or a crime. If a link would embarrass someone by association, leave it out.
 - **Children.** Add nobody under 18 who is not already on your list. For a child on the list, use only their public professional appearances. Never mention home, school, family or location beyond the show or event.
 - **Dates.** An anecdote counts only if the source, or another page you cite, pins it to within about 10 years. If someone just says "I met him once", drop it.

@@ -19,7 +19,7 @@
 {"a":"joseph-priestley","b":"benjamin-franklin","verdict":"keep"}
 {"a":"joseph-priestley","b":"matthew-boulton","verdict":"keep"}
 {"a":"matthew-boulton","b":"james-watt","verdict":"change","kind":"date","set":{"start":1786,"end":1786,"circa":false,"place":"Paris","source":"b6-so-dnb-watt","locator":"Passage on the partnership with Boulton","explain":"Watt travelled to Paris with his business partner Boulton to discuss building steam engines in France.","terms":["In 1786 Watt accompanied Boulton to Paris"]},"why":"Priestley's passage gives no year. The DNB has a dated journey the partners made together."}
-{"a":"henry-cavendish","b":"humphry-davy","verdict":"change","kind":"date","set":{"start":1807,"end":1810,"circa":true,"explain":"J. G. Children recalled seeing Cavendish in earnest talk with Davy and two others at the Royal Society Club, until his own unfamiliar face silenced Cavendish."},"why":"The witness saw this when he first joined the club. The DNB has him elected to the Royal Society in March 1807, and Cavendish died in 1810. The silencing stranger was the witness himself."}
+{"a":"henry-cavendish","b":"humphry-davy","verdict":"change","kind":"date","set":{"start":1807,"end":1810,"circa":true,"explain":"Cavendish was seen in earnest talk with Davy and two others at the Royal Society Club, until a newcomer’s face silenced him."},"why":"The witness saw this when he first joined the club. The DNB has him elected to the Royal Society in March 1807, and Cavendish died in 1810. The silencing stranger was the witness himself."}
 {"a":"james-watt","b":"adam-smith","verdict":"keep"}
 {"a":"james-watt","b":"walter-scott","verdict":"keep"}
 {"a":"erasmus-darwin","b":"rousseau","verdict":"keep"}
