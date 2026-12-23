@@ -1,0 +1,35 @@
+{"a":"edward-iv-england","b":"elizabeth-york","verdict":"keep"}
+{"a":"margaret-york","b":"richard-iii-england","verdict":"keep"}
+{"a":"elizabeth-york","b":"margaret-york","verdict":"change","kind":"source","set":{"place":"England","locator":"Paragraphs on the 1480 visit and on the death of Richard III"},"why":"The stored paragraph gives only the kinship; the 1480 visit is in an earlier one. Nothing found names Elizabeth during the visit, so this rests on a stay of about two months with the king when she was 14. Not above near-certain."}
+{"a":"ferdinand-aragon","b":"manuel-i-portugal","verdict":"keep"}
+{"a":"ferdinand-aragon","b":"isabella-castile","verdict":"keep"}
+{"a":"elizabeth-york","b":"margaret-beaufort","verdict":"keep"}
+{"a":"catherine-aragon","b":"ferdinand-aragon","verdict":"keep"}
+{"a":"catherine-aragon","b":"mary-i-england","verdict":"keep"}
+{"a":"catherine-aragon","b":"elizabeth-york","verdict":"keep"}
+{"a":"henry-viii","b":"mary-i-england","verdict":"keep"}
+{"a":"henry-viii","b":"margaret-beaufort","verdict":"keep"}
+{"a":"charles-v","b":"mary-i-england","verdict":"keep"}
+{"a":"rustem-pasha","b":"suleiman","verdict":"keep"}
+{"a":"charles-v","b":"philip-ii-spain","verdict":"keep"}
+{"a":"charles-v","b":"maximilian-i-emperor","verdict":"keep","why":"The cited page gives only the tie, but the meeting is real: Tremayne, The First Governess of the Netherlands (Gutenberg 38528), has Charles present when Maximilian called the Privy Council over Margaret’s marriage, about 1507-09. Citing it would allow documented."}
+{"a":"john-iii-portugal","b":"manuel-i-portugal","verdict":"change","kind":"date","set":{"start":1516,"place":"Portugal"},"why":"The article says a few years after 1514, so 1515 is too early, and the passage names no place."}
+{"a":"roxelana","b":"rustem-pasha","verdict":"keep"}
+{"a":"francis-borgia","b":"philip-ii-spain","verdict":"keep"}
+{"a":"philip-ii-spain","b":"philip-iii-spain","verdict":"keep"}
+{"a":"elizabeth-i","b":"henry-viii","verdict":"change","kind":"place","set":{"place":"England"},"why":"The cited article gives the July 1543 wedding but never mentions Hampton Court."}
+{"a":"edward-vi","b":"henry-viii","verdict":"keep"}
+{"a":"akbar","b":"shah-jahan","verdict":"keep"}
+{"a":"robert-cecil","b":"william-cecil","verdict":"keep"}
+{"a":"anne-denmark","b":"charles-i","verdict":"keep"}
+{"a":"nur-jahan","b":"shah-jahan","verdict":"keep"}
+{"a":"charles-i","b":"james-ii-england","verdict":"change","kind":"overstated","set":{"explain":"Eight-year-old James was sent into Hull the day before his father was refused entry there. He was allowed to go back to him, and went with him to Oxford after Edgehill."},"why":"James was already inside Hull when Charles was refused entry, not beside him at the gate."}
+{"a":"dara-shikoh","b":"jahangir","verdict":"keep"}
+{"a":"aurangzeb","b":"jahangir","verdict":"change","kind":"overstated","set":{"explain":"As a boy, Aurangzeb was sent to his grandfather Jahangir’s court as a pledge of his father’s good behaviour."},"why":"The article says he was eight, not seven."}
+{"a":"aurangzeb","b":"dara-shikoh","verdict":"keep"}
+{"a":"charles-ii","b":"queen-anne","verdict":"keep"}
+{"a":"christopher-wren","b":"robert-hooke","verdict":"change","kind":"place","set":{"place":"England"},"why":"The passage names no place for the January 1684 discussion."}
+{"a":"james-ii-england","b":"queen-anne","verdict":"change","kind":"place","set":{"place":"Scotland"},"why":"The cited article says Scotland and does not name Edinburgh for these visits."}
+{"a":"louis-xiv","b":"louis-xv","verdict":"keep","why":"Saint-Simon (Gutenberg 3875) describes the dying king speaking to and embracing the boy in August 1715. Citing it would allow documented."}
+{"a":"bahadur-shah-i","b":"shah-jahan","verdict":"remove","kind":"no-meeting","why":"The article gives only kinship and an office at Lahore from 1653 to 1659. Sarkar, History of Aurangzib vol. 1, instead has Muazzam in the Deccan in 1657-58. No source found puts him with his grandfather."}
+{"a":"duke-marlborough","b":"sarah-churchill","verdict":"keep"}

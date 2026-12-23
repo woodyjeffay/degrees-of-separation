@@ -18,13 +18,24 @@ Do not use the Historia Augusta. Be wary of famous anecdotes: many celebrated me
 
 ## Steps for every link
 
-1. Think of a likely link. Wikipedia and Wikidata may give ideas but are never evidence.
+1. Think of a likely link. Wikipedia and Wikidata may give ideas but are not evidence, except for close ties (see below).
 2. Find a named source you can open: ideally the participant's own words, a contemporary history, a diary, or else a scholarly reference work.
 3. Open it with the evidence tool and **read the passage**:
    `node scripts/evidence.ts "<url>" "term one" "term two" -w 1200 -n 2`
    For many at once, put `url | term | term` lines in a file: `node scripts/evidence.ts --batch lookups.txt -n 1`
 4. Record it only if the passage itself supports presence and interaction. If you cannot find such a passage, drop the link. **Never write from memory. Never invent a citation.**
 5. Write one plain sentence, in your own words, that says what happened. Do not copy the source's phrasing.
+
+## Close ties: Wikipedia is enough
+
+For two people whose tie makes meeting obvious, cite one of their English Wikipedia articles. No other source is needed.
+
+- Add `"relation"` to the link: `spouse`, `partner`, `parent`, `sibling`, `grandparent`, `aunt-uncle`, `in-law`, `cousin`, `step-family`, or `colleague`. Use `cousin` only where the article describes them together. Use `colleague` only where the job meant meeting often: a monarch and prime minister, a president and vice-president, bandmates, a comedy duo.
+- Still open the article and find the sentence that states the tie. `terms` come from it. The source is `{"title":"<article title>","author":"Wikipedia","kind":"scholarly","written":2026,"url":"https://en.wikipedia.org/wiki/…"}`, one per article, and is shared by every link that uses it.
+- Grade `documented` if the article describes them together (a wedding, a shared home, working together). Grade `near-certain` if it states only the tie.
+- Dates: a year the article puts them together, or when both were alive and the tie existed.
+- Leave the pair out if they may never have met: tiny overlap, a baby and a distant relative, in-laws in different countries, estranged from birth. Teacher and pupil needs the article to say one taught the other.
+- Unconfirmed romances are still out, and so is anything that breaks the rules for living people.
 
 ## Living and recent people
 
@@ -39,7 +50,7 @@ Everything above applies, and these rules too:
 - **Awards**: the person who hands over the prize met the winner. Fellow winners did not, unless the source says so.
 - **Working together** face to face counts as documented when the source describes it: co-hosts of a studio show, a double act, a film director and the lead actor, team-mates, opponents in a singles match.
 - **Good sources**: the participant's own interview, a broadcaster or newspaper report, an official record (White House, royal, parliamentary or UN archives, a prize or sports body), a museum or oral history archive.
-- **Not sources**: partisan or low-reliability outlets (GB News, Fox News opinion, the Sun, Mail, Express, Mirror, New York Post, Hello), Wikipedia, fan wikis, IMDb, Know Your Meme, gossip sites, tabloids, content farms, AI-written pages, or social media posts by third parties.
+- **Not sources**: partisan or low-reliability outlets (GB News, Fox News opinion, the Sun, Mail, Express, Mirror, New York Post, Hello), Wikipedia (except for close ties), fan wikis, IMDb, Know Your Meme, gossip sites, tabloids, content farms, AI-written pages, or social media posts by third parties.
 - A news report from the time is `primary`. A later profile, history or biography is `scholarly`. `written` is the year it was published.
 - `role` describes what they are known for, neutrally.
 

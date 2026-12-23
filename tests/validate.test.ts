@@ -32,8 +32,14 @@ describe('date checks', () => {
 })
 
 describe('evidence checks', () => {
-  it('rejects Wikipedia and Wikidata as sources', () => {
-    for (const url of ['https://en.wikipedia.org/wiki/X', 'https://www.wikidata.org/wiki/Q1']) {
+  it('accepts Wikipedia for close ties only', () => {
+    const url = 'https://en.wikipedia.org/wiki/X'
+    expect(validateLink(L({ url, relation: 'spouse' }), people)).toEqual([])
+    expect(validateLink(L({ url }), people).join()).toMatch(/only a source for close ties/)
+    expect(validateLink(L({ url, relation: 'pen friend' as never }), people).join()).toMatch(/only a source for close ties/)
+  })
+  it('rejects Wikidata and other Wikipedias as sources', () => {
+    for (const url of ['https://fr.wikipedia.org/wiki/X', 'https://www.wikidata.org/wiki/Q1']) {
       expect(validateLink(L({ url }), people).join()).toMatch(/cannot be a source/)
       expect(validateSource(S({ url })).join()).toMatch(/cannot be a source/)
     }

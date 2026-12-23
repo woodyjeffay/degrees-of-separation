@@ -1,0 +1,44 @@
+{"a":"louis-vii-france","b":"richard-i-england","verdict":"keep"}
+{"a":"edward-black-prince","b":"philippa-hainault","verdict":"keep"}
+{"a":"edward-black-prince","b":"richard-ii-england","verdict":"keep"}
+{"a":"john-of-gaunt","b":"philippa-hainault","verdict":"keep"}
+{"a":"henry-beaufort","b":"john-of-gaunt","verdict":"keep"}
+{"a":"louis-vii-france","b":"philip-ii-france","verdict":"keep"}
+{"a":"charles-valois","b":"philip-iv-france","verdict":"keep"}
+{"a":"abaqa-khan","b":"arghun","verdict":"keep"}
+{"a":"abaqa-khan","b":"ghazan-khan","verdict":"keep"}
+{"a":"arghun","b":"ghazan-khan","verdict":"keep"}
+{"a":"isabella-france","b":"john-of-gaunt","verdict":"keep"}
+{"a":"edward-black-prince","b":"isabella-france","verdict":"keep"}
+{"a":"isabella-france","b":"philippa-hainault","verdict":"keep"}
+{"a":"eleanor-aquitaine","b":"philip-ii-france","verdict":"keep"}
+{"a":"blanche-castile","b":"eleanor-aquitaine","verdict":"keep"}
+{"a":"henry-ii-england","b":"louis-vii-france","verdict":"keep"}
+{"a":"henry-ii-england","b":"john-england","verdict":"keep"}
+{"a":"john-england","b":"richard-i-england","verdict":"keep"}
+{"a":"john-salisbury","b":"peter-abelard","verdict":"keep"}
+{"a":"francis-assisi","b":"john-plano-carpini","verdict":"keep"}
+{"a":"guyuk-khan","b":"ogedei-khan","verdict":"keep"}
+{"a":"edward-iii","b":"richard-ii-england","verdict":"keep"}
+{"a":"edward-iii","b":"henry-iv-england","verdict":"change","kind":"place","set":{"place":"England"},"why":"The passage does not name Windsor."}
+{"a":"edward-iii","b":"john-of-gaunt","verdict":"keep"}
+{"a":"henry-beaufort","b":"henry-iv-england","verdict":"keep"}
+{"a":"john-fearless","b":"philip-good","verdict":"keep"}
+{"a":"charles-vii-france","b":"louis-xi-france","verdict":"keep"}
+{"a":"gentile-bellini","b":"titian","verdict":"keep"}
+{"a":"giovanni-bellini","b":"titian","verdict":"keep"}
+{"a":"empress-matilda","b":"matilda-scotland","verdict":"keep"}
+{"a":"eleanor-aquitaine","b":"empress-matilda","verdict":"change","kind":"source","set":{"start":1153,"end":1154,"circa":false,"place":"Normandy","grade":"documented","source":"f2r-wiki-eleanor","locator":"Remarriage and family (1152–1154)","explain":"When Henry sailed for England in January 1153, he left his pregnant wife Eleanor with his mother Matilda.","terms":["moved to Rouen","leaving the now pregnant Eleanor"]},"why":"The cited picture caption shows only the marriage. Wikipedia's Eleanor article puts the two women together."}
+{"a":"nur-ad-din","b":"zengi","verdict":"keep"}
+{"a":"henry-iii-england","b":"john-england","verdict":"keep"}
+{"a":"edward-ii-england","b":"edward-iii","verdict":"keep"}
+{"a":"henry-v-england","b":"john-of-gaunt","verdict":"keep"}
+{"a":"edward-black-prince","b":"henry-iv-england","verdict":"change","kind":"terms","set":{"locator":"Relationship with Richard II","explain":"The prince was Henry’s uncle, back in England for the last five years of his life, and his son Richard was Henry’s childhood playmate.","terms":["First cousins and childhood playmates","King Richard II"]},"why":"The cited footnote is a guess about a child's name. The playmates passage shows real closeness between the households."}
+{"a":"genghis-khan","b":"guyuk-khan","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"Serving as an officer under the ruler does not describe the two together; it only makes contact very likely."}
+{"a":"batu-khan","b":"genghis-khan","verdict":"remove","kind":"no-meeting","why":"The article shows no contact. Jochi's family lived far to the west, Wikipedia's Jochi article says he was estranged from his family, and Genghis's brother Temüge stood in for him at Batu's installation. No meeting found in Juvaini or Rashid al-Din."}
+{"a":"abaqa-khan","b":"hulagu-khan","verdict":"change","kind":"source","set":{"start":1253,"end":1256,"circa":true,"place":"Mongolia to Persia","grade":"documented","source":"f2-howorth3","locator":"p. 96","explain":"Abaqa was one of two sons who travelled with their father Hulagu on his march west to Persia.","terms":["accompanied by two of his ten sons, namely, Abaka"]},"why":"Howorth, already cited in this batch, describes them travelling together."}
+{"a":"abaqa-khan","b":"sorghaghtani","verdict":"keep"}
+{"a":"abaqa-khan","b":"mongke-khan","verdict":"keep"}
+{"a":"al-kamil","b":"saladin","verdict":"remove","kind":"no-meeting","why":"The article gives only uncle and nephew, al-Kamil was at most 16 when Saladin died, and nothing puts him where Saladin was. Baha ad-Din's Life of Saladin, searched by his name, shows no meeting."}
+{"a":"mansa-musa","b":"mansa-sulayman","verdict":"keep"}
+{"a":"charles-iv-emperor","b":"charles-valois","verdict":"keep"}

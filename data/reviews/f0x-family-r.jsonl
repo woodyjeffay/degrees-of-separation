@@ -1,0 +1,8 @@
+{"a": "ptolemy-v", "b": "ptolemy-viii", "verdict": "keep"}
+{"a": "hadrian", "b": "lucius-verus", "verdict": "change", "kind": "date", "set": {"start": 136}, "why": "The tie began when Hadrian adopted Verus's father in 136. Nothing supports 134."}
+{"a": "antoninus-pius", "b": "lucius-verus", "verdict": "keep"}
+{"a": "julia-domna", "b": "julia-mamaea", "verdict": "keep"}
+{"a": "galla-placidia", "b": "theodosius-i", "verdict": "keep"}
+{"a": "galla-placidia", "b": "stilicho", "verdict": "keep"}
+{"a": "arcadius", "b": "galla-placidia", "verdict": "remove", "kind": "no-meeting", "why": "The article gives only the half-sibling tie. It names no birthplace and never puts her in Constantinople with Arcadius; it says she had her own household, was most probably born in 392-93, and was in Milan from 394. The place is an inference and the overlap is a baby's first year or two."}
+{"a": "constantine", "b": "julian", "verdict": "keep"}

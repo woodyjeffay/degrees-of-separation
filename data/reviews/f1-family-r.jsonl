@@ -1,0 +1,33 @@
+{"a":"ali","b":"khadija","verdict":"keep"}
+{"a":"aisha","b":"fatima","verdict":"change","kind":"date","set":{"start":622,"end":623,"circa":true},"why":"The note gives no year; the families were fetched only after Muhammad had reached Medina, so the journey may fall in 623."}
+{"a":"khadija","b":"fatima","verdict":"keep"}
+{"a":"fatima","b":"husayn","verdict":"keep"}
+{"a":"muhammad","b":"husayn","verdict":"keep"}
+{"a":"edwin","b":"eanflaed","verdict":"keep"}
+{"a":"oswald","b":"oswiu","verdict":"keep"}
+{"a":"hildegard","b":"louis-pious","verdict":"change","kind":"place","set":{"place":"Italy"},"why":"\"Journey to Rome\" is not a place. The annals put Hildegard on the Italian journey and Louis’s anointing in Rome at Easter 781."}
+{"a":"manuel-armenian","b":"theodora-theophilos","verdict":"change","kind":"grade","set":{"grade":"disputed","circa":true,"explain":"Some chronicles make Manuel a guardian of Theodora’s young son, doing business in the palace as her fellow regent; another says he had died of wounds in 838."},"why":"Symeon Logothetes has Manuel die in July 838, before the regency; only the Genesios and Theophanes Continuatus tradition makes him regent. See https://en.wikipedia.org/wiki/Manuel_the_Armenian, \"Possible life after 838\"."}
+{"a":"edward-elder","b":"aethelstan","verdict":"keep"}
+{"a":"aethelstan","b":"eadgifu-kent","verdict":"keep"}
+{"a":"aethelstan","b":"eadred","verdict":"keep"}
+{"a":"edmund-i","b":"eadgifu-kent","verdict":"keep"}
+{"a":"edmund-i","b":"eadred","verdict":"keep"}
+{"a":"eadgifu-kent","b":"edgar-king","verdict":"keep"}
+{"a":"eadred","b":"edgar-king","verdict":"keep"}
+{"a":"otto-i","b":"otto-ii","verdict":"keep"}
+{"a":"otto-i","b":"theophanu","verdict":"keep"}
+{"a":"bruno-cologne","b":"otto-ii","verdict":"keep"}
+{"a":"adelaide-italy","b":"otto-ii","verdict":"keep"}
+{"a":"adelaide-italy","b":"otto-iii","verdict":"change","kind":"terms","set":{"terms":["jenen Kaiserinnen auszuliefern","wuchs in der Pflege der Mutter und Großmutter auf"]},"why":"Only one term was given; the added one is the handing over of the boy to both empresses on 29 June 984."}
+{"a":"aethelred-ii","b":"edmund-ironside","verdict":"keep"}
+{"a":"aethelred-ii","b":"edward-confessor","verdict":"keep"}
+{"a":"edmund-ironside","b":"emma-normandy","verdict":"keep"}
+{"a":"edmund-ironside","b":"edward-confessor","verdict":"remove","kind":"no-meeting","why":"S 910 is accepted as genuine, but Edward was a baby of two at most, so his name in the list does not show he was there with a grown half-brother. S 923 (1011, https://esawyer.lib.cam.ac.uk/charter/923.html), judged authentic by Keynes with a witness list Barlow calls sound, lists both when Edward was about six to eight, and could support a new near-certain link."}
+{"a":"henry-iii-emperor","b":"henry-iv-emperor","verdict":"keep"}
+{"a":"malcolm-iii","b":"matilda-scotland","verdict":"keep"}
+{"a":"robert-curthose","b":"matilda-scotland","verdict":"change","kind":"source","set":{"source":"c2-dnb-curthose","locator":"Visit to England, 1103","explain":"On a visit to England, Robert threw himself on the mercy of Queen Matilda, who promised to plead for him if he gave up the pension King Henry owed him.","terms":["throwing himself on the mercy of the queen","promised to influence her husband"]},"why":"The cited passage says only that she persuaded him, not that he was in England. The same author’s article on Robert describes the exchange during his 1103 visit."}
+{"a":"al-mutasim","b":"harun-al-rashid","verdict":"change","kind":"place","set":{"place":"Abbasid Caliphate","explain":"Al-Mu’tasim, born in Baghdad, was a younger son of the caliph Harun al-Rashid and was about twelve when his father died."},"why":"Harun moved his residence from Baghdad to Raqqa in 796, so Baghdad is unsupported for these years, and the article does not call the Khuld palace his father’s."}
+{"a":"edward-elder","b":"edith-england","verdict":"keep"}
+{"a":"edward-elder","b":"edmund-i","verdict":"change","kind":"place","set":{"place":"England"},"why":"The article does not place them in Wessex, and Edward died in Mercia. The tie itself stands: a king and his own son by his current queen, with about three years of overlap."}
+{"a":"edgar-king","b":"aethelred-ii","verdict":"keep"}
+{"a":"justin-i","b":"theodora-empress","verdict":"keep"}

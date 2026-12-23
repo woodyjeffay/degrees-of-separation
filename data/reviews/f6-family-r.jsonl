@@ -1,0 +1,49 @@
+{"a":"elizabeth-ii","b":"prince-william","verdict":"keep"}
+{"a":"elizabeth-ii","b":"prince-harry","verdict":"keep"}
+{"a":"elizabeth-ii","b":"charles-iii","verdict":"keep"}
+{"a":"elizabeth-ii","b":"princess-diana","verdict":"keep"}
+{"a":"elizabeth-ii","b":"queen-camilla","verdict":"change","kind":"overstated","set":{"explain":"The Queen, Camilla and Catherine went to tea together at Fortnum & Mason, where they met military personnel."},"why":"The report says the three went for tea, not that the Queen took the others."}
+{"a":"elizabeth-ii","b":"george-v","verdict":"keep"}
+{"a":"catherine-wales","b":"charles-iii","verdict":"keep"}
+{"a":"prince-william","b":"queen-camilla","verdict":"keep"}
+{"a":"charles-iii","b":"prince-william","verdict":"keep"}
+{"a":"charles-iii","b":"prince-harry","verdict":"keep"}
+{"a":"charles-iii","b":"princess-anne","verdict":"keep"}
+{"a":"princess-anne","b":"queen-camilla","verdict":"keep"}
+{"a":"princess-anne","b":"princess-diana","verdict":"change","kind":"source","set":{"start":1981,"end":1996,"place":"Place not recorded","grade":"near-certain","source":"f5-wiki-anne","locator":"Family table at the foot of the article","explain":"Diana became Anne's sister-in-law when she married Anne's brother Charles in 1981.","terms":["Diana, Princess of Wales","Anne, Princess Royal Andrew Mountbatten-Windsor"]},"why":"The IBTimes page only describes an unattributed throwback photo from Instagram, and dwells on a rift and a christening dispute. No better page opened: Getty and the Royal Collection refuse us. Fall back on the tie alone, in an existing Wikipedia source. It appears only in the family table, not in a sentence, so this stays the weakest link."}
+{"a":"prince-william","b":"princess-anne","verdict":"change","kind":"place","set":{"place":"Place not recorded"},"why":"The royal.uk page does not say where the podcast was recorded."}
+{"a":"prince-harry","b":"queen-camilla","verdict":"keep"}
+{"a":"prince-harry","b":"princess-anne","verdict":"keep"}
+{"a":"prince-william","b":"princess-diana","verdict":"keep"}
+{"a":"prince-harry","b":"princess-diana","verdict":"keep"}
+{"a":"catherine-wales","b":"prince-harry","verdict":"keep"}
+{"a":"meghan-sussex","b":"prince-william","verdict":"keep"}
+{"a":"coretta-scott-king","b":"martin-luther-king-jr","verdict":"keep"}
+{"a":"jurgen-habermas","b":"theodor-adorno","verdict":"change","kind":"terms","set":{"locator":"Opening paragraphs, and later passage on daily contact","explain":"Habermas joined the Institute for Social Research in 1956 and later described how daily contact with Adorno changed his thinking.","terms":["daily contact with Adorno","distancing from the familiar vocabulary"]},"why":"The stored passage shows only a shared workplace. A later passage in the same essay states daily contact."}
+{"a":"jacqueline-kennedy","b":"john-f-kennedy","verdict":"keep"}
+{"a":"jacqueline-kennedy","b":"robert-f-kennedy","verdict":"change","kind":"grade","set":{"grade":"documented","explain":"Robert Kennedy pushed through the presidential plane as soon as it landed to reach his brother's widow, and they hugged.","terms":["until he reached his brother","Oh, Bobby"]},"why":"The next lines describe the meeting itself: they speak and hug."}
+{"a":"carl-sagan","b":"neil-degrasse-tyson","verdict":"keep"}
+{"a":"bill-nye","b":"carl-sagan","verdict":"change","kind":"date","set":{"start":1987,"end":1987},"why":"The meeting was at Nye's 10-year reunion (class of 1977): confirmed by Cornell Chronicle, 'Nye to grads: Don't let fear stop you from changing the world', https://news.cornell.edu/index%2Ephp/node/311411. The cited page itself gives no year, so circa stays."}
+{"a":"king-hussein","b":"queen-rania","verdict":"keep"}
+{"a":"abdullah-ii-jordan","b":"queen-rania","verdict":"keep"}
+{"a":"abdullah-ii-jordan","b":"king-hussein","verdict":"change","kind":"overstated","set":{"explain":"Hussein invited his son to the house, sat down with him and told him he wanted him to be crown prince.","terms":["sat down with me","I want you to be crown prince"]},"why":"Drops the airport slight, which is family friction and not needed."}
+{"a":"john-lennon","b":"yoko-ono","verdict":"keep"}
+{"a":"bob-dylan","b":"joan-baez","verdict":"keep"}
+{"a":"daniel-barenboim","b":"nadia-boulanger","verdict":"keep"}
+{"a":"isabel-allende","b":"salvador-allende","verdict":"keep"}
+{"a":"rajiv-gandhi","b":"sonia-gandhi","verdict":"change","kind":"date","set":{"circa":true},"why":"The cited page gives no year. Wikipedia (Sonia Gandhi) puts the meeting in 1965, the year after she went to Cambridge in 1964, so the year is right but not in this source."}
+{"a":"graca-machel","b":"winnie-madikizela-mandela","verdict":"keep"}
+{"a":"bill-clinton","b":"hillary-clinton","verdict":"keep"}
+{"a":"lee-hsien-loong","b":"lee-kuan-yew","verdict":"keep"}
+{"a":"benazir-bhutto","b":"zulfikar-ali-bhutto","verdict":"keep"}
+{"a":"michael-jackson","b":"stevie-wonder","verdict":"keep"}
+{"a":"jean-michel-basquiat","b":"madonna","verdict":"keep"}
+{"a":"nicole-kidman","b":"tom-cruise","verdict":"change","kind":"date","set":{"circa":true},"why":"The cited page gives neither the filming dates nor England. Wikipedia (Eyes Wide Shut) confirms filming in England from November 1996."}
+{"a":"justin-trudeau","b":"pierre-trudeau","verdict":"keep"}
+{"a":"aishwarya-rai-bachchan","b":"amitabh-bachchan","verdict":"change","kind":"date","set":{"circa":true},"why":"The 2008 report supports the film and its release, but gives no filming dates."}
+{"a":"penelope-cruz","b":"tom-cruise","verdict":"keep"}
+{"a":"angelina-jolie","b":"brad-pitt","verdict":"keep"}
+{"a":"ryan-reynolds","b":"scarlett-johansson","verdict":"keep"}
+{"a":"beyonce","b":"jay-z","verdict":"keep"}
+{"a":"serena-williams","b":"venus-williams","verdict":"keep"}
+{"a":"harry-styles","b":"taylor-swift","verdict":"keep"}

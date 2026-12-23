@@ -1,0 +1,47 @@
+{"a": "edward-viii", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "chulalongkorn", "b": "mongkut", "verdict": "keep"}
+{"a": "j-j-thomson", "b": "oppenheimer", "verdict": "keep"}
+{"a": "j-j-thomson", "b": "max-born", "verdict": "keep"}
+{"a": "j-j-thomson", "b": "niels-bohr", "verdict": "keep"}
+{"a": "edmund-husserl", "b": "karl-weierstrass", "verdict": "keep"}
+{"a": "henri-bergson", "b": "marcel-proust", "verdict": "keep"}
+{"a": "george-v", "b": "wilhelm-ii", "verdict": "keep"}
+{"a": "george-v", "b": "nicholas-ii", "verdict": "keep"}
+{"a": "george-v", "b": "george-vi", "verdict": "change", "kind": "place", "set": {"place": "London", "locator": "p. 29–30", "explain": "George sometimes took a turn at the wicket when his sons Edward and Albert played cricket on the lawn at Marlborough House.", "terms": ["would take his turn at the wicket", "Bertie and I were never too sure"]}, "why": "The passage is about cricket on the lawn at Marlborough House in London, not games at Sandringham."}
+{"a": "h-g-wells", "b": "margaret-sanger", "verdict": "keep"}
+{"a": "h-g-wells", "b": "thomas-huxley", "verdict": "change", "kind": "source", "set": {"grade": "documented", "source": "f5r-west", "locator": "pp. 48–49", "explain": "Wells spent a year in Huxley’s biology class. They spoke only once, when Wells opened the lecture theatre door and Huxley wished him good morning.", "terms": ["Though they spoke to each other only once", "Wells snatched open the door", "Good morning"]}, "newSource": {"id": "f5r-west", "title": "H. G. Wells", "author": "Geoffrey West", "kind": "scholarly", "written": 1930, "url": "https://archive.org/stream/bwb_P8-BLX-302/bwb_P8-BLX-302_djvu.txt"}, "why": "The cited autobiography shows only lectures. Geoffrey West’s biography records Huxley standing over the class and one spoken exchange, which is a meeting."}
+{"a": "arturo-toscanini", "b": "vladimir-horowitz", "verdict": "change", "kind": "place", "set": {"place": "United States"}, "why": "The article gives no city for the 1933 concert or the later ones; it only puts the joint recordings in the US."}
+{"a": "orville-wright", "b": "wilbur-wright", "verdict": "keep"}
+{"a": "max-born", "b": "oppenheimer", "verdict": "keep"}
+{"a": "max-born", "b": "wolfgang-pauli", "verdict": "keep"}
+{"a": "franklin-roosevelt", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "eleanor-roosevelt", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "igor-stravinsky", "b": "nikolai-rimsky-korsakov", "verdict": "keep"}
+{"a": "douglas-fairbanks", "b": "mary-pickford", "verdict": "keep"}
+{"a": "nadia-boulanger", "b": "philip-glass", "verdict": "keep"}
+{"a": "chiang-kai-shek", "b": "soong-ching-ling", "verdict": "keep"}
+{"a": "chiang-kai-shek", "b": "soong-mei-ling", "verdict": "keep"}
+{"a": "nehru", "b": "rajiv-gandhi", "verdict": "keep"}
+{"a": "indira-gandhi", "b": "rajiv-gandhi", "verdict": "keep"}
+{"a": "ambedkar", "b": "john-dewey", "verdict": "keep"}
+{"a": "soong-ching-ling", "b": "soong-mei-ling", "verdict": "keep"}
+{"a": "soong-mei-ling", "b": "sun-yat-sen", "verdict": "keep"}
+{"a": "george-gershwin", "b": "nadia-boulanger", "verdict": "keep"}
+{"a": "friedrich-hayek", "b": "wittgenstein", "verdict": "keep"}
+{"a": "humphrey-bogart", "b": "lauren-bacall", "verdict": "keep"}
+{"a": "enrico-fermi", "b": "max-born", "verdict": "keep"}
+{"a": "oppenheimer", "b": "paul-dirac", "verdict": "keep"}
+{"a": "aristotle-onassis", "b": "maria-callas", "verdict": "change", "kind": "source", "set": {"source": "f5r-boat-love", "explain": "Callas and her husband joined a summer cruise on Onassis’s yacht Christina, with Churchill also aboard.", "terms": ["persuade the couple to come on a cruise on Christina", "in the summer of 1959"]}, "newSource": {"id": "f5r-boat-love", "title": "Valentine's Day special: history's greatest love stories at sea", "author": "Anne de Courcy, BOAT International", "kind": "scholarly", "written": 2022, "url": "https://www.boatinternational.com/luxury-yacht-life/lifestyle/best-celebrity-love-stories--42975"}, "why": "The cited sentence wrongly puts the Kennedys on the same 1959 cruise. A signed article by the same publisher describes the cruise itself and its real guests."}
+{"a": "aristotle-onassis", "b": "jacqueline-kennedy", "verdict": "keep"}
+{"a": "aristotle-onassis", "b": "john-f-kennedy", "verdict": "change", "kind": "source", "set": {"start": 1958, "end": 1959, "circa": true, "place": "Monte Carlo, Monaco", "grade": "documented", "source": "f5r-hillsdale-jfk", "locator": "Kennedy and the war", "explain": "Onassis invited Kennedy to a cocktail party on his yacht at Monte Carlo and took him over to meet Churchill. Accounts differ on whether it was 1958 or 1959.", "terms": ["he asked Kennedy to come along", "Onassis took the Senator to the corner"]}, "newSource": {"id": "f5r-hillsdale-jfk", "title": "Churchill and the Presidents: John F. Kennedy – Grave and Urgent Times", "author": "Fred Glueckstein, Hillsdale College Churchill Project", "kind": "scholarly", "written": 2021, "url": "https://winstonchurchill.hillsdale.edu/?p=54959"}, "why": "The yacht article merges separate visits into one 1959 cruise; Kennedy never cruised with Onassis. This page describes the two men together. It dates the party 1958; Richard Langworth (richardlangworth.com/jfk-meeting) puts the same party in early 1959."}
+{"a": "dmitri-shostakovich", "b": "mstislav-rostropovich", "verdict": "change", "kind": "date", "set": {"end": 1943}, "why": "The passage dates the first meeting to autumn 1943 in Moscow. 1943–1959 covers the friendship, and the 1954 tour was across the USSR."}
+{"a": "john-wayne", "b": "marlene-dietrich", "verdict": "keep"}
+{"a": "edward-teller", "b": "yang-chen-ning", "verdict": "keep"}
+{"a": "edward-teller", "b": "werner-heisenberg", "verdict": "keep"}
+{"a": "homi-bhabha", "b": "paul-dirac", "verdict": "keep"}
+{"a": "arthur-miller", "b": "marilyn-monroe", "verdict": "keep"}
+{"a": "john-f-kennedy", "b": "marilyn-monroe", "verdict": "keep"}
+{"a": "john-f-kennedy", "b": "robert-f-kennedy", "verdict": "keep"}
+{"a": "mohammad-reza-pahlavi", "b": "reza-shah", "verdict": "keep"}
+{"a": "george-h-w-bush", "b": "george-w-bush", "verdict": "keep"}
+{"a": "elizabeth-ii", "b": "princess-anne", "verdict": "change", "kind": "date", "set": {"start": 1970, "end": 1970, "place": "Australia", "explain": "Anne made her first tour of Australia with her parents.", "terms": ["Her first tour of Australia", "was with her parents in 1970"]}, "why": "The article dates the Austrian visit only as the year she left school, which it gives as 1968, so 1969 is unsupported. The Australian tour is dated."}

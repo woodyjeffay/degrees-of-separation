@@ -31,6 +31,10 @@ export interface Source {
   book?: boolean
 }
 
+/** Ties close enough that Wikipedia is good enough evidence. */
+export const RELATIONS = ['spouse', 'partner', 'parent', 'sibling', 'grandparent', 'aunt-uncle', 'in-law', 'cousin', 'step-family', 'colleague'] as const
+export type Relation = (typeof RELATIONS)[number]
+
 export interface Link {
   a: string
   b: string
@@ -45,6 +49,8 @@ export interface Link {
   locator: string
   /** The exact page, when it differs from the source's main address. */
   url?: string
+  /** How they were obviously known to each other. Required when the source is Wikipedia, and only used then. */
+  relation?: Relation
   /** One sentence, in our own words. */
   explain: string
   /** Words that must occur close together in the source text. Used by the source checker. */

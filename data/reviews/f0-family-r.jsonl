@@ -1,0 +1,22 @@
+{"a": "artaxerxes-i", "b": "darius-ii", "verdict": "change", "kind": "date", "set": {"start": -440}, "why": "Ctesias says only 'during his father's lifetime'. Nothing supports 430 as the earliest year, so the range is widened."}
+{"a": "artaxerxes-ii", "b": "tissaphernes", "verdict": "keep"}
+{"a": "artaxerxes-ii", "b": "darius-ii", "verdict": "keep"}
+{"a": "mithridates-vi", "b": "tigranes-great", "verdict": "keep"}
+{"a": "livia", "b": "tiberius", "verdict": "change", "kind": "date", "set": {"end": 26, "explain": "Suetonius says Livia kept pressing her son Tiberius for a favour, and when he answered with an insulting condition she read him old letters in which Augustus complained of his temper."}, "why": "Ch. 51 puts the quarrel before Tiberius left Rome, three years before Livia's death, so it ended by 26. Suetonius reports it as what 'they say'."}
+{"a": "herod-agrippa", "b": "herod-great", "verdict": "change", "kind": "terms", "set": {"terms": ["Aristobulus had Herod, and Agrippa", "set before them the children"], "explain": "Herod wept as he set the orphaned children of his two executed sons before relatives and friends. Agrippa, then about five, was one of those grandchildren."}, "why": "The stored terms never name Agrippa. 1.28.1 lists him among the orphans, just before Herod presents them."}
+{"a": "herod-agrippa", "b": "herod-agrippa-ii", "verdict": "keep"}
+{"a": "claudius", "b": "nero", "verdict": "keep"}
+{"a": "james-brother-of-jesus", "b": "jesus", "verdict": "keep"}
+{"a": "agrippina-younger", "b": "caligula", "verdict": "keep"}
+{"a": "aelius-aristides", "b": "herodes-atticus", "verdict": "change", "kind": "date", "set": {"end": 150, "explain": "Aristides studied rhetoric under Herodes Atticus of Athens."}, "why": "The article gives his birth as 117 or 129, so study could fall as late as about 150. It does not itself say he studied in Athens, though Philostratus (Lives 2.9) does, so the place stands."}
+{"a": "julia-maesa", "b": "septimius-severus", "verdict": "keep"}
+{"a": "caracalla", "b": "julia-maesa", "verdict": "change", "kind": "date", "set": {"end": 213, "explain": "Maesa lived in the imperial palace while her nephew Caracalla was emperor."}, "why": "Caracalla left Rome in 213 and never came back, so a range to 217 in Rome is wrong."}
+{"a": "julia-maesa", "b": "severus-alexander", "verdict": "keep"}
+{"a": "aedesius", "b": "maximus-ephesus", "verdict": "keep"}
+{"a": "arcadius", "b": "honorius", "verdict": "keep"}
+{"a": "arcadius", "b": "theodosius-ii", "verdict": "change", "kind": "source", "set": {"source": "f0-bury7", "locator": "ch. 7, section 1 and note 1", "explain": "Theodosius, the son of Arcadius, was crowned co-emperor as a baby in 402 and was seven when his father died.", "terms": ["When Arcadius died his son Theodosius", "only seven years old"]}, "why": "Socrates 7.1 says eight, not seven, and gives only the succession. Bury gives the age and the coronation of 402. Still a tie with no meeting described, so near-certain stays."}
+{"a": "aelia-eudoxia", "b": "pulcheria", "verdict": "change", "kind": "overstated", "set": {"explain": "Philostorgius says that Eudoxia, insulted by the minister Eutropius, took her two small children in her arms and went weeping to the emperor. He names Pulcheria as one of them."}, "why": "Arcadia was born in 400, after Eutropius fell in 399, so she cannot have been the other child (probably the elder sister Flaccilla). Pulcheria, born in January 399, fits."}
+{"a": "galla-placidia", "b": "theodosius-ii", "verdict": "keep"}
+{"a": "galla-placidia", "b": "pulcheria", "verdict": "change", "kind": "overstated", "set": {"explain": "Placidia took refuge with her relatives at Constantinople, where her niece Pulcheria and Theodosius decided to back her and her son. No meeting of the two women is described."}, "why": "Bury shows the tie, the refuge and Pulcheria's part in the decision, but no meeting, and the text should say so."}
+{"a": "marcian", "b": "theodosius-ii", "verdict": "keep"}
+{"a": "leo-i-emperor", "b": "zeno-emperor", "verdict": "keep"}

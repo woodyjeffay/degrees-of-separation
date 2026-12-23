@@ -26,12 +26,12 @@ The first 968 people had all died, and were chosen as good bridges between place
 
 Living people appear only through public or professional meetings, or ones they have described themselves. No one under 18 is included except The Rizzler, and only for a television appearance.
 
-Wikipedia suggested people. It is never used as evidence that two people met.
+Wikipedia suggested people. It counts as evidence only for close ties, such as spouses, relatives, or a monarch and prime minister. Those links carry a `relation`. Every other meeting needs another source.
 
 ## How links are made and checked
 
 1. **Research.** AI agents, each covering a region and period, looked for meetings. The rule: open the source and read the passage first, then write the link in your own words. See [docs/RESEARCH.md](docs/RESEARCH.md).
-2. **Automatic checks.** `src/lib/validate.ts` rejects meetings outside either person's life, impossible lifespans, a year 0, missing fields, and Wikipedia or Wikidata used as a source. An early source written more than 150 years after the event must be graded disputed. Life dates are compared with Wikidata, and so is whether someone is still alive. Fan sites and gossip sites are refused as sources.
+2. **Automatic checks.** `src/lib/validate.ts` rejects meetings outside either person's life, impossible lifespans, a year 0, missing fields, and Wikidata used as a source. Wikipedia is accepted only for close ties. An early source written more than 150 years after the event must be graded disputed. Life dates are compared with Wikidata, and so is whether someone is still alive. Fan sites and gossip sites are refused as sources.
 3. **Citation check.** `npm run verify` reopens every cited page and looks for the stored search terms close together. This shows that the passage exists, not that it is true. Four links cite books by their publisher or library page, which does not show the text, so this step skips them.
 4. **Disproof pass.** A second agent, which had not written the link, reopened the source and tried to break the claim. See [docs/REVIEW.md](docs/REVIEW.md). Every verdict is in `data/reviews/`.
 5. **Audit.** Links were then drawn at random and read against their sources one by one: 50 from the first set of people, and 50 from those added later. Every result is in `data/audit.json`.

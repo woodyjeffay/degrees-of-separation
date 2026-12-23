@@ -1,9 +1,10 @@
-import type { Link, Person, Source } from './types.ts'
+import { RELATIONS, type Link, type Person, type Source } from './types.ts'
 import { lastYear } from './format.ts'
 
 const GRADES = ['documented', 'near-certain', 'disputed']
-/** These can suggest a link but never prove one. Wikisource is allowed: it hosts the original texts. */
-const NOT_SOURCES = /(^|\.)(wikipedia|wikidata|dbpedia|fandom|geni|quora|reddit)\.(org|com)$/i
+/** These can suggest a link but never prove one. Wikisource is allowed: it hosts the original texts. English Wikipedia is allowed for close ties only: see validateLink. */
+const NOT_SOURCES = /(^|\.)((?<!^en\.)wikipedia|wikidata|dbpedia|fandom|geni|quora|reddit)\.(org|com)$/i
+const WIKIPEDIA = /^https?:\/\/en\.wikipedia\.org\//i
 /** Fan-written or gossip sites. Living people deserve the same standard of evidence, or a higher one. */
 const UNRELIABLE = /(^|\.)(imdb|famousbirthdays|whosdatedwho|tmz|dailymail|thesun|knowyourmeme|everipedia|ethnicelebs|thefamouspeople|nationalenquirer)\.(com|co\.uk|org)$/i
 const MAX_LIFESPAN = 115
@@ -68,6 +69,7 @@ export function validateLink(l: Link, people: Map<string, Person>, sources: Map<
   if (l.url) e.push(...checkUrl(l.url, at))
   const src = sources.get(l.source)
   if (!src) e.push(`${at}: unknown source ${l.source}`)
+  else if (WIKIPEDIA.test(l.url ?? src.url) && !RELATIONS.includes(l.relation!)) e.push(`${at}: Wikipedia is only a source for close ties, so this needs a "relation"`)
   else if (src.written < l.start) e.push(`${at}: ${src.id} was written before this happened`)
   else if (src.kind === 'primary' && l.grade !== 'disputed' && src.written - l.end > MAX_SOURCE_GAP)
     e.push(`${at}: ${src.id} was written ${src.written - l.end} years later, so this must be disputed`)

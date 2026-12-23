@@ -1,0 +1,45 @@
+{"a": "edmond-halley", "b": "robert-hooke", "verdict": "keep"}
+{"a": "caroline-ansbach", "b": "george-i", "verdict": "change", "kind": "date", "set": {"start": 1721, "end": 1727, "circa": true}, "why": "Wilkins gives no year. He sets the talk between Walpole becoming first minister and the king's death."}
+{"a": "frederick-william-i", "b": "george-ii", "verdict": "keep", "why": "Wilkins gives no year, but Carlyle (Friedrich, book 1) dates the Hanover stay to early 1693."}
+{"a": "frederick-william-i", "b": "george-i", "verdict": "keep"}
+{"a": "frederick-great", "b": "george-i", "verdict": "keep"}
+{"a": "elizabeth-russia", "b": "peter-great", "verdict": "change", "kind": "date", "set": {"start": 1716, "end": 1724, "circa": true}, "why": "Schuyler gives no year for the lesson scene; 1720 is a guess. Widened to Elizabeth's school years in her father's lifetime."}
+{"a": "frederick-great", "b": "frederick-william-i", "verdict": "change", "kind": "date", "set": {"start": 1717, "end": 1725, "circa": true}, "why": "Carlyle says only 'from an early age', so a single year is not supported."}
+{"a": "maria-theresa", "b": "marie-antoinette", "verdict": "keep"}
+{"a": "catherine-great", "b": "potemkin", "verdict": "keep"}
+{"a": "george-leonard-staunton", "b": "george-thomas-staunton", "verdict": "keep"}
+{"a": "joseph-ii", "b": "maria-theresa", "verdict": "keep"}
+{"a": "joseph-ii", "b": "louis-xvi", "verdict": "keep"}
+{"a": "queen-charlotte", "b": "william-iv", "verdict": "keep"}
+{"a": "caroline-herschel", "b": "john-herschel", "verdict": "keep"}
+{"a": "antonio-salieri", "b": "beethoven", "verdict": "keep"}
+{"a": "antonio-salieri", "b": "ignaz-moscheles", "verdict": "keep"}
+{"a": "louis-xvi", "b": "marie-antoinette", "verdict": "keep"}
+{"a": "george-iv", "b": "william-iv", "verdict": "change", "kind": "place", "set": {"place": "London"}, "why": "Burney saw them at the palace where the queen was dressing before she left for St James's, so the scene was not at St James's Palace."}
+{"a": "george-iv", "b": "queen-charlotte", "verdict": "keep"}
+{"a": "madame-de-stael", "b": "talleyrand", "verdict": "keep"}
+{"a": "napoleon", "b": "napoleon-iii", "verdict": "keep"}
+{"a": "j-m-w-turner", "b": "joshua-reynolds", "verdict": "keep", "why": "Weak: the DNB shows Turner admitted to the studio, not a conversation. The grade already says so."}
+{"a": "alexander-i", "b": "nicholas-i", "verdict": "keep"}
+{"a": "jacob-grimm", "b": "wilhelm-grimm", "verdict": "keep"}
+{"a": "john-herschel", "b": "william-herschel", "verdict": "keep"}
+{"a": "percy-shelley", "b": "william-godwin", "verdict": "keep"}
+{"a": "pedro-i", "b": "pedro-ii", "verdict": "keep"}
+{"a": "mpande", "b": "shaka", "verdict": "change", "kind": "source", "set": {"start": 1828, "end": 1828, "circa": true, "grade": "near-certain", "source": "70-bird", "url": "https://archive.org/stream/annalsnatalto01johngoog/annalsnatalto01johngoog_djvu.txt", "locator": "Minutes of the Volksraad, October 1839, pp. 537-538", "explain": "Mpande testified that he was one of the great captains until his half-brother Shaka died, and that Shaka had sent him out to war just before.", "terms": ["One of the great captains", "Chaka had sent me on a commando"]}, "why": "Wikipedia gives only the half-brother tie, and nothing shows contact. Mpande's own 1839 testimony shows he served directly under Shaka."}
+{"a": "kangxi", "b": "shunzhi", "verdict": "change", "kind": "source", "set": {"start": 1659, "end": 1659, "circa": true, "place": "Beijing", "grade": "near-certain", "source": "f4r-qingshigao6", "locator": "Juan 6, opening paragraph", "explain": "When Kangxi and his brothers paid their respects, their father asked what each wanted to be, and Kangxi said he wanted to be like him.", "terms": ["偕兄弟問安", "世祖問所欲"]}, "newSource": {"id": "f4r-qingshigao6", "title": "清史稿/卷6", "author": "Zhao Erxun and others (Draft History of Qing)", "kind": "scholarly", "written": 1928, "url": "https://zh.wikisource.org/wiki/清史稿/卷6"}, "why": "Wikipedia shows no contact, and Hummel's Eminent Chinese says the boy lived for a time with nurses outside the Forbidden City. The Draft History records a meeting when he was six by Chinese count (1659). Needs newSource added."}
+{"a": "amos-bronson-alcott", "b": "louisa-may-alcott", "verdict": "keep"}
+{"a": "alexander-ii", "b": "nicholas-i", "verdict": "keep"}
+{"a": "clara-schumann", "b": "robert-schumann", "verdict": "keep"}
+{"a": "empress-eugenie", "b": "napoleon-iii", "verdict": "keep"}
+{"a": "ismail-pasha", "b": "muhammad-ali-egypt", "verdict": "keep", "why": "Weak: the article gives only the tie and birth in Cairo, but they overlapped for 18 years in one ruling household."}
+{"a": "camille-pissarro", "b": "paul-gauguin", "verdict": "keep"}
+{"a": "anna-leonowens", "b": "chulalongkorn", "verdict": "keep"}
+{"a": "joseph-chamberlain", "b": "neville-chamberlain", "verdict": "keep"}
+{"a": "edward-vii", "b": "george-v", "verdict": "keep"}
+{"a": "edward-vii", "b": "prince-albert", "verdict": "keep"}
+{"a": "edward-vii", "b": "edward-viii", "verdict": "keep"}
+{"a": "edward-vii", "b": "george-vi", "verdict": "keep"}
+{"a": "henry-james", "b": "william-james", "verdict": "keep"}
+{"a": "robert-koch", "b": "rudolf-virchow", "verdict": "keep"}
+{"a": "nikolai-rimsky-korsakov", "b": "sergei-diaghilev", "verdict": "change", "kind": "source", "set": {"start": 1907, "end": 1907, "circa": false, "place": "Paris", "grade": "near-certain", "source": "f4r-haskell", "locator": "Chapter on 1906-1908, pp. 149-151", "explain": "Diaghilev talked a reluctant Rimsky-Korsakov into conducting his own music at the concerts of Russian works he put on in Paris.", "terms": ["would not hear of the proposal", "charm and tenacity to persuade him"]}, "newSource": {"id": "f4r-haskell", "title": "Diaghileff: His Artistic and Private Life", "author": "Arnold L. Haskell, with Walter Nouvel", "kind": "scholarly", "written": 1935, "url": "https://archive.org/download/in.ernet.dli.2015.179662/2015.179662.Diaghileff-His-Artistic-And-Private-Life_djvu.txt"}, "why": "Lifar calls the 1890s versions improbable and says nobody can know what happened. The 1907 Paris concerts are a firmer meeting, and Haskell quotes Rimsky-Korsakov writing about when they meet. Needs newSource added."}
+{"a": "henri-becquerel", "b": "marie-curie", "verdict": "keep"}
