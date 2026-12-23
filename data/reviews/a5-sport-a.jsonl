@@ -1,0 +1,46 @@
+{"a":"barack-obama","b":"kobe-bryant","verdict":"keep"}
+{"a":"barack-obama","b":"bill-russell","verdict":"change","kind":"terms","set":{"locator":"Passage on Bill Russell and note on the presentation","terms":["whenever someone looks up at all","I always feel small next to him"]},"why":"The stored terms never named Russell. In this passage Obama looks up at Russell beside him; the medals are presented at the end."}
+{"a":"barack-obama","b":"billie-jean-king","verdict":"keep"}
+{"a":"barack-obama","b":"michael-jordan","verdict":"keep"}
+{"a":"barack-obama","b":"lebron-james","verdict":"keep"}
+{"a":"barack-obama","b":"brian-lara","verdict":"keep"}
+{"a":"barack-obama","b":"usain-bolt","verdict":"keep"}
+{"a":"barack-obama","b":"manny-pacquiao","verdict":"keep"}
+{"a":"barack-obama","b":"coco-gauff","verdict":"keep"}
+{"a":"barack-obama","b":"eliud-kipchoge","verdict":"keep"}
+{"a":"barack-obama","b":"nadia-comaneci","verdict":"change","kind":"source","set":{"source":"a5ra-comaneci","locator":"Section on the 31 July dinner","explain":"Comăneci shook Obama's hand at a White House dinner for the Special Olympics and wrote that being there was a great honour.","terms":["pe 31 iulie, la un dineu","cu preşedintele SUA"]},"why":"The cited page shows only an invitation and undated earlier meetings, and wrongly calls the event Paralympic. The new page describes the photograph of the handshake. The old page, dated 1 August 2014, confirms the year."}
+{"a":"joe-biden","b":"simone-biles","verdict":"keep"}
+{"a":"joe-biden","b":"megan-rapinoe","verdict":"keep"}
+{"a":"joe-biden","b":"tom-brady","verdict":"keep"}
+{"a":"ronald-reagan","b":"kareem-abdul-jabbar","verdict":"keep"}
+{"a":"ronald-reagan","b":"magic-johnson","verdict":"change","kind":"terms","set":{"locator":"Johnson's words at the podium","explain":"When the champion Lakers visited the White House, Johnson followed his captain to the podium and handed Reagan another gift.","terms":["This is just another one of our gifts","being with the President"]},"why":"The stored terms are an announcement that he will appear. His own exchange with Reagan follows and is stronger."}
+{"a":"ronald-reagan","b":"arnold-palmer","verdict":"keep"}
+{"a":"richard-nixon","b":"pele","verdict":"keep"}
+{"a":"elizabeth-ii","b":"serena-williams","verdict":"keep"}
+{"a":"elizabeth-ii","b":"venus-williams","verdict":"keep"}
+{"a":"elizabeth-ii","b":"roger-federer","verdict":"keep"}
+{"a":"elizabeth-ii","b":"billie-jean-king","verdict":"keep"}
+{"a":"elizabeth-ii","b":"martina-navratilova","verdict":"keep"}
+{"a":"elizabeth-ii","b":"wayne-gretzky","verdict":"keep"}
+{"a":"elizabeth-ii","b":"ian-botham","verdict":"keep"}
+{"a":"elizabeth-ii","b":"jackie-stewart","verdict":"keep"}
+{"a":"charles-iii","b":"andy-murray","verdict":"keep"}
+{"a":"charles-iii","b":"lewis-hamilton","verdict":"keep"}
+{"a":"charles-iii","b":"david-beckham","verdict":"keep"}
+{"a":"nelson-mandela","b":"lewis-hamilton","verdict":"keep"}
+{"a":"nelson-mandela","b":"david-beckham","verdict":"keep"}
+{"a":"nelson-mandela","b":"jonah-lomu","verdict":"keep"}
+{"a":"nelson-mandela","b":"samuel-etoo","verdict":"change","kind":"place","set":{"place":"Johannesburg"},"why":"The last paragraph puts the meeting with the players at the Nelson Mandela Foundation in Johannesburg."}
+{"a":"nelson-mandela","b":"haile-gebrselassie","verdict":"change","kind":"place","set":{"place":"Stellenbosch, South Africa","locator":"Interview answer on Mandela; venue from M. Seidler, \"The World descends on Stellenbosch\", The Top Runner, 26 March 2021"},"why":"The interview gives the event and year but no country. The Top Runner page places the 23 March 1996 championships in Stellenbosch and names Gebrselassie among the runners."}
+{"a":"lionel-messi","b":"pep-guardiola","verdict":"change","kind":"date","set":{"locator":"Messi's account of the day before the match; year from Sports Illustrated, 17 April 2018, on the 6-2 win of 2009"},"why":"The cited page gives no year. Sports Illustrated quotes Xavi that the 6-2 win over Madrid in 2009 was the match in which Messi played as the false nine."}
+{"a":"lionel-messi","b":"ronaldinho","verdict":"change","kind":"place","set":{"place":"Spain"},"why":"The page names the opponent and the league but not the ground. Camp Nou appears only in its menus."}
+{"a":"lionel-messi","b":"sachin-tendulkar","verdict":"keep"}
+{"a":"lionel-messi","b":"kylian-mbappe","verdict":"change","kind":"date","set":{"locator":"Mbappé's account of returning to training; Messi was back on 4 January 2023 (The National, same date)"},"why":"The cited page gives no year for the talk. The National dates Messi's return to training in Paris to 4 January 2023."}
+{"a":"lionel-messi","b":"neymar","verdict":"keep"}
+{"a":"lionel-messi","b":"cristiano-ronaldo","verdict":"change","kind":"terms","set":{"locator":"Paragraphs on the match and the tunnel","explain":"The two long-time rivals embraced in the tunnel before playing against each other in a nine-goal friendly in Saudi Arabia.","terms":["embracing Ronaldo in the tunnel","played out in Riyadh"]},"why":"Playing on opposite sides is not contact. The same page describes the two embracing before kick-off."}
+{"a":"lionel-messi","b":"donald-trump","verdict":"keep"}
+{"a":"cristiano-ronaldo","b":"donald-trump","verdict":"keep"}
+{"a":"cristiano-ronaldo","b":"wayne-rooney","verdict":"change","kind":"terms","set":{"locator":"Opening sentence and Gary Neville's account","explain":"After Rooney was sent off against Ronaldo's Portugal at the World Cup, the two shook hands in their manager's office on the first day back at training.","terms":["shook hands in Sir Alex Ferguson","first day back in training for Manchester United"]},"why":"The page reports a handshake between the two, which is better evidence than the summons and the friendship."}
+{"a":"alex-ferguson","b":"wayne-rooney","verdict":"keep"}
+{"a":"cristiano-ronaldo","b":"alfredo-di-stefano","verdict":"keep"}
+{"a":"jose-mourinho","b":"didier-drogba","verdict":"change","kind":"overstated","set":{"explain":"Mourinho sought out Drogba in the tunnel after a match, asked if he knew any other good strikers from Ivory Coast, and said he would love to sign him."},"why":"He asked about other good strikers from Ivory Coast, not whether any were as good."}

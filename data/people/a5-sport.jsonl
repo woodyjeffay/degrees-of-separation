@@ -1,0 +1,78 @@
+{"id": "cristiano-ronaldo", "name": "Cristiano Ronaldo", "wiki": "Cristiano Ronaldo", "born": 1985, "living": true, "region": "Europe", "role": "Portuguese footballer"}
+{"id": "pele", "name": "Pelé", "wiki": "Pelé", "born": 1940, "died": 2022, "region": "Latin America", "role": "Brazilian footballer"}
+{"id": "diego-maradona", "name": "Diego Maradona", "wiki": "Diego Maradona", "born": 1960, "died": 2020, "region": "Latin America", "role": "Argentine footballer"}
+{"id": "johan-cruyff", "name": "Johan Cruyff", "wiki": "Johan Cruyff", "born": 1947, "died": 2016, "region": "Europe", "role": "Dutch footballer and manager"}
+{"id": "franz-beckenbauer", "name": "Franz Beckenbauer", "wiki": "Franz Beckenbauer", "born": 1945, "died": 2024, "region": "Europe", "role": "German footballer and manager"}
+{"id": "alfredo-di-stefano", "name": "Alfredo Di Stéfano", "wiki": "Alfredo Di Stéfano", "born": 1926, "died": 2014, "region": "Latin America", "role": "Argentine and Spanish footballer"}
+{"id": "ronaldinho", "name": "Ronaldinho", "wiki": "Ronaldinho", "born": 1980, "living": true, "region": "Latin America", "role": "Brazilian footballer"}
+{"id": "neymar", "name": "Neymar", "wiki": "Neymar", "born": 1992, "living": true, "region": "Latin America", "role": "Brazilian footballer"}
+{"id": "kylian-mbappe", "name": "Kylian Mbappé", "wiki": "Kylian Mbappé", "born": 1998, "living": true, "region": "Europe", "role": "French footballer"}
+{"id": "marta-footballer", "name": "Marta", "wiki": "Marta (footballer)", "born": 1986, "living": true, "region": "Latin America", "role": "Brazilian footballer"}
+{"id": "megan-rapinoe", "name": "Megan Rapinoe", "wiki": "Megan Rapinoe", "born": 1985, "living": true, "region": "North America", "role": "American footballer"}
+{"id": "david-beckham", "name": "David Beckham", "wiki": "David Beckham", "born": 1975, "living": true, "region": "Europe", "role": "English footballer and club owner"}
+{"id": "wayne-rooney", "name": "Wayne Rooney", "wiki": "Wayne Rooney", "born": 1985, "living": true, "region": "Europe", "role": "English footballer and manager"}
+{"id": "harry-kane", "name": "Harry Kane", "wiki": "Harry Kane", "born": 1993, "living": true, "region": "Europe", "role": "English footballer"}
+{"id": "alex-ferguson", "name": "Alex Ferguson", "wiki": "Alex Ferguson", "born": 1941, "living": true, "region": "Europe", "role": "Scottish football manager"}
+{"id": "pep-guardiola", "name": "Pep Guardiola", "wiki": "Pep Guardiola", "born": 1971, "living": true, "region": "Europe", "role": "Spanish football manager"}
+{"id": "jose-mourinho", "name": "José Mourinho", "wiki": "José Mourinho", "born": 1963, "living": true, "region": "Europe", "role": "Portuguese football manager"}
+{"id": "jurgen-klopp", "name": "Jürgen Klopp", "wiki": "Jürgen Klopp", "born": 1967, "living": true, "region": "Europe", "role": "German football manager"}
+{"id": "bobby-charlton", "name": "Bobby Charlton", "wiki": "Bobby Charlton", "born": 1937, "died": 2023, "region": "Europe", "role": "English footballer"}
+{"id": "mohamed-salah", "name": "Mohamed Salah", "wiki": "Mohamed Salah", "born": 1992, "living": true, "region": "North Africa", "role": "Egyptian footballer"}
+{"id": "didier-drogba", "name": "Didier Drogba", "wiki": "Didier Drogba", "born": 1978, "living": true, "region": "Sub-Saharan Africa", "role": "Ivorian footballer"}
+{"id": "samuel-etoo", "name": "Samuel Eto'o", "wiki": "Samuel Eto'o", "born": 1981, "living": true, "region": "Sub-Saharan Africa", "role": "Cameroonian footballer"}
+{"id": "roger-federer", "name": "Roger Federer", "wiki": "Roger Federer", "born": 1981, "living": true, "region": "Europe", "role": "Swiss tennis player"}
+{"id": "rafael-nadal", "name": "Rafael Nadal", "wiki": "Rafael Nadal", "born": 1986, "living": true, "region": "Europe", "role": "Spanish tennis player"}
+{"id": "novak-djokovic", "name": "Novak Djokovic", "wiki": "Novak Djokovic", "born": 1987, "living": true, "region": "Europe", "role": "Serbian tennis player"}
+{"id": "andy-murray", "name": "Andy Murray", "wiki": "Andy Murray", "born": 1987, "living": true, "region": "Europe", "role": "Scottish tennis player"}
+{"id": "venus-williams", "name": "Venus Williams", "wiki": "Venus Williams", "born": 1980, "living": true, "region": "North America", "role": "American tennis player"}
+{"id": "steffi-graf", "name": "Steffi Graf", "wiki": "Steffi Graf", "born": 1969, "living": true, "region": "Europe", "role": "German tennis player"}
+{"id": "martina-navratilova", "name": "Martina Navratilova", "wiki": "Martina Navratilova", "born": 1956, "living": true, "region": "Europe", "role": "Czech-born American tennis player"}
+{"id": "billie-jean-king", "name": "Billie Jean King", "wiki": "Billie Jean King", "born": 1943, "living": true, "region": "North America", "role": "American tennis player and campaigner"}
+{"id": "bjorn-borg", "name": "Björn Borg", "wiki": "Björn Borg", "born": 1956, "living": true, "region": "Europe", "role": "Swedish tennis player"}
+{"id": "john-mcenroe", "name": "John McEnroe", "wiki": "John McEnroe", "born": 1959, "living": true, "region": "North America", "role": "American tennis player and commentator"}
+{"id": "arthur-ashe", "name": "Arthur Ashe", "wiki": "Arthur Ashe", "born": 1943, "died": 1993, "region": "North America", "role": "American tennis player and campaigner"}
+{"id": "naomi-osaka", "name": "Naomi Osaka", "wiki": "Naomi Osaka", "born": 1997, "living": true, "region": "East Asia", "role": "Japanese tennis player"}
+{"id": "coco-gauff", "name": "Coco Gauff", "wiki": "Coco Gauff", "born": 2004, "living": true, "region": "North America", "role": "American tennis player"}
+{"id": "rod-laver", "name": "Rod Laver", "wiki": "Rod Laver", "born": 1938, "living": true, "region": "Oceania", "role": "Australian tennis player"}
+{"id": "usain-bolt", "name": "Usain Bolt", "wiki": "Usain Bolt", "born": 1986, "living": true, "region": "Latin America", "role": "Jamaican sprinter"}
+{"id": "eliud-kipchoge", "name": "Eliud Kipchoge", "wiki": "Eliud Kipchoge", "born": 1984, "living": true, "region": "Sub-Saharan Africa", "role": "Kenyan marathon runner"}
+{"id": "haile-gebrselassie", "name": "Haile Gebrselassie", "wiki": "Haile Gebrselassie", "born": 1973, "living": true, "region": "Sub-Saharan Africa", "role": "Ethiopian distance runner"}
+{"id": "michael-phelps", "name": "Michael Phelps", "wiki": "Michael Phelps", "born": 1985, "living": true, "region": "North America", "role": "American swimmer"}
+{"id": "simone-biles", "name": "Simone Biles", "wiki": "Simone Biles", "born": 1997, "living": true, "region": "North America", "role": "American gymnast"}
+{"id": "nadia-comaneci", "name": "Nadia Comăneci", "wiki": "Nadia Comăneci", "born": 1961, "living": true, "region": "Europe", "role": "Romanian gymnast"}
+{"id": "michael-jordan", "name": "Michael Jordan", "wiki": "Michael Jordan", "born": 1963, "living": true, "region": "North America", "role": "American basketball player"}
+{"id": "magic-johnson", "name": "Magic Johnson", "wiki": "Magic Johnson", "born": 1959, "living": true, "region": "North America", "role": "American basketball player"}
+{"id": "larry-bird", "name": "Larry Bird", "wiki": "Larry Bird", "born": 1956, "living": true, "region": "North America", "role": "American basketball player and coach"}
+{"id": "kobe-bryant", "name": "Kobe Bryant", "wiki": "Kobe Bryant", "born": 1978, "died": 2020, "region": "North America", "role": "American basketball player"}
+{"id": "lebron-james", "name": "LeBron James", "wiki": "LeBron James", "born": 1984, "living": true, "region": "North America", "role": "American basketball player"}
+{"id": "stephen-curry", "name": "Stephen Curry", "wiki": "Stephen Curry", "born": 1988, "living": true, "region": "North America", "role": "American basketball player"}
+{"id": "shaquille-oneal", "name": "Shaquille O'Neal", "wiki": "Shaquille O'Neal", "born": 1972, "living": true, "region": "North America", "role": "American basketball player"}
+{"id": "kareem-abdul-jabbar", "name": "Kareem Abdul-Jabbar", "wiki": "Kareem Abdul-Jabbar", "born": 1947, "living": true, "region": "North America", "role": "American basketball player and writer"}
+{"id": "bill-russell", "name": "Bill Russell", "wiki": "Bill Russell", "born": 1934, "died": 2022, "region": "North America", "role": "American basketball player and coach"}
+{"id": "tom-brady", "name": "Tom Brady", "wiki": "Tom Brady", "born": 1977, "living": true, "region": "North America", "role": "American football player"}
+{"id": "wayne-gretzky", "name": "Wayne Gretzky", "wiki": "Wayne Gretzky", "born": 1961, "living": true, "region": "North America", "role": "Canadian ice hockey player"}
+{"id": "tiger-woods", "name": "Tiger Woods", "wiki": "Tiger Woods", "born": 1975, "living": true, "region": "North America", "role": "American golfer"}
+{"id": "jack-nicklaus", "name": "Jack Nicklaus", "wiki": "Jack Nicklaus", "born": 1940, "living": true, "region": "North America", "role": "American golfer"}
+{"id": "arnold-palmer", "name": "Arnold Palmer", "wiki": "Arnold Palmer", "born": 1929, "died": 2016, "region": "North America", "role": "American golfer"}
+{"id": "mike-tyson", "name": "Mike Tyson", "wiki": "Mike Tyson", "born": 1966, "living": true, "region": "North America", "role": "American boxer"}
+{"id": "george-foreman", "name": "George Foreman", "wiki": "George Foreman", "born": 1949, "died": 2025, "region": "North America", "role": "American boxer"}
+{"id": "joe-frazier", "name": "Joe Frazier", "wiki": "Joe Frazier", "born": 1944, "died": 2011, "region": "North America", "role": "American boxer"}
+{"id": "manny-pacquiao", "name": "Manny Pacquiao", "wiki": "Manny Pacquiao", "born": 1978, "living": true, "region": "Southeast Asia", "role": "Filipino boxer and politician"}
+{"id": "lewis-hamilton", "name": "Lewis Hamilton", "wiki": "Lewis Hamilton", "born": 1985, "living": true, "region": "Europe", "role": "English racing driver"}
+{"id": "michael-schumacher", "name": "Michael Schumacher", "wiki": "Michael Schumacher", "born": 1969, "living": true, "region": "Europe", "role": "German racing driver"}
+{"id": "ayrton-senna", "name": "Ayrton Senna", "wiki": "Ayrton Senna", "born": 1960, "died": 1994, "region": "Latin America", "role": "Brazilian racing driver"}
+{"id": "alain-prost", "name": "Alain Prost", "wiki": "Alain Prost", "born": 1955, "living": true, "region": "Europe", "role": "French racing driver"}
+{"id": "niki-lauda", "name": "Niki Lauda", "wiki": "Niki Lauda", "born": 1949, "died": 2019, "region": "Europe", "role": "Austrian racing driver"}
+{"id": "jackie-stewart", "name": "Jackie Stewart", "wiki": "Jackie Stewart", "born": 1939, "living": true, "region": "Europe", "role": "Scottish racing driver"}
+{"id": "sachin-tendulkar", "name": "Sachin Tendulkar", "wiki": "Sachin Tendulkar", "born": 1973, "living": true, "region": "South Asia", "role": "Indian cricketer"}
+{"id": "virat-kohli", "name": "Virat Kohli", "wiki": "Virat Kohli", "born": 1988, "living": true, "region": "South Asia", "role": "Indian cricketer"}
+{"id": "brian-lara", "name": "Brian Lara", "wiki": "Brian Lara", "born": 1969, "living": true, "region": "Latin America", "role": "Trinidadian cricketer"}
+{"id": "shane-warne", "name": "Shane Warne", "wiki": "Shane Warne", "born": 1969, "died": 2022, "region": "Oceania", "role": "Australian cricketer"}
+{"id": "ian-botham", "name": "Ian Botham", "wiki": "Ian Botham", "born": 1955, "living": true, "region": "Europe", "role": "English cricketer"}
+{"id": "jonah-lomu", "name": "Jonah Lomu", "wiki": "Jonah Lomu", "born": 1975, "died": 2015, "region": "Oceania", "role": "New Zealand rugby player"}
+{"id": "garry-kasparov", "name": "Garry Kasparov", "wiki": "Garry Kasparov", "born": 1963, "living": true, "region": "Europe", "role": "Russian chess player and activist"}
+{"id": "magnus-carlsen", "name": "Magnus Carlsen", "wiki": "Magnus Carlsen", "born": 1990, "living": true, "region": "Europe", "role": "Norwegian chess player"}
+{"id": "bobby-fischer", "name": "Bobby Fischer", "wiki": "Bobby Fischer", "born": 1943, "died": 2008, "region": "North America", "role": "American chess player"}
+{"id": "yuzuru-hanyu", "name": "Yuzuru Hanyu", "wiki": "Yuzuru Hanyu", "born": 1994, "living": true, "region": "East Asia", "role": "Japanese figure skater"}
+{"id": "hulk-hogan", "name": "Hulk Hogan", "wiki": "Hulk Hogan", "born": 1953, "died": 2025, "region": "North America", "role": "American professional wrestler"}
+{"id": "john-cena", "name": "John Cena", "wiki": "John Cena", "born": 1977, "living": true, "region": "North America", "role": "American professional wrestler and actor"}
