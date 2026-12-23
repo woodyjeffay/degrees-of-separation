@@ -24,7 +24,7 @@ The fewest links always wins. The grade only decides between chains of equal len
 
 1. **Research.** AI agents, each covering a region and period, looked for meetings. The rule: open the source and read the passage first, then write the link in your own words. See [docs/RESEARCH.md](docs/RESEARCH.md).
 2. **Automatic checks.** `src/lib/validate.ts` rejects meetings outside either person's life, impossible lifespans, a year 0, missing fields, and Wikipedia or Wikidata used as a source. An early source written more than 150 years after the event must be graded disputed. Life dates are compared with Wikidata.
-3. **Citation check.** `npm run verify` reopens every cited page and looks for the stored search terms close together. This shows that the passage exists, not that it is true. Three links cite recent books with no free text online, so this step skips them.
+3. **Citation check.** `npm run verify` reopens every cited page and looks for the stored search terms close together. This shows that the passage exists, not that it is true. Three links cite recent books by their publisher or library page, which does not show the text, so this step skips them.
 4. **Disproof pass.** A second agent, which had not written the link, reopened the source and tried to break the claim. See [docs/REVIEW.md](docs/REVIEW.md). Every verdict is in `data/reviews/`.
 5. **Audit.** 50 links were drawn at random after all of that and read against their sources one by one. Every result is in `data/audit.json`.
 

@@ -29,5 +29,5 @@ await Promise.all(Array.from({ length: 12 }, async () => {
     }
   }
 }))
-console.log(`${ok} of ${ok + bad} citations confirmed${books ? `, ${books} skipped (books without a free text online)` : ''}`)
+console.log(`${ok} of ${ok + bad} citations confirmed${books ? `, ${books} skipped (books cited by their publisher or library page)` : ''}`)
 process.exit(bad ? 1 : 0)
