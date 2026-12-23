@@ -1,0 +1,6 @@
+{"a": "marie-antoinette", "b": "vigee-le-brun", "verdict": "change", "kind": "date", "set": {"start": 1778, "end": 1778, "locator": "On painting the queen for the first time, which she recalled as 1779"}, "why": "The Kunsthistorisches Museum, which owns this portrait, says it was painted in 1778 and sent to Vienna in February 1779, so the first sitting was in 1778. The Metropolitan Museum also has her summoned to Versailles in 1778. Her memoir, written over 50 years later, is a year out."}
+{"a": "vigee-le-brun", "b": "catherine-great", "verdict": "keep"}
+{"a": "olaudah-equiano", "b": "granville-sharp", "verdict": "change", "kind": "terms", "set": {"terms": ["Gustavus Vasa, a Negro, called on me", "one hundred and thirty Negroes being thrown alive"]}, "why": "The claim holds. A second term ties the citation to the slave-ship report as well as the visit."}
+{"a": "granville-sharp", "b": "samuel-johnson", "verdict": "change", "kind": "terms", "set": {"terms": ["Called on Dr. Johnson", "long debate with him about the legality of pressing seamen"]}, "why": "The claim holds. A second term ties the citation to the conversation as well as the call."}
+{"a": "aetius", "b": "valentinian-iii", "verdict": "keep"}
+{"a": "alexios-i", "b": "anna-komnene", "verdict": "keep"}
