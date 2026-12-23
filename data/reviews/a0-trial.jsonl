@@ -1,0 +1,49 @@
+{"a": "the-rizzler", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "barack-obama", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "taylor-swift", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "dwayne-johnson", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "serena-williams", "b": "jimmy-fallon", "verdict": "keep"}
+{"a": "barack-obama", "b": "michelle-obama", "verdict": "change", "kind": "date", "set": {"circa": false, "source": "a0r-miller-michelle", "locator": "Paragraph on her return to Chicago", "explain": "As a young lawyer in Chicago, Michelle Robinson was asked to advise a summer intern, Barack Obama, whom she later married.", "terms": ["summer of 1989", "adviser to Barack Obama"]}, "why": "The White House biography gives no year, only that she joined the firm after 1988. The Miller Center dates the meeting to summer 1989, when she was assigned as his adviser."}
+{"a": "barack-obama", "b": "joe-biden", "verdict": "change", "kind": "terms", "set": {"locator": "Note on the presentation, and the start of Biden's reply", "terms": ["President presented the medal", "I had no inkling"]}, "why": "The old terms came from the title and greeting. These sit where the transcript records Obama handing over the medal and Biden saying he had not expected it."}
+{"a": "barack-obama", "b": "david-attenborough", "verdict": "keep"}
+{"a": "barack-obama", "b": "dalai-lama-14", "verdict": "keep"}
+{"a": "barack-obama", "b": "nelson-mandela", "verdict": "keep"}
+{"a": "barack-obama", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "barack-obama", "b": "angela-merkel", "verdict": "keep"}
+{"a": "barack-obama", "b": "paul-mccartney", "verdict": "keep"}
+{"a": "barack-obama", "b": "desmond-tutu", "verdict": "keep"}
+{"a": "barack-obama", "b": "jimmy-carter", "verdict": "keep"}
+{"a": "barack-obama", "b": "malala-yousafzai", "verdict": "keep"}
+{"a": "michelle-obama", "b": "malala-yousafzai", "verdict": "keep"}
+{"a": "barack-obama", "b": "charles-iii", "verdict": "keep"}
+{"a": "michelle-obama", "b": "oprah-winfrey", "verdict": "keep"}
+{"a": "michelle-obama", "b": "serena-williams", "verdict": "change", "kind": "terms", "set": {"terms": ["Serena Williams was among the athletes", "in Chicago on Thursday"]}, "why": "The first term was the headline. The body sentence shows the event; the dance is the subject of the video on the page. CBS Chicago separately reports Michelle Obama exercising with Williams and other athletes there, and the White House transcript of 28 February 2013 has her thanking Serena by name."}
+{"a": "joe-biden", "b": "golda-meir", "verdict": "keep"}
+{"a": "joe-biden", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "david-attenborough", "b": "charles-iii", "verdict": "keep"}
+{"a": "david-attenborough", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "paul-mccartney", "b": "muhammad-ali", "verdict": "keep"}
+{"a": "paul-mccartney", "b": "elizabeth-ii", "verdict": "change", "kind": "date", "set": {"start": 1965, "end": 1965, "locator": "Paragraph on their first meeting", "explain": "McCartney first met the queen when the Beatles collected their MBE medals, and went on to meet her at least eight more times.", "terms": ["first time was alongside his Beatles bandmates", "received their MBE medals"]}, "why": "1965 to 2018 covered nine meetings in several places, but the place given was the palace. Narrowed to the first meeting, which the page dates to October 1965."}
+{"a": "paul-mccartney", "b": "taylor-swift", "verdict": "change", "kind": "source", "set": {"source": "a0r-rte-swift", "locator": "Opening paragraphs", "explain": "Swift and McCartney met for a joint magazine interview and talked about making albums in isolation and playing music at parties.", "terms": ["Before they met last month", "joint Rolling Stone interview"], "place": "Place not recorded"}, "why": "The cited page is a republished Rolling Stone article, and Rolling Stone refuses us. RTÉ's own report of November 2020 says the two met the month before. It does not name the office, so that detail goes."}
+{"a": "bill-gates", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "bill-gates", "b": "angela-merkel", "verdict": "keep"}
+{"a": "oprah-winfrey", "b": "nelson-mandela", "verdict": "keep"}
+{"a": "oprah-winfrey", "b": "simon-cowell", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "Several reports confirm the interview on her show on 20 May 2010, but none that can be opened says they were in the same room. Oprah.com refuses us. A chat show guest makes that very likely, not certain."}
+{"a": "oprah-winfrey", "b": "shah-rukh-khan", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "source": "a0r-gulf-oprah-party", "locator": "Second paragraph", "explain": "Khan was among the film stars who welcomed Oprah at a party held for her on her first trip to India.", "terms": ["received a warm welcome", "superstar Shah Rukh Khan"]}, "why": "No page describes the two of them talking. \"Hobnobbed\" is a loose list of stars, and Bollywood Hungama only lists him among the guests. This second report names him among those who welcomed her at the party, which is better but still not an account of a meeting."}
+{"a": "oprah-winfrey", "b": "dwayne-johnson", "verdict": "keep"}
+{"a": "shah-rukh-khan", "b": "lionel-messi", "verdict": "keep"}
+{"a": "dalai-lama-14", "b": "mao-zedong", "verdict": "change", "kind": "date", "set": {"locator": "Quotation from his talk of 4 October 2025; dated by the chronology of events on the same site"}, "why": "The talk gives no year. The chronology on the same site (dalailama.com/the-dalai-lama/events-and-awards/chronology-of-events) dates the visit and the meeting with Mao to July 1954 to June 1955."}
+{"a": "dalai-lama-14", "b": "desmond-tutu", "verdict": "keep"}
+{"a": "dalai-lama-14", "b": "angela-merkel", "verdict": "keep"}
+{"a": "angela-merkel", "b": "gorbachev", "verdict": "keep"}
+{"a": "angela-merkel", "b": "ngozi-okonjo-iweala", "verdict": "keep"}
+{"a": "malala-yousafzai", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "stephen-fry", "b": "charles-iii", "verdict": "change", "kind": "source", "set": {"source": "a0r-gazette-fry", "locator": "Issue 64861, page 18842, entry for 25 March 2025", "explain": "Charles conferred a knighthood on Fry at Windsor Castle in March 2025.", "terms": ["was pleased to confer the Honour of Knighthood", "Sir Stephen Fry"]}, "why": "GB News is not an allowed source. The London Gazette is the official record: it lists Fry among knighthoods conferred by the King himself, separately from those conferred by Prince William and Princess Anne. It gives no reason for the honour, so that goes."}
+{"a": "charles-iii", "b": "nelson-mandela", "verdict": "keep"}
+{"a": "charles-iii", "b": "princess-diana", "verdict": "keep"}
+{"a": "harry-hill", "b": "al-murray", "verdict": "change", "kind": "overstated", "set": {"explain": "Murray was the compere of Hill's 1994 Edinburgh show, where he created his Pub Landlord character.", "terms": ["Harry Hill's Edinburgh show", "pub landlord character"]}, "why": "The page says Murray was invited to compere but not who asked him."}
+{"a": "harry-hill", "b": "bruce-forsyth", "verdict": "remove", "kind": "date", "why": "Hill says only \"years ago\", in 2017, which leaves a range of over 20 years. The one dated report of them together that turned up traces to the Daily Mail, which is not allowed, and the page quoting it refuses us."}
+{"a": "harry-hill", "b": "simon-cowell", "verdict": "keep"}
+{"a": "bruce-forsyth", "b": "ronnie-corbett", "verdict": "keep"}
+{"a": "bruce-forsyth", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "ronnie-corbett", "b": "elizabeth-ii", "verdict": "keep"}
