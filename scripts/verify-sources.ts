@@ -7,9 +7,11 @@ import { fetchText, findPassages } from './fetch-text.ts'
 const { links, sources } = load()
 const pick = (links as any[]).filter(l => !process.argv[2] || l.file.startsWith(process.argv[2]))
 const byUrl = new Map<string, any[]>()
+let books = 0
 for (const l of pick) {
   const url = l.url ?? sources.get(l.source)?.url
   if (!url) { console.log(`NO SOURCE ${l.a} – ${l.b}: ${l.source}`); continue }
+  if (!l.url && sources.get(l.source)?.book) { books++; continue }
   byUrl.set(url, [...(byUrl.get(url) ?? []), l])
 }
 let ok = 0, bad = 0
@@ -27,5 +29,5 @@ await Promise.all(Array.from({ length: 12 }, async () => {
     }
   }
 }))
-console.log(`${ok} of ${ok + bad} citations confirmed`)
+console.log(`${ok} of ${ok + bad} citations confirmed${books ? `, ${books} skipped (books without a free text online)` : ''}`)
 process.exit(bad ? 1 : 0)

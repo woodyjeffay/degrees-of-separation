@@ -338,6 +338,20 @@
    "names": "Nelson Mandela and Elizabeth II",
    "result": "right",
    "note": ""
+  },
+  {
+   "a": "dallam",
+   "b": "paul-pindar",
+   "names": "Thomas Dallam and Paul Pindar",
+   "result": "right",
+   "note": ""
+  },
+  {
+   "a": "ghazan-khan",
+   "b": "yahballaha-iii",
+   "names": "Ghazan Khan and Yahballaha III",
+   "result": "right",
+   "note": ""
   }
  ]
 }

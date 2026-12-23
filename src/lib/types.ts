@@ -26,6 +26,8 @@ export interface Source {
   /** Year the text was finished. */
   written: number
   url: string
+  /** True when the url leads to the book's page, not its text. The citation check skips these; reviewers read the passage. */
+  book?: boolean
 }
 
 export interface Link {
