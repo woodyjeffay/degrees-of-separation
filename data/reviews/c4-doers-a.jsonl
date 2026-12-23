@@ -1,0 +1,40 @@
+{"a": "charles-lindbergh", "b": "george-v", "verdict": "keep"}
+{"a": "charles-lindbergh", "b": "louis-bleriot", "verdict": "keep"}
+{"a": "wilbur-wright", "b": "edward-vii", "verdict": "keep"}
+{"a": "orville-wright", "b": "alexander-graham-bell", "verdict": "change", "kind": "overstated", "set": {"explain": "Bell asked Orville why the first Wright plane was not on show at the Smithsonian. Told that the museum did not want it, he insisted that it did."}, "why": "Bell was not startled into agreeing: he contradicted Orville. The meeting, the year (after the 1916 MIT exhibition, before 23 December 1916) and the talk stand."}
+{"a": "alberto-santos-dumont", "b": "thomas-edison", "verdict": "keep", "why": "The book puts his 1902 trip to the United States in spring and summer. An aviation history page puts the visit at Edison's laboratory in West Orange on 13 April 1902."}
+{"a": "robert-peary", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "robert-peary", "b": "matthew-henson", "verdict": "keep"}
+{"a": "robert-falcon-scott", "b": "edward-vii", "verdict": "change", "kind": "source", "set": {"source": "c4ra-discovery", "locator": "Chapter 3, Cowes, August 1901", "explain": "The King and Queen paid an informal visit to Scott's ship before she sailed, looked over her equipment and wished the expedition well.", "terms": ["honoured by a visit from their Majesties", "frank expression of good wishes"]}, "why": "Turley only says the ship was visited. Scott's own account describes the King's good wishes to those aboard, so it is better evidence of contact."}
+{"a": "robert-falcon-scott", "b": "ernest-shackleton", "verdict": "keep"}
+{"a": "ernest-shackleton", "b": "george-v", "verdict": "change", "kind": "overstated", "set": {"place": "England", "locator": "Chapter 1, August 1914", "explain": "As war broke out, the King sent for Shackleton and handed him a Union Jack to take on his Antarctic expedition.", "terms": ["the King sent for me and handed me the Union Jack", "at midnight, war broke out"]}, "why": "The day is disputed: Shackleton says 4 August, but a search result for the Royal Collection's page on the flag gives the 5th, so 'hours before war was declared' goes. No page I could open names the place."}
+{"a": "roald-amundsen", "b": "fridtjof-nansen", "verdict": "change", "kind": "date", "set": {"start": 1900, "end": 1901, "circa": true, "place": "Lysaker, near Oslo", "source": "c4ra-nansen", "locator": "The prophet", "explain": "Amundsen knocked at the study door of a man he had long looked up to, laid out his plan for the Northwest Passage, and won his help.", "terms": ["goes out to Nansen's home in Lysaker", "I stood face to face with the man"]}, "why": "The memoir gives no date or place. The museum in Amundsen's own house puts the visit at Nansen's home at the turn of the year 1901."}
+{"a": "roald-amundsen", "b": "wilhelm-ii", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded"}, "why": "The memoir says the Kaiser pinned it on 'personally, before the war', for reaching the Pole. That fixes 1912 to 1914 but gives no place, and I found no other account of the occasion."}
+{"a": "henry-ford", "b": "thomas-edison", "verdict": "keep", "why": "Ford's 1922 memoir loosely says Atlantic City, about 1887. PBS gives New York, 1896, after his first car, which fits better."}
+{"a": "andrew-carnegie", "b": "gladstone", "verdict": "change", "kind": "date", "set": {"circa": true}, "why": "Carnegie himself says 'I think, in 1885'."}
+{"a": "andrew-carnegie", "b": "herbert-spencer", "verdict": "keep"}
+{"a": "andrew-carnegie", "b": "wilhelm-ii", "verdict": "keep"}
+{"a": "j-p-morgan", "b": "grover-cleveland", "verdict": "keep"}
+{"a": "cornelius-vanderbilt", "b": "abraham-lincoln", "verdict": "change", "kind": "source", "set": {"source": "c4ra-stiles", "locator": "Passage on 17 March 1862", "place": "White House, Washington", "explain": "Lincoln asked Vanderbilt whether he could stop a Confederate ironclad, and at what price. Vanderbilt offered to give the navy his largest steamship.", "terms": ["Lincoln asked Vanderbilt if he could stop", "I accept her"]}, "why": "Croffut is an admiring family history with invented-sounding dialogue and no date. Stiles, Vanderbilt's Pulitzer-winning biographer, dates the meeting and quotes Vanderbilt's own later account."}
+{"a": "nellie-bly", "b": "jules-verne", "verdict": "keep"}
+{"a": "nellie-bly", "b": "susan-b-anthony", "verdict": "change", "kind": "place", "set": {"place": "Washington", "source": "c4ra-bly", "locator": "Washington convention, January 1896", "explain": "Bly interviewed Anthony for the New York World while covering a women's suffrage convention.", "terms": ["interviewed Susan B. Anthony at the convention", "1896 suffrage convention in Washington"]}, "why": "Wrong place: the paper was in New York, but the interview took place at the Washington convention. The old source was a novelist's blog that named no place."}
+{"a": "john-muir", "b": "ralph-waldo-emerson", "verdict": "keep"}
+{"a": "john-muir", "b": "joseph-hooker", "verdict": "keep"}
+{"a": "john-muir", "b": "nikola-tesla", "verdict": "change", "kind": "place", "set": {"place": "United States"}, "why": "The letter, written in Chicago, lists a trip through New York, Boston and the Midwest and does not say where the evening with Tesla was."}
+{"a": "john-muir", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "horace-greeley", "b": "margaret-fuller", "verdict": "keep"}
+{"a": "w-g-grace", "b": "edward-vii", "verdict": "change", "kind": "date", "set": {"circa": false, "locator": "MCC v Australians, 1899 season"}, "why": "The date is firm: Grace's score of 50 matches the scorecard for MCC v Australians at Lord's, 5 to 7 June 1899."}
+{"a": "theodore-roosevelt-jr", "b": "theodore-roosevelt", "verdict": "keep", "why": "The book sets the camp after the Lusitania sinking. The Theodore Roosevelt Center lists his month-long Plattsburg course certificate of 6 September 1915."}
+{"a": "yuri-gagarin", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "yuri-gagarin", "b": "fidel-castro", "verdict": "keep"}
+{"a": "wilma-rudolph", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "jesse-owens", "b": "jimmy-carter", "verdict": "keep"}
+{"a": "alan-shepard", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "john-glenn", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "john-glenn", "b": "barack-obama", "verdict": "keep"}
+{"a": "sally-ride", "b": "barack-obama", "verdict": "keep"}
+{"a": "edmund-hillary", "b": "tenzing-norgay", "verdict": "keep"}
+{"a": "edmund-hillary", "b": "neil-armstrong", "verdict": "change", "kind": "source", "set": {"source": "c4ra-northpole", "locator": "6 April 1985", "explain": "The first man up Everest and the first on the Moon stood together at the North Pole with a few fellow travellers.", "terms": ["stood together on the North Pole", "Sir Edmund Hillary, Mike Dunn and Neil Armstrong"]}, "why": "The press release only says they set out. This page says they stood at the Pole together, gives the day and has a photograph of the two."}
+{"a": "tenzing-norgay", "b": "nehru", "verdict": "keep"}
+{"a": "tenzing-norgay", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "william-randolph-hearst", "b": "winston-churchill", "verdict": "keep"}

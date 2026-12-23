@@ -1,0 +1,59 @@
+{"id": "charles-lindbergh", "name": "Charles Lindbergh", "wiki": "Charles Lindbergh", "born": 1902, "died": 1974, "region": "North America", "role": "American aviator"}
+{"id": "wilbur-wright", "name": "Wilbur Wright", "wiki": "Wright brothers", "born": 1867, "died": 1912, "region": "North America", "role": "American aeroplane pioneer", "qid": "Q1396131"}
+{"id": "orville-wright", "name": "Orville Wright", "wiki": "Wright brothers", "born": 1871, "died": 1948, "region": "North America", "role": "American aeroplane pioneer", "qid": "Q494455"}
+{"id": "louis-bleriot", "name": "Louis Blériot", "wiki": "Louis Blériot", "born": 1872, "died": 1936, "region": "Europe", "role": "French aviator and aircraft builder"}
+{"id": "alberto-santos-dumont", "name": "Alberto Santos-Dumont", "wiki": "Alberto Santos-Dumont", "born": 1873, "died": 1932, "region": "Latin America", "role": "Brazilian airship and aeroplane pioneer"}
+{"id": "yuri-gagarin", "name": "Yuri Gagarin", "wiki": "Yuri Gagarin", "born": 1934, "died": 1968, "region": "Europe", "role": "Soviet cosmonaut, first human in space"}
+{"id": "john-glenn", "name": "John Glenn", "wiki": "John Glenn", "born": 1921, "died": 2016, "region": "North America", "role": "American astronaut and senator"}
+{"id": "alan-shepard", "name": "Alan Shepard", "wiki": "Alan Shepard", "born": 1923, "died": 1998, "region": "North America", "role": "American astronaut"}
+{"id": "sally-ride", "name": "Sally Ride", "wiki": "Sally Ride", "born": 1951, "died": 2012, "region": "North America", "role": "American astronaut and physicist"}
+{"id": "ernest-shackleton", "name": "Ernest Shackleton", "wiki": "Ernest Shackleton", "born": 1874, "died": 1922, "region": "Europe", "role": "Anglo-Irish Antarctic explorer"}
+{"id": "robert-falcon-scott", "name": "Robert Falcon Scott", "wiki": "Robert Falcon Scott", "born": 1868, "died": 1912, "region": "Europe", "role": "British Antarctic explorer"}
+{"id": "roald-amundsen", "name": "Roald Amundsen", "wiki": "Roald Amundsen", "born": 1872, "died": 1928, "region": "Europe", "role": "Norwegian polar explorer"}
+{"id": "fridtjof-nansen", "name": "Fridtjof Nansen", "wiki": "Fridtjof Nansen", "born": 1861, "died": 1930, "region": "Europe", "role": "Norwegian explorer and diplomat"}
+{"id": "robert-peary", "name": "Robert Peary", "wiki": "Robert Peary", "born": 1856, "died": 1920, "region": "North America", "role": "American Arctic explorer"}
+{"id": "matthew-henson", "name": "Matthew Henson", "wiki": "Matthew Henson", "born": 1866, "died": 1955, "region": "North America", "role": "American Arctic explorer"}
+{"id": "edmund-hillary", "name": "Edmund Hillary", "wiki": "Edmund Hillary", "born": 1919, "died": 2008, "region": "Oceania", "role": "New Zealand mountaineer"}
+{"id": "tenzing-norgay", "name": "Tenzing Norgay", "wiki": "Tenzing Norgay", "born": 1914, "died": 1986, "region": "South Asia", "role": "Sherpa mountaineer"}
+{"id": "thor-heyerdahl", "name": "Thor Heyerdahl", "wiki": "Thor Heyerdahl", "born": 1914, "died": 2002, "region": "Europe", "role": "Norwegian explorer and ethnographer"}
+{"id": "henry-ford", "name": "Henry Ford", "wiki": "Henry Ford", "born": 1863, "died": 1947, "region": "North America", "role": "American car manufacturer"}
+{"id": "andrew-carnegie", "name": "Andrew Carnegie", "wiki": "Andrew Carnegie", "born": 1835, "died": 1919, "region": "North America", "role": "Scottish-American steelmaker and philanthropist"}
+{"id": "j-p-morgan", "name": "J. P. Morgan", "wiki": "J. P. Morgan", "born": 1837, "died": 1913, "region": "North America", "role": "American banker"}
+{"id": "cornelius-vanderbilt", "name": "Cornelius Vanderbilt", "wiki": "Cornelius Vanderbilt", "born": 1794, "died": 1877, "region": "North America", "role": "American shipping and railway magnate"}
+{"id": "william-randolph-hearst", "name": "William Randolph Hearst", "wiki": "William Randolph Hearst", "born": 1863, "died": 1951, "region": "North America", "role": "American newspaper publisher"}
+{"id": "nellie-bly", "name": "Nellie Bly", "wiki": "Nellie Bly", "born": 1864, "died": 1922, "region": "North America", "role": "American journalist"}
+{"id": "horace-greeley", "name": "Horace Greeley", "wiki": "Horace Greeley", "born": 1811, "died": 1872, "region": "North America", "role": "American newspaper editor"}
+{"id": "walter-cronkite", "name": "Walter Cronkite", "wiki": "Walter Cronkite", "born": 1916, "died": 2009, "region": "North America", "role": "American news broadcaster"}
+{"id": "george-eastman", "name": "George Eastman", "wiki": "George Eastman", "born": 1854, "died": 1932, "region": "North America", "role": "American founder of Kodak"}
+{"id": "ferdinand-porsche", "name": "Ferdinand Porsche", "wiki": "Ferdinand Porsche", "born": 1875, "died": 1951, "region": "Europe", "role": "Austrian-German car engineer"}
+{"id": "aristotle-onassis", "name": "Aristotle Onassis", "wiki": "Aristotle Onassis", "born": 1906, "died": 1975, "region": "Europe", "role": "Greek shipping magnate"}
+{"id": "ted-turner", "name": "Ted Turner", "wiki": "Ted Turner", "born": 1938, "died": 2026, "region": "North America", "role": "American broadcaster, founder of CNN"}
+{"id": "babe-ruth", "name": "Babe Ruth", "wiki": "Babe Ruth", "born": 1895, "died": 1948, "region": "North America", "role": "American baseball player"}
+{"id": "lou-gehrig", "name": "Lou Gehrig", "wiki": "Lou Gehrig", "born": 1903, "died": 1941, "region": "North America", "role": "American baseball player"}
+{"id": "jackie-robinson", "name": "Jackie Robinson", "wiki": "Jackie Robinson", "born": 1919, "died": 1972, "region": "North America", "role": "American baseball player"}
+{"id": "jesse-owens", "name": "Jesse Owens", "wiki": "Jesse Owens", "born": 1913, "died": 1980, "region": "North America", "role": "American sprinter and long jumper"}
+{"id": "joe-louis", "name": "Joe Louis", "wiki": "Joe Louis", "born": 1914, "died": 1981, "region": "North America", "role": "American boxer"}
+{"id": "max-schmeling", "name": "Max Schmeling", "wiki": "Max Schmeling", "born": 1905, "died": 2005, "region": "Europe", "role": "German boxer"}
+{"id": "sugar-ray-robinson", "name": "Sugar Ray Robinson", "wiki": "Sugar Ray Robinson", "born": 1921, "died": 1989, "region": "North America", "role": "American boxer"}
+{"id": "jack-dempsey", "name": "Jack Dempsey", "wiki": "Jack Dempsey", "born": 1895, "died": 1983, "region": "North America", "role": "American boxer"}
+{"id": "babe-didrikson-zaharias", "name": "Babe Didrikson Zaharias", "wiki": "Babe Didrikson Zaharias", "born": 1911, "died": 1956, "region": "North America", "role": "American athlete and golfer"}
+{"id": "wilma-rudolph", "name": "Wilma Rudolph", "wiki": "Wilma Rudolph", "born": 1940, "died": 1994, "region": "North America", "role": "American sprinter"}
+{"id": "roger-bannister", "name": "Roger Bannister", "wiki": "Roger Bannister", "born": 1929, "died": 2018, "region": "Europe", "role": "English runner and neurologist"}
+{"id": "don-bradman", "name": "Don Bradman", "wiki": "Don Bradman", "born": 1908, "died": 2001, "region": "Oceania", "role": "Australian cricketer"}
+{"id": "w-g-grace", "name": "W. G. Grace", "wiki": "W. G. Grace", "born": 1848, "died": 1915, "region": "Europe", "role": "English cricketer"}
+{"id": "garfield-sobers", "name": "Garfield Sobers", "wiki": "Garfield Sobers", "born": 1936, "died": 2026, "region": "Latin America", "role": "Barbadian cricketer"}
+{"id": "j-edgar-hoover", "name": "J. Edgar Hoover", "wiki": "J. Edgar Hoover", "born": 1895, "died": 1972, "region": "North America", "role": "American director of the FBI"}
+{"id": "john-muir", "name": "John Muir", "wiki": "John Muir", "born": 1838, "died": 1914, "region": "North America", "role": "Scottish-American naturalist and conservationist"}
+{"id": "theodore-roosevelt-jr", "name": "Theodore Roosevelt Jr.", "wiki": "Theodore Roosevelt Jr.", "born": 1887, "died": 1944, "region": "North America", "role": "American soldier and politician"}
+{"id": "betty-friedan", "name": "Betty Friedan", "wiki": "Betty Friedan", "born": 1921, "died": 2006, "region": "North America", "role": "American feminist writer"}
+{"id": "shirley-chisholm", "name": "Shirley Chisholm", "wiki": "Shirley Chisholm", "born": 1924, "died": 2005, "region": "North America", "role": "American congresswoman"}
+{"id": "john-lewis", "name": "John Lewis", "wiki": "John Lewis", "born": 1940, "died": 2020, "region": "North America", "role": "American civil rights leader and congressman"}
+{"id": "jesse-jackson", "name": "Jesse Jackson", "wiki": "Jesse Jackson", "born": 1941, "died": 2026, "region": "North America", "role": "American civil rights leader and minister"}
+{"id": "coretta-scott-king", "name": "Coretta Scott King", "wiki": "Coretta Scott King", "born": 1927, "died": 2006, "region": "North America", "role": "American civil rights leader"}
+{"id": "ralph-abernathy", "name": "Ralph Abernathy", "wiki": "Ralph Abernathy", "born": 1926, "died": 1990, "region": "North America", "role": "American civil rights leader and minister"}
+{"id": "julia-child", "name": "Julia Child", "wiki": "Julia Child", "born": 1912, "died": 2004, "region": "North America", "role": "American cook and television presenter"}
+{"id": "fred-rogers", "name": "Fred Rogers", "wiki": "Fred Rogers", "born": 1928, "died": 2003, "region": "North America", "role": "American children's television host"}
+{"id": "benjamin-spock", "name": "Benjamin Spock", "wiki": "Benjamin Spock", "born": 1903, "died": 1998, "region": "North America", "role": "American paediatrician and writer"}
+{"id": "dian-fossey", "name": "Dian Fossey", "wiki": "Dian Fossey", "born": 1932, "died": 1985, "region": "North America", "role": "American primatologist"}
+{"id": "louis-leakey", "name": "Louis Leakey", "wiki": "Louis Leakey", "born": 1903, "died": 1972, "region": "Sub-Saharan Africa", "role": "Kenyan-British palaeoanthropologist"}
+{"id": "mary-leakey", "name": "Mary Leakey", "wiki": "Mary Leakey", "born": 1913, "died": 1996, "region": "Sub-Saharan Africa", "role": "British palaeoanthropologist"}
