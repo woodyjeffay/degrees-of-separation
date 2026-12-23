@@ -1,0 +1,65 @@
+{"id":"alfred-hitchcock","name":"Alfred Hitchcock","wiki":"Alfred Hitchcock","born":1899,"died":1980,"region":"Europe","role":"Film director"}
+{"id":"orson-welles","name":"Orson Welles","wiki":"Orson Welles","born":1915,"died":1985,"region":"North America","role":"Film director and actor"}
+{"id":"billy-wilder","name":"Billy Wilder","wiki":"Billy Wilder","born":1906,"died":2002,"region":"North America","role":"Film director and screenwriter"}
+{"id":"john-ford","name":"John Ford","wiki":"John Ford","born":1894,"died":1973,"region":"North America","role":"Film director"}
+{"id":"howard-hawks","name":"Howard Hawks","wiki":"Howard Hawks","born":1896,"died":1977,"region":"North America","role":"Film director"}
+{"id":"john-huston","name":"John Huston","wiki":"John Huston","born":1906,"died":1987,"region":"North America","role":"Film director"}
+{"id":"elia-kazan","name":"Elia Kazan","wiki":"Elia Kazan","born":1909,"died":2003,"region":"North America","role":"Stage and film director"}
+{"id":"stanley-kubrick","name":"Stanley Kubrick","wiki":"Stanley Kubrick","born":1928,"died":1999,"region":"North America","role":"Film director"}
+{"id":"david-lean","name":"David Lean","wiki":"David Lean","born":1908,"died":1991,"region":"Europe","role":"Film director"}
+{"id":"cecil-b-demille","name":"Cecil B. DeMille","wiki":"Cecil B. DeMille","born":1881,"died":1959,"region":"North America","role":"Film director and producer"}
+{"id":"mary-pickford","name":"Mary Pickford","wiki":"Mary Pickford","born":1892,"died":1979,"region":"North America","role":"Silent film star and producer"}
+{"id":"douglas-fairbanks","name":"Douglas Fairbanks","wiki":"Douglas Fairbanks","born":1883,"died":1939,"region":"North America","role":"Silent film star"}
+{"id":"buster-keaton","name":"Buster Keaton","wiki":"Buster Keaton","born":1895,"died":1966,"region":"North America","role":"Silent film comedian"}
+{"id":"greta-garbo","name":"Greta Garbo","wiki":"Greta Garbo","born":1905,"died":1990,"region":"Europe","role":"Film actress"}
+{"id":"marlene-dietrich","name":"Marlene Dietrich","wiki":"Marlene Dietrich","born":1901,"died":1992,"region":"Europe","role":"Film actress and singer"}
+{"id":"fritz-lang","name":"Fritz Lang","wiki":"Fritz Lang","born":1890,"died":1976,"region":"Europe","role":"Film director"}
+{"id":"ernst-lubitsch","name":"Ernst Lubitsch","wiki":"Ernst Lubitsch","born":1892,"died":1947,"region":"Europe","role":"Film director"}
+{"id":"leni-riefenstahl","name":"Leni Riefenstahl","wiki":"Leni Riefenstahl","born":1902,"died":2003,"region":"Europe","role":"German film director"}
+{"id":"sergei-eisenstein","name":"Sergei Eisenstein","wiki":"Sergei Eisenstein","born":1898,"died":1948,"region":"Europe","role":"Soviet film director"}
+{"id":"andrei-tarkovsky","name":"Andrei Tarkovsky","wiki":"Andrei Tarkovsky","born":1932,"died":1986,"region":"Europe","role":"Soviet film director"}
+{"id":"toshiro-mifune","name":"Toshiro Mifune","wiki":"Toshiro Mifune","born":1920,"died":1997,"region":"East Asia","role":"Film actor"}
+{"id":"luis-bunuel","name":"Luis Buñuel","wiki":"Luis Buñuel","born":1900,"died":1983,"region":"Europe","role":"Film director"}
+{"id":"francois-truffaut","name":"François Truffaut","wiki":"François Truffaut","born":1932,"died":1984,"region":"Europe","role":"Film director and critic"}
+{"id":"jean-luc-godard","name":"Jean-Luc Godard","wiki":"Jean-Luc Godard","born":1930,"died":2022,"region":"Europe","role":"Film director"}
+{"id":"agnes-varda","name":"Agnès Varda","wiki":"Agnès Varda","born":1928,"died":2019,"region":"Europe","role":"Film director"}
+{"id":"brigitte-bardot","name":"Brigitte Bardot","wiki":"Brigitte Bardot","born":1934,"died":2025,"region":"Europe","role":"Film actress"}
+{"id":"humphrey-bogart","name":"Humphrey Bogart","wiki":"Humphrey Bogart","born":1899,"died":1957,"region":"North America","role":"Film actor"}
+{"id":"lauren-bacall","name":"Lauren Bacall","wiki":"Lauren Bacall","born":1924,"died":2014,"region":"North America","role":"Film actress"}
+{"id":"katharine-hepburn","name":"Katharine Hepburn","wiki":"Katharine Hepburn","born":1907,"died":2003,"region":"North America","role":"Stage and film actress"}
+{"id":"spencer-tracy","name":"Spencer Tracy","wiki":"Spencer Tracy","born":1900,"died":1967,"region":"North America","role":"Film actor"}
+{"id":"cary-grant","name":"Cary Grant","wiki":"Cary Grant","born":1904,"died":1986,"region":"North America","role":"Film actor"}
+{"id":"james-stewart","name":"James Stewart","wiki":"James Stewart","born":1908,"died":1997,"region":"North America","role":"Film actor"}
+{"id":"audrey-hepburn","name":"Audrey Hepburn","wiki":"Audrey Hepburn","born":1929,"died":1993,"region":"Europe","role":"Film actress"}
+{"id":"elizabeth-taylor","name":"Elizabeth Taylor","wiki":"Elizabeth Taylor","born":1932,"died":2011,"region":"North America","role":"Film actress"}
+{"id":"vivien-leigh","name":"Vivien Leigh","wiki":"Vivien Leigh","born":1913,"died":1967,"region":"Europe","role":"Stage and film actress"}
+{"id":"laurence-olivier","name":"Laurence Olivier","wiki":"Laurence Olivier","born":1907,"died":1989,"region":"Europe","role":"Stage and film actor"}
+{"id":"john-gielgud","name":"John Gielgud","wiki":"John Gielgud","born":1904,"died":2000,"region":"Europe","role":"Stage actor"}
+{"id":"sean-connery","name":"Sean Connery","wiki":"Sean Connery","born":1930,"died":2020,"region":"Europe","role":"Film actor"}
+{"id":"michael-caine","name":"Michael Caine","wiki":"Michael Caine","born":1933,"died":2026,"region":"Europe","role":"Film actor"}
+{"id":"bette-davis","name":"Bette Davis","wiki":"Bette Davis","born":1908,"died":1989,"region":"North America","role":"Film actress"}
+{"id":"joan-crawford","name":"Joan Crawford","wiki":"Joan Crawford","born":1906,"died":1977,"region":"North America","role":"Film actress"}
+{"id":"judy-garland","name":"Judy Garland","wiki":"Judy Garland","born":1922,"died":1969,"region":"North America","role":"Singer and film actress"}
+{"id":"gene-kelly","name":"Gene Kelly","wiki":"Gene Kelly","born":1912,"died":1996,"region":"North America","role":"Dancer and film actor"}
+{"id":"clark-gable","name":"Clark Gable","wiki":"Clark Gable","born":1901,"died":1960,"region":"North America","role":"Film actor"}
+{"id":"john-wayne","name":"John Wayne","wiki":"John Wayne","born":1907,"died":1979,"region":"North America","role":"Film actor"}
+{"id":"sidney-poitier","name":"Sidney Poitier","wiki":"Sidney Poitier","born":1927,"died":2022,"region":"North America","role":"Film actor"}
+{"id":"walt-disney","name":"Walt Disney","wiki":"Walt Disney","born":1901,"died":1966,"region":"North America","role":"Animator and film producer"}
+{"id":"jim-henson","name":"Jim Henson","wiki":"Jim Henson","born":1936,"died":1990,"region":"North America","role":"Puppeteer, creator of the Muppets"}
+{"id":"groucho-marx","name":"Groucho Marx","wiki":"Groucho Marx","born":1890,"died":1977,"region":"North America","role":"Comedian"}
+{"id":"lucille-ball","name":"Lucille Ball","wiki":"Lucille Ball","born":1911,"died":1989,"region":"North America","role":"Television comedian and producer"}
+{"id":"bob-hope","name":"Bob Hope","wiki":"Bob Hope","born":1903,"died":2003,"region":"North America","role":"Comedian"}
+{"id":"louis-b-mayer","name":"Louis B. Mayer","wiki":"Louis B. Mayer","born":1884,"died":1957,"region":"North America","role":"Film studio head"}
+{"id":"samuel-goldwyn","name":"Samuel Goldwyn","wiki":"Samuel Goldwyn","born":1879,"died":1974,"region":"North America","role":"Film producer"}
+{"id":"martha-graham","name":"Martha Graham","wiki":"Martha Graham","born":1894,"died":1991,"region":"North America","role":"Dancer and choreographer"}
+{"id":"mikhail-baryshnikov","name":"Mikhail Baryshnikov","wiki":"Mikhail Baryshnikov","born":1948,"living":true,"region":"Europe","role":"Ballet dancer"}
+{"id":"vaslav-nijinsky","name":"Vaslav Nijinsky","wiki":"Vaslav Nijinsky","born":1889,"died":1950,"region":"Europe","role":"Ballet dancer and choreographer"}
+{"id":"sergei-diaghilev","name":"Sergei Diaghilev","wiki":"Sergei Diaghilev","born":1872,"died":1929,"region":"Europe","role":"Founder of the Ballets Russes"}
+{"id":"anna-pavlova","name":"Anna Pavlova","wiki":"Anna Pavlova","born":1881,"died":1931,"region":"Europe","role":"Ballet dancer"}
+{"id":"isadora-duncan","name":"Isadora Duncan","wiki":"Isadora Duncan","born":1877,"died":1927,"region":"North America","role":"Dancer"}
+{"id":"harry-houdini","name":"Harry Houdini","wiki":"Harry Houdini","born":1874,"died":1926,"region":"North America","role":"Escape artist and magician"}
+{"id":"d-w-griffith","name":"D. W. Griffith","wiki":"D. W. Griffith","born":1875,"died":1948,"region":"North America","role":"Silent film director"}
+{"id":"alec-guinness","name":"Alec Guinness","wiki":"Alec Guinness","born":1914,"died":2000,"region":"Europe","role":"Stage and film actor"}
+{"id":"rudolf-nureyev","name":"Rudolf Nureyev","wiki":"Rudolf Nureyev","born":1938,"died":1993,"region":"Europe","role":"Ballet dancer"}
+{"id":"margot-fonteyn","name":"Margot Fonteyn","wiki":"Margot Fonteyn","born":1919,"died":1991,"region":"Europe","role":"Ballet dancer"}
+{"id":"bruce-lee","name":"Bruce Lee","wiki":"Bruce Lee","born":1940,"died":1973,"region":"East Asia","role":"Martial artist and film actor"}

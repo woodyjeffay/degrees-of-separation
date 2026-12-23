@@ -1,0 +1,40 @@
+{"a": "samuel-goldwyn", "b": "richard-nixon", "verdict": "keep"}
+{"a": "john-ford", "b": "richard-nixon", "verdict": "keep"}
+{"a": "walt-disney", "b": "richard-nixon", "verdict": "keep"}
+{"a": "walt-disney", "b": "nehru", "verdict": "keep"}
+{"a": "lucille-ball", "b": "ronald-reagan", "verdict": "keep"}
+{"a": "james-stewart", "b": "ronald-reagan", "verdict": "keep"}
+{"a": "elia-kazan", "b": "ronald-reagan", "verdict": "change", "kind": "terms", "set": {"explain": "Reagan spoke to Kazan directly at a White House reception for him and the other Kennedy Center honourees.", "terms": ["Elia Kazan left Turkey for America", "Well, Elia, you succeeded"]}, "why": "Same page, but the passage where Reagan addresses Kazan by name shows him in the room; the stored terms were only a closing list."}
+{"a": "gene-kelly", "b": "ronald-reagan", "verdict": "change", "kind": "source", "set": {"source": "b1ra-kelly", "locator": "Contact sheet C11709, 5 December 1982", "explain": "Reagan greeted Kelly in the White House receiving line for that year's Kennedy Center honourees.", "terms": ["Gene Kelly", "shaking hands", "receiving line"]}, "why": "A speech in praise does not itself show contact. The White House photo log for the same reception has the two in the receiving line, shaking hands."}
+{"a": "bette-davis", "b": "ronald-reagan", "verdict": "keep"}
+{"a": "mikhail-baryshnikov", "b": "ronald-reagan", "verdict": "keep"}
+{"a": "cary-grant", "b": "ronald-reagan", "verdict": "change", "kind": "source", "set": {"grade": "documented", "source": "b1ra-diary81", "locator": "Entry for 4 December 1981", "explain": "Reagan gave Grant and other old Hollywood friends dinner at the White House, then took them on a tour of it.", "terms": ["the Stewarts, Grants, Fairbanks", "After dinner gave them a W.H. tour"]}, "why": "Reagan's own diary describes the dinner, so the 'not in all frames' doubt falls away."}
+{"a": "audrey-hepburn", "b": "ronald-reagan", "verdict": "change", "kind": "source", "set": {"grade": "documented", "source": "b1ra-dinner81", "locator": "Contact sheet C05411 (03), 4 December 1981", "explain": "Hepburn was a guest at a small private dinner, where the White House photographer caught her walking and talking with the Reagans and their friends.", "terms": ["Audrey Hepburn, Robert Wolders", "walking, talking", "Private Dinner Party"]}, "why": "The next strip of the same roll lists Reagan and Hepburn, keywords 'walking, talking', without the 'not in all frames' caveat. Reagan's diary confirms the dinner, for about 12."}
+{"a": "bob-hope", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "greta-garbo", "b": "john-f-kennedy", "verdict": "change", "kind": "source", "set": {"grade": "documented", "source": "b1ra-garbo", "locator": "Garbo's thank-you letter; dinner of 13 November 1963", "explain": "Garbo came to a private White House dinner with the Kennedys, and the president gave her a decorated whale's tooth from his collection.", "terms": ["private White House dinner with the President and Mrs. Kennedy", "President Kennedy gave her from his scrimshaw collection"]}, "why": "American Heritage gives no date. The JFK Library's own exhibit page gives the date, the dinner and the gift."}
+{"a": "judy-garland", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "judy-garland", "b": "carol-burnett", "verdict": "keep"}
+{"a": "marlene-dietrich", "b": "hemingway", "verdict": "change", "kind": "date", "set": {"locator": "Report of 10 April 2007; a 2020 study in The Hemingway Review argues for 1938", "explain": "The two met on an ocean liner and became lasting friends. Dietrich's story puts it in 1934, but later research points to a crossing in 1938."}, "why": "Dietrich dated it to 1934 on the Ile de France; K. Warczak, Hemingway Review 40.1 (2020), argues for the Normandie in 1938. The range stays, and the reader is now told why."}
+{"a": "lauren-bacall", "b": "harry-truman", "verdict": "keep"}
+{"a": "elizabeth-taylor", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "sean-connery", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "michael-caine", "b": "elizabeth-ii", "verdict": "keep"}
+{"a": "sidney-poitier", "b": "barack-obama", "verdict": "keep"}
+{"a": "alfred-hitchcock", "b": "francois-truffaut", "verdict": "keep"}
+{"a": "martha-graham", "b": "helen-keller", "verdict": "change", "kind": "overstated", "set": {"explain": "Keller visited Graham's dance studio, where Graham positioned her hands while two dancers looked on."}, "why": "The caption does not give a purpose. The nearby story of Keller feeling a dancer jump is undated on the page and may be another visit."}
+{"a": "brigitte-bardot", "b": "pablo-picasso", "verdict": "keep"}
+{"a": "jean-luc-godard", "b": "fritz-lang", "verdict": "change", "kind": "overstated", "set": {"explain": "Godard filmed Lang on the Capri shoot of Contempt, while a documentary maker filmed them both."}, "why": "The page does not say Lang played a film director."}
+{"a": "jean-luc-godard", "b": "woody-allen", "verdict": "keep"}
+{"a": "agnes-varda", "b": "angelina-jolie", "verdict": "change", "kind": "overstated", "set": {"explain": "Jolie helped introduce Varda for her honorary Oscar, and the two danced together.", "terms": ["introduced by four talented women, including Jolie", "danced onstage after accepting her Oscar"]}, "why": "The report has them dancing together, but not at the moment the award was handed over."}
+{"a": "elia-kazan", "b": "martin-scorsese", "verdict": "keep"}
+{"a": "elia-kazan", "b": "robert-de-niro", "verdict": "keep"}
+{"a": "stanley-kubrick", "b": "steven-spielberg", "verdict": "change", "kind": "date", "set": {"end": 1979, "place": "Elstree Studios, England", "source": "b1ra-kubrick", "locator": "Spielberg's account of the first meeting", "explain": "Spielberg asked to meet Kubrick, and found him on the set of The Shining while looking over sound stages for Raiders of the Lost Ark.", "terms": ["I first met Stanley Kubrick on the set", "first encountered Stanley in 1979"]}, "why": "A 1979-1999 range covered the friendship, not a meeting. Spielberg's own words give the year and place."}
+{"a": "jim-henson", "b": "david-bowie", "verdict": "change", "kind": "date", "set": {"end": 1983, "explain": "Henson met Bowie on his 1983 American tour and showed him the idea and artwork for Labyrinth."}, "why": "The passage covers the 1983 meeting only; filming came later and elsewhere."}
+{"a": "leni-riefenstahl", "b": "hitler", "verdict": "keep"}
+{"a": "sergei-eisenstein", "b": "stalin", "verdict": "keep"}
+{"a": "andrei-tarkovsky", "b": "akira-kurosawa", "verdict": "change", "kind": "date", "set": {"start": 1971, "end": 1971, "circa": false, "locator": "Kurosawa's recollection of his first Soviet visit, summer 1971"}, "why": "Kurosawa gives no year, but says it was his first Soviet visit. Russia Beyond (rbth.com/arts/332867-akira-kurosawa-russia) dates that to the Moscow film festival of summer 1971."}
+{"a": "joan-crawford", "b": "elizabeth-ii", "verdict": "change", "kind": "place", "set": {"place": "Leicester Square, London", "explain": "Crawford was one of the film stars gathered to receive the Queen at the Royal Film Performance."}, "why": "The page names neither the theatre nor a line-up. No usable page shows the two shaking hands, so it stays near-certain."}
+{"a": "douglas-fairbanks", "b": "franklin-roosevelt", "verdict": "keep"}
+{"a": "harry-houdini", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "harry-houdini", "b": "sarah-bernhardt", "verdict": "keep"}
+{"a": "buster-keaton", "b": "charlie-chaplin", "verdict": "keep"}
