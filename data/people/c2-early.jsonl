@@ -1,0 +1,44 @@
+{"id":"francis-drake","name":"Francis Drake","wiki":"Francis Drake","born":1540,"died":1596,"bornCirca":true,"region":"Europe","role":"English sea captain"}
+{"id":"edmund-spenser","name":"Edmund Spenser","wiki":"Edmund Spenser","born":1552,"died":1599,"bornCirca":true,"region":"Europe","role":"English poet"}
+{"id":"thomas-cromwell","name":"Thomas Cromwell","wiki":"Thomas Cromwell","born":1485,"died":1540,"bornCirca":true,"region":"Europe","role":"Henry VIII's chief minister"}
+{"id":"hans-holbein","name":"Hans Holbein the Younger","wiki":"Hans Holbein the Younger","born":1497,"died":1543,"bornCirca":true,"region":"Europe","role":"German painter"}
+{"id":"huldrych-zwingli","name":"Huldrych Zwingli","wiki":"Huldrych Zwingli","born":1484,"died":1531,"region":"Europe","role":"Swiss church reformer"}
+{"id":"john-of-the-cross","name":"John of the Cross","wiki":"John of the Cross","born":1542,"died":1591,"region":"Europe","role":"Spanish friar and mystic poet"}
+{"id":"copernicus","name":"Nicolaus Copernicus","wiki":"Nicolaus Copernicus","born":1473,"died":1543,"region":"Europe","role":"Astronomer"}
+{"id":"rheticus","name":"Georg Joachim Rheticus","wiki":"Georg Joachim Rheticus","born":1514,"died":1574,"region":"Europe","role":"Mathematician and pupil of Copernicus"}
+{"id":"paracelsus","name":"Paracelsus","wiki":"Paracelsus","born":1493,"died":1541,"bornCirca":true,"region":"Europe","role":"Swiss physician"}
+{"id":"giordano-bruno","name":"Giordano Bruno","wiki":"Giordano Bruno","born":1548,"died":1600,"region":"Europe","role":"Italian philosopher"}
+{"id":"torquemada","name":"Tomás de Torquemada","wiki":"Tomás de Torquemada","born":1420,"died":1498,"region":"Europe","role":"Spanish grand inquisitor"}
+{"id":"alexander-vi","name":"Alexander VI","wiki":"Pope Alexander VI","born":1431,"died":1503,"region":"Europe","role":"Pope"}
+{"id":"leon-battista-alberti","name":"Leon Battista Alberti","wiki":"Leon Battista Alberti","born":1404,"died":1472,"region":"Europe","role":"Italian architect and writer"}
+{"id":"brunelleschi","name":"Filippo Brunelleschi","wiki":"Filippo Brunelleschi","born":1377,"died":1446,"region":"Europe","role":"Italian architect"}
+{"id":"donatello","name":"Donatello","wiki":"Donatello","born":1386,"died":1466,"bornCirca":true,"region":"Europe","role":"Italian sculptor"}
+{"id":"amerigo-vespucci","name":"Amerigo Vespucci","wiki":"Amerigo Vespucci","born":1451,"died":1512,"bornCirca":true,"region":"Europe","role":"Italian navigator"}
+{"id":"vasco-da-gama","name":"Vasco da Gama","wiki":"Vasco da Gama","born":1460,"died":1524,"bornCirca":true,"region":"Europe","role":"Portuguese navigator"}
+{"id":"afonso-de-albuquerque","name":"Afonso de Albuquerque","wiki":"Afonso de Albuquerque","born":1453,"died":1515,"bornCirca":true,"region":"Europe","role":"Portuguese governor of India"}
+{"id":"ferdinand-magellan","name":"Ferdinand Magellan","wiki":"Ferdinand Magellan","born":1480,"died":1521,"bornCirca":true,"region":"Europe","role":"Portuguese navigator"}
+{"id":"hernando-de-soto","name":"Hernando de Soto","wiki":"Hernando de Soto","born":1496,"died":1542,"bornCirca":true,"region":"Europe","role":"Spanish conquistador"}
+{"id":"maximilian-i-emperor","name":"Maximilian I","wiki":"Maximilian I, Holy Roman Emperor","born":1459,"died":1519,"region":"Europe","role":"Holy Roman emperor"}
+{"id":"selim-i","name":"Selim I","wiki":"Selim I","born":1470,"died":1520,"bornCirca":true,"region":"West Asia","role":"Ottoman sultan"}
+{"id":"ismail-i","name":"Ismail I","wiki":"Ismail I","born":1487,"died":1524,"region":"West Asia","role":"Founder of Safavid Iran"}
+{"id":"guru-gobind-singh","name":"Guru Gobind Singh","wiki":"Guru Gobind Singh","born":1666,"died":1708,"region":"South Asia","role":"Tenth Sikh Guru"}
+{"id":"bahadur-shah-i","name":"Bahadur Shah I","wiki":"Bahadur Shah I","born":1643,"died":1712,"region":"South Asia","role":"Mughal emperor"}
+{"id":"fu-an","name":"Fu An","wiki":"Fu An","born":1350,"died":1429,"bornCirca":true,"region":"East Asia","role":"Ming envoy to Samarkand"}
+{"id":"yongle-emperor","name":"Yongle Emperor","wiki":"Yongle Emperor","born":1360,"died":1424,"region":"East Asia","role":"Ming emperor of China"}
+{"id":"hongwu-emperor","name":"Hongwu Emperor","wiki":"Hongwu Emperor","born":1328,"died":1398,"region":"East Asia","role":"Founder of the Ming dynasty"}
+{"id":"zheng-he","name":"Zheng He","wiki":"Zheng He","born":1371,"died":1435,"bornCirca":true,"diedCirca":true,"region":"East Asia","role":"Chinese admiral"}
+{"id":"sen-no-rikyu","name":"Sen no Rikyū","wiki":"Sen no Rikyū","born":1522,"died":1591,"region":"East Asia","role":"Japanese tea master"}
+{"id":"robert-the-bruce","name":"Robert the Bruce","wiki":"Robert the Bruce","born":1274,"died":1329,"region":"Europe","role":"King of Scots"}
+{"id":"hildegard-of-bingen","name":"Hildegard of Bingen","wiki":"Hildegard of Bingen","born":1098,"died":1179,"bornCirca":true,"region":"Europe","role":"German abbess, writer and composer"}
+{"id":"robert-guiscard","name":"Robert Guiscard","wiki":"Robert Guiscard","born":1015,"died":1085,"bornCirca":true,"region":"Europe","role":"Norman duke in southern Italy"}
+{"id":"urban-ii","name":"Urban II","wiki":"Pope Urban II","born":1035,"died":1099,"bornCirca":true,"region":"Europe","role":"Pope"}
+{"id":"godfrey-of-bouillon","name":"Godfrey of Bouillon","wiki":"Godfrey of Bouillon","born":1060,"died":1100,"bornCirca":true,"region":"Europe","role":"Leader of the First Crusade"}
+{"id":"nasir-al-din-al-tusi","name":"Nasir al-Din al-Tusi","wiki":"Nasir al-Din al-Tusi","born":1201,"died":1274,"region":"West Asia","role":"Persian astronomer and philosopher"}
+{"id":"sadr-al-din-al-qunawi","name":"Sadr al-Din al-Qunawi","wiki":"Sadr al-Din al-Qunawi","born":1207,"died":1274,"bornCirca":true,"region":"West Asia","role":"Sufi teacher in Konya"}
+{"id":"rumi","name":"Rumi","wiki":"Rumi","born":1207,"died":1273,"region":"West Asia","role":"Persian poet and Sufi"}
+{"id":"ulugh-beg","name":"Ulugh Beg","wiki":"Ulugh Beg","born":1394,"died":1449,"region":"Central Asia","role":"Timurid ruler and astronomer"}
+{"id":"subutai","name":"Subutai","wiki":"Subutai","born":1175,"died":1248,"bornCirca":true,"region":"Central Asia","role":"Mongol general"}
+{"id":"ogedei-khan","name":"Ögedei Khan","wiki":"Ögedei Khan","born":1186,"died":1241,"bornCirca":true,"region":"Central Asia","role":"Second Mongol great khan"}
+{"id":"bruno-of-querfurt","name":"Bruno of Querfurt","wiki":"Bruno of Querfurt","born":970,"died":1009,"bornCirca":true,"region":"Europe","role":"Missionary bishop"}
+{"id":"vladimir-the-great","name":"Vladimir the Great","wiki":"Vladimir the Great","born":958,"died":1015,"bornCirca":true,"region":"Europe","role":"Grand prince of Kiev"}
+{"id":"alexander-nevsky","name":"Alexander Nevsky","wiki":"Alexander Nevsky","born":1221,"died":1263,"bornCirca":true,"region":"Europe","role":"Prince of Novgorod and Vladimir"}

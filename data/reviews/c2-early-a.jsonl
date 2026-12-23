@@ -1,0 +1,35 @@
+{"a": "francis-drake", "b": "elizabeth-i", "verdict": "keep"}
+{"a": "edmund-spenser", "b": "walter-raleigh", "verdict": "keep"}
+{"a": "thomas-cromwell", "b": "wolsey", "verdict": "keep"}
+{"a": "thomas-cromwell", "b": "henry-viii", "verdict": "keep"}
+{"a": "thomas-cromwell", "b": "thomas-more", "verdict": "change", "kind": "place", "set": {"place": "Lambeth", "locator": "Refusal of the oath, 13 April 1534", "explain": "More refused the oath of succession in front of Cromwell and three other commissioners at Lambeth.", "terms": ["he appeared by summons at Lambeth", "Cranmer, Audley, Cromwell, and Benson"]}, "why": "The passage on the four councillors names no place. The same article puts both men at Lambeth on 13 April 1534."}
+{"a": "thomas-cromwell", "b": "cranmer", "verdict": "change", "kind": "place", "set": {"place": "Lambeth", "locator": "Refusal of the oath, 13 April 1534", "explain": "Cromwell and Archbishop Cranmer sat together as commissioners at Lambeth when Thomas More refused the oath of succession.", "terms": ["he appeared by summons at Lambeth", "Cranmer, Audley, Cromwell, and Benson"]}, "why": "The passage on the four councillors names no place. The same article puts both men at Lambeth on 13 April 1534."}
+{"a": "hans-holbein", "b": "thomas-more", "verdict": "keep"}
+{"a": "hans-holbein", "b": "erasmus", "verdict": "keep"}
+{"a": "hans-holbein", "b": "thomas-cromwell", "verdict": "change", "kind": "date", "set": {"start": 1533, "end": 1534, "place": "England", "source": "c2ra-chamberlain-holbein", "locator": "Portraits of 1533-1536", "explain": "Holbein painted Cromwell's portrait in 1533 or early 1534, when Cromwell was Master of the Jewel House.", "terms": ["Holbein painted Thomas Cromwell", "Master of the Jewel House"]}, "why": "The DNB gives no date for the portrait and the range ran to Cromwell's death. Chamberlain dates it to 1533 or the first months of 1534."}
+{"a": "hans-holbein", "b": "henry-viii", "verdict": "keep"}
+{"a": "huldrych-zwingli", "b": "martin-luther", "verdict": "keep"}
+{"a": "huldrych-zwingli", "b": "melanchthon", "verdict": "keep"}
+{"a": "huldrych-zwingli", "b": "erasmus", "verdict": "keep"}
+{"a": "john-of-the-cross", "b": "teresa-avila", "verdict": "change", "kind": "overstated", "set": {"start": 1567, "end": 1567, "place": "Medina del Campo", "locator": "Chapter 3, section 16", "explain": "Teresa spoke with the young friar John, was greatly pleased with him, and persuaded him to wait and join her reform instead of the Carthusians.", "terms": ["who was John of the Cross", "I spoke to the friar, with whom I was greatly pleased"]}, "why": "Chapter 13 only says that an arrangement had been made. Chapter 3 describes the conversation itself."}
+{"a": "copernicus", "b": "rheticus", "verdict": "keep"}
+{"a": "rheticus", "b": "melanchthon", "verdict": "change", "kind": "overstated", "set": {"explain": "Melanchthon helped Rheticus win his teaching post at Wittenberg and two years later arranged his leave to travel."}, "why": "The page does not say that Melanchthon ran Wittenberg's teaching."}
+{"a": "paracelsus", "b": "erasmus", "verdict": "change", "kind": "source", "set": {"start": 1526, "end": 1527, "place": "Basel", "grade": "documented", "source": "c2ra-erasmus-paracelsus", "locator": "Letter to Theophrastus the hermit, undated, 1527", "explain": "Erasmus wrote to Paracelsus, who had just cured his friend Froben, and marvelled that he understood him so well after seeing him only once.", "terms": ["semel duntaxat uisum", "Frobenium ab inferis reuocasti"]}, "why": "Stillman shows only a shared house and letters. In his own letter Erasmus says that Paracelsus had seen him once."}
+{"a": "giordano-bruno", "b": "elizabeth-i", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "Bruno testified that the queen knew him and that he went constantly to court, but he describes no meeting, and some scholars have questioned his claims about his English circle."}
+{"a": "torquemada", "b": "isabella-castile", "verdict": "keep"}
+{"a": "alexander-vi", "b": "cesare-borgia", "verdict": "keep"}
+{"a": "alexander-vi", "b": "julius-ii", "verdict": "change", "kind": "source", "set": {"start": 1493, "end": 1493, "grade": "documented", "source": "c2ra-pastor-5", "locator": "Reconciliation of July 1493", "explain": "Cardinal Giuliano della Rovere, the later Julius II, came to Rome on 24 July 1493 to make peace with the pope, and dined with him.", "terms": ["On the 24th July, Cardinal della Rovere", "both dined with the Pope"]}, "why": "The conclave and the reconciliation were only inferred contact. Pastor describes the two dining together."}
+{"a": "brunelleschi", "b": "donatello", "verdict": "keep"}
+{"a": "brunelleschi", "b": "cosimo-medici", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "explain": "Brunelleschi carried on San Lorenzo for Cosimo and, Vasari says, made him a model for a palace that he judged too grand."}, "why": "The palace story and Cosimo's remark come from Vasari, a century later, and no meeting is described. The long working relationship makes contact hard to doubt."}
+{"a": "donatello", "b": "cosimo-medici", "verdict": "change", "kind": "source", "set": {"source": "c2ra-vespasiano", "locator": "Life of Cosimo de' Medici", "explain": "Cosimo was a good friend to Donatello, kept him in work at San Lorenzo, and gave him fine clothes that the sculptor would not wear.", "terms": ["good friend to Donatello", "Cosimo gave him a red mantle"]}, "why": "Vasari wrote about a century later. Vespasiano da Bisticci lived in Cosimo's Florence and describes the friendship."}
+{"a": "leon-battista-alberti", "b": "brunelleschi", "verdict": "keep"}
+{"a": "amerigo-vespucci", "b": "christopher-columbus", "verdict": "keep"}
+{"a": "vasco-da-gama", "b": "manuel-i-portugal", "verdict": "keep"}
+{"a": "afonso-de-albuquerque", "b": "manuel-i-portugal", "verdict": "keep"}
+{"a": "afonso-de-albuquerque", "b": "john-ii-portugal", "verdict": "keep"}
+{"a": "ferdinand-magellan", "b": "afonso-de-albuquerque", "verdict": "keep"}
+{"a": "ferdinand-magellan", "b": "manuel-i-portugal", "verdict": "keep"}
+{"a": "ferdinand-magellan", "b": "bartolome-casas", "verdict": "keep"}
+{"a": "ferdinand-magellan", "b": "charles-v", "verdict": "change", "kind": "source", "set": {"place": "Spain", "source": "c2-guillemard", "locator": "Chapter 4, with the court in 1518", "explain": "Magellan followed the young king's court through Spain in 1518 and was in constant touch with him about the voyage he was to lead.", "terms": ["Magellan and Faleiro had followed the court", "were enabled to escape the delays"]}, "why": "Britannica says only that he went to Valladolid to see the king. Guillemard describes continued dealings at court. No audience is described, so the grade stays."}
+{"a": "hernando-de-soto", "b": "atahualpa", "verdict": "keep"}
+{"a": "hernando-de-soto", "b": "francisco-pizarro", "verdict": "keep"}
