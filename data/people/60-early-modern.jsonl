@@ -1,0 +1,74 @@
+{"id":"wolsey","name":"Thomas Wolsey","wiki":"Thomas Wolsey","born":1470,"died":1530,"bornCirca":true,"region":"Europe","role":"Cardinal and chief minister of England"}
+{"id":"erasmus","name":"Erasmus","wiki":"Erasmus","born":1466,"died":1536,"bornCirca":true,"region":"Europe","role":"Dutch scholar"}
+{"id":"thomas-more","name":"Thomas More","wiki":"Thomas More","born":1478,"died":1535,"region":"Europe","role":"Lord chancellor of England and writer"}
+{"id":"francis-i-france","name":"Francis I of France","wiki":"Francis I of France","born":1494,"died":1547,"region":"Europe","role":"King of France"}
+{"id":"cranmer","name":"Thomas Cranmer","wiki":"Thomas Cranmer","born":1489,"died":1556,"region":"Europe","role":"Archbishop of Canterbury"}
+{"id":"edward-vi","name":"Edward VI","wiki":"Edward VI","born":1537,"died":1553,"region":"Europe","role":"King of England"}
+{"id":"mary-i-england","name":"Mary I of England","wiki":"Mary I of England","born":1516,"died":1558,"region":"Europe","role":"Queen of England"}
+{"id":"reginald-pole","name":"Reginald Pole","wiki":"Reginald Pole","born":1500,"died":1558,"region":"Europe","role":"Cardinal and archbishop of Canterbury"}
+{"id":"william-cecil","name":"William Cecil, Lord Burghley","wiki":"William Cecil, 1st Baron Burghley","born":1520,"died":1598,"region":"Europe","role":"Chief adviser to Elizabeth I"}
+{"id":"robert-cecil","name":"Robert Cecil, Earl of Salisbury","wiki":"Robert Cecil, 1st Earl of Salisbury","born":1563,"died":1612,"region":"Europe","role":"Secretary of state to Elizabeth I and James I"}
+{"id":"walter-raleigh","name":"Walter Raleigh","wiki":"Walter Raleigh","born":1552,"died":1618,"bornCirca":true,"region":"Europe","role":"Courtier and explorer"}
+{"id":"francis-bacon","name":"Francis Bacon","wiki":"Francis Bacon","born":1561,"died":1626,"region":"Europe","role":"Philosopher and lord chancellor of England"}
+{"id":"john-dee","name":"John Dee","wiki":"John Dee","born":1527,"died":1609,"region":"Europe","role":"Mathematician and astrologer"}
+{"id":"mary-queen-scots","name":"Mary, Queen of Scots","wiki":"Mary, Queen of Scots","born":1542,"died":1587,"region":"Europe","role":"Queen of Scotland"}
+{"id":"john-knox","name":"John Knox","wiki":"John Knox","born":1505,"died":1572,"bornCirca":true,"region":"Europe","role":"Scottish Protestant reformer"}
+{"id":"john-calvin","name":"John Calvin","wiki":"John Calvin","born":1509,"died":1564,"region":"Europe","role":"Protestant reformer in Geneva"}
+{"id":"henry-wotton","name":"Henry Wotton","wiki":"Henry Wotton","born":1568,"died":1639,"region":"Europe","role":"English diplomat and poet"}
+{"id":"john-milton","name":"John Milton","wiki":"John Milton","born":1608,"died":1674,"region":"Europe","role":"English poet"}
+{"id":"ben-jonson","name":"Ben Jonson","wiki":"Ben Jonson","born":1572,"died":1637,"bornCirca":true,"region":"Europe","role":"English playwright and poet"}
+{"id":"shakespeare","name":"William Shakespeare","wiki":"William Shakespeare","born":1564,"died":1616,"region":"Europe","role":"English playwright and poet"}
+{"id":"thomas-hobbes","name":"Thomas Hobbes","wiki":"Thomas Hobbes","born":1588,"died":1679,"region":"Europe","role":"English philosopher"}
+{"id":"oliver-cromwell","name":"Oliver Cromwell","wiki":"Oliver Cromwell","born":1599,"died":1658,"region":"Europe","role":"Lord protector of England"}
+{"id":"george-fox","name":"George Fox","wiki":"George Fox","born":1624,"died":1691,"region":"Europe","role":"Founder of the Quakers"}
+{"id":"william-penn","name":"William Penn","wiki":"William Penn","born":1644,"died":1718,"region":"Europe","role":"Quaker and founder of Pennsylvania"}
+{"id":"james-ii-england","name":"James II of England","wiki":"James II of England","born":1633,"died":1701,"region":"Europe","role":"King of England and Scotland"}
+{"id":"william-iii-england","name":"William III of England","wiki":"William III of England","born":1650,"died":1702,"region":"Europe","role":"King of England and Dutch stadtholder"}
+{"id":"queen-anne","name":"Anne, Queen of Great Britain","wiki":"Anne, Queen of Great Britain","born":1665,"died":1714,"region":"Europe","role":"Queen of Great Britain"}
+{"id":"samuel-pepys","name":"Samuel Pepys","wiki":"Samuel Pepys","born":1633,"died":1703,"region":"Europe","role":"Naval administrator and diarist"}
+{"id":"john-evelyn","name":"John Evelyn","wiki":"John Evelyn","born":1620,"died":1706,"region":"Europe","role":"English writer and diarist"}
+{"id":"christopher-wren","name":"Christopher Wren","wiki":"Christopher Wren","born":1632,"died":1723,"region":"Europe","role":"English architect"}
+{"id":"robert-boyle","name":"Robert Boyle","wiki":"Robert Boyle","born":1627,"died":1691,"region":"Europe","role":"Chemist and physicist"}
+{"id":"edmond-halley","name":"Edmond Halley","wiki":"Edmond Halley","born":1656,"died":1742,"region":"Europe","role":"English astronomer"}
+{"id":"george-i","name":"George I of Great Britain","wiki":"George I of Great Britain","born":1660,"died":1727,"region":"Europe","role":"King of Great Britain"}
+{"id":"caroline-ansbach","name":"Caroline of Ansbach","wiki":"Caroline of Ansbach","born":1683,"died":1737,"region":"Europe","role":"Queen of Great Britain"}
+{"id":"robert-walpole","name":"Robert Walpole","wiki":"Robert Walpole","born":1676,"died":1745,"region":"Europe","role":"First prime minister of Great Britain"}
+{"id":"handel","name":"George Frideric Handel","wiki":"George Frideric Handel","born":1685,"died":1759,"region":"Europe","role":"Composer"}
+{"id":"leonardo-da-vinci","name":"Leonardo da Vinci","wiki":"Leonardo da Vinci","born":1452,"died":1519,"region":"Europe","role":"Italian painter and engineer"}
+{"id":"cesare-borgia","name":"Cesare Borgia","wiki":"Cesare Borgia","born":1475,"died":1507,"bornCirca":true,"region":"Europe","role":"Italian commander and duke"}
+{"id":"machiavelli","name":"Niccolò Machiavelli","wiki":"Niccolò Machiavelli","born":1469,"died":1527,"region":"Europe","role":"Florentine diplomat and writer"}
+{"id":"michelangelo","name":"Michelangelo","wiki":"Michelangelo","born":1475,"died":1564,"region":"Europe","role":"Italian sculptor and painter"}
+{"id":"julius-ii","name":"Julius II","wiki":"Pope Julius II","born":1443,"died":1513,"region":"Europe","role":"Pope"}
+{"id":"paul-iii","name":"Paul III","wiki":"Pope Paul III","born":1468,"died":1549,"region":"Europe","role":"Pope"}
+{"id":"vasari","name":"Giorgio Vasari","wiki":"Giorgio Vasari","born":1511,"died":1574,"region":"Europe","role":"Italian painter and biographer of artists"}
+{"id":"titian","name":"Titian","wiki":"Titian","born":1488,"died":1576,"bornCirca":true,"region":"Europe","role":"Venetian painter"}
+{"id":"cellini","name":"Benvenuto Cellini","wiki":"Benvenuto Cellini","born":1500,"died":1571,"region":"Europe","role":"Italian goldsmith and sculptor"}
+{"id":"durer","name":"Albrecht Dürer","wiki":"Albrecht Dürer","born":1471,"died":1528,"region":"Europe","role":"German painter and printmaker"}
+{"id":"martin-luther","name":"Martin Luther","wiki":"Martin Luther","born":1483,"died":1546,"region":"Europe","role":"German Protestant reformer"}
+{"id":"melanchthon","name":"Philip Melanchthon","wiki":"Philip Melanchthon","born":1497,"died":1560,"region":"Europe","role":"German reformer and teacher"}
+{"id":"cranach","name":"Lucas Cranach the Elder","wiki":"Lucas Cranach the Elder","born":1472,"died":1553,"bornCirca":true,"region":"Europe","role":"German painter"}
+{"id":"ignatius-loyola","name":"Ignatius of Loyola","wiki":"Ignatius of Loyola","born":1491,"died":1556,"bornCirca":true,"region":"Europe","role":"Founder of the Jesuits"}
+{"id":"francis-xavier","name":"Francis Xavier","wiki":"Francis Xavier","born":1506,"died":1552,"region":"Europe","role":"Jesuit missionary to Asia"}
+{"id":"francis-borgia","name":"Francis Borgia","wiki":"Francis Borgia, 4th Duke of Gandía","born":1510,"died":1572,"region":"Europe","role":"Spanish duke and Jesuit leader"}
+{"id":"teresa-avila","name":"Teresa of Ávila","wiki":"Teresa of Ávila","born":1515,"died":1582,"region":"Europe","role":"Spanish nun and mystic"}
+{"id":"catherine-medici","name":"Catherine de’ Medici","wiki":"Catherine de' Medici","born":1519,"died":1589,"region":"Europe","role":"Queen and regent of France"}
+{"id":"henry-iv-france","name":"Henry IV of France","wiki":"Henry IV of France","born":1553,"died":1610,"region":"Europe","role":"King of France"}
+{"id":"montaigne","name":"Michel de Montaigne","wiki":"Michel de Montaigne","born":1533,"died":1592,"region":"Europe","role":"French essayist"}
+{"id":"rudolf-ii","name":"Rudolf II","wiki":"Rudolf II, Holy Roman Emperor","born":1552,"died":1612,"region":"Europe","role":"Holy Roman emperor"}
+{"id":"tycho-brahe","name":"Tycho Brahe","wiki":"Tycho Brahe","born":1546,"died":1601,"region":"Europe","role":"Danish astronomer"}
+{"id":"kepler","name":"Johannes Kepler","wiki":"Johannes Kepler","born":1571,"died":1630,"region":"Europe","role":"German astronomer"}
+{"id":"galileo","name":"Galileo Galilei","wiki":"Galileo Galilei","born":1564,"died":1642,"region":"Europe","role":"Italian astronomer and physicist"}
+{"id":"urban-viii","name":"Urban VIII","wiki":"Pope Urban VIII","born":1568,"died":1644,"region":"Europe","role":"Pope"}
+{"id":"descartes","name":"René Descartes","wiki":"René Descartes","born":1596,"died":1650,"region":"Europe","role":"French philosopher and mathematician"}
+{"id":"christina-sweden","name":"Christina, Queen of Sweden","wiki":"Christina, Queen of Sweden","born":1626,"died":1689,"region":"Europe","role":"Queen of Sweden"}
+{"id":"pascal","name":"Blaise Pascal","wiki":"Blaise Pascal","born":1623,"died":1662,"region":"Europe","role":"French mathematician and philosopher"}
+{"id":"mazarin","name":"Cardinal Mazarin","wiki":"Cardinal Mazarin","born":1602,"died":1661,"region":"Europe","role":"Chief minister of France"}
+{"id":"moliere","name":"Molière","wiki":"Molière","born":1622,"died":1673,"region":"Europe","role":"French playwright and actor"}
+{"id":"madame-sevigne","name":"Madame de Sévigné","wiki":"Marie de Rabutin-Chantal, marquise de Sévigné","born":1626,"died":1696,"region":"Europe","role":"French letter writer"}
+{"id":"bernini","name":"Gian Lorenzo Bernini","wiki":"Gian Lorenzo Bernini","born":1598,"died":1680,"region":"Europe","role":"Italian sculptor and architect"}
+{"id":"huygens","name":"Christiaan Huygens","wiki":"Christiaan Huygens","born":1629,"died":1695,"region":"Europe","role":"Dutch physicist and astronomer"}
+{"id":"leibniz","name":"Gottfried Wilhelm Leibniz","wiki":"Gottfried Wilhelm Leibniz","born":1646,"died":1716,"region":"Europe","role":"German philosopher and mathematician"}
+{"id":"spinoza","name":"Baruch Spinoza","wiki":"Baruch Spinoza","born":1632,"died":1677,"region":"Europe","role":"Dutch philosopher"}
+{"id":"frederick-great","name":"Frederick the Great","wiki":"Frederick the Great","born":1712,"died":1786,"region":"Europe","role":"King of Prussia"}
+{"id":"emilie-du-chatelet","name":"Émilie du Châtelet","wiki":"Émilie du Châtelet","born":1706,"died":1749,"region":"Europe","role":"French mathematician and physicist"}
+{"id":"bach","name":"Johann Sebastian Bach","wiki":"Johann Sebastian Bach","born":1685,"died":1750,"region":"Europe","role":"German composer"}

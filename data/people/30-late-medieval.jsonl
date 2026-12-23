@@ -1,0 +1,78 @@
+{"id": "empress-matilda", "name": "Empress Matilda", "wiki": "Empress Matilda", "born": 1102, "died": 1167, "region": "Europe", "role": "Claimant to the English throne"}
+{"id": "king-stephen", "name": "Stephen of England", "wiki": "Stephen, King of England", "born": 1092, "bornCirca": true, "died": 1154, "region": "Europe", "role": "King of England"}
+{"id": "william-marshal", "name": "William Marshal", "wiki": "William Marshal, 1st Earl of Pembroke", "born": 1146, "bornCirca": true, "died": 1219, "region": "Europe", "role": "Knight and regent of England"}
+{"id": "eleanor-aquitaine", "name": "Eleanor of Aquitaine", "wiki": "Eleanor of Aquitaine", "born": 1122, "bornCirca": true, "died": 1204, "region": "Europe", "role": "Queen of France, then of England"}
+{"id": "louis-vii-france", "name": "Louis VII of France", "wiki": "Louis VII", "born": 1120, "died": 1180, "region": "Europe", "role": "King of France"}
+{"id": "philip-ii-france", "name": "Philip II of France", "wiki": "Philip II of France", "born": 1165, "died": 1223, "region": "Europe", "role": "King of France"}
+{"id": "thomas-becket", "name": "Thomas Becket", "wiki": "Thomas Becket", "born": 1118, "bornCirca": true, "died": 1170, "region": "Europe", "role": "Archbishop of Canterbury"}
+{"id": "john-salisbury", "name": "John of Salisbury", "wiki": "John of Salisbury", "born": 1115, "bornCirca": true, "died": 1180, "region": "Europe", "role": "Philosopher and bishop of Chartres"}
+{"id": "adrian-iv", "name": "Adrian IV", "wiki": "Pope Adrian IV", "born": 1100, "bornCirca": true, "died": 1159, "region": "Europe", "role": "Pope"}
+{"id": "frederick-barbarossa", "name": "Frederick Barbarossa", "wiki": "Frederick Barbarossa", "born": 1122, "died": 1190, "region": "Europe", "role": "Holy Roman emperor"}
+{"id": "gerald-wales", "name": "Gerald of Wales", "wiki": "Gerald of Wales", "born": 1146, "bornCirca": true, "died": 1223, "diedCirca": true, "region": "Europe", "role": "Churchman and writer"}
+{"id": "richard-i-england", "name": "Richard the Lionheart", "wiki": "Richard I of England", "born": 1157, "died": 1199, "region": "Europe", "role": "King of England"}
+{"id": "john-england", "name": "John of England", "wiki": "John, King of England", "born": 1166, "died": 1216, "region": "Europe", "role": "King of England"}
+{"id": "joachim-fiore", "name": "Joachim of Fiore", "wiki": "Joachim of Fiore", "born": 1130, "bornCirca": true, "died": 1202, "region": "Europe", "role": "Abbot and prophet"}
+{"id": "innocent-iii", "name": "Innocent III", "wiki": "Pope Innocent III", "born": 1160, "died": 1216, "region": "Europe", "role": "Pope"}
+{"id": "henry-iii-england", "name": "Henry III of England", "wiki": "Henry III of England", "born": 1207, "died": 1272, "region": "Europe", "role": "King of England"}
+{"id": "simon-de-montfort", "name": "Simon de Montfort", "wiki": "Simon de Montfort, 6th Earl of Leicester", "born": 1205, "bornCirca": true, "died": 1265, "region": "Europe", "role": "Rebel earl and parliament maker"}
+{"id": "gregory-x", "name": "Gregory X", "wiki": "Pope Gregory X", "born": 1210, "bornCirca": true, "died": 1276, "region": "Europe", "role": "Pope"}
+{"id": "bonaventure", "name": "Bonaventure", "wiki": "Bonaventure", "born": 1217, "bornCirca": true, "died": 1274, "region": "Europe", "role": "Franciscan theologian"}
+{"id": "edward-ii-england", "name": "Edward II of England", "wiki": "Edward II of England", "born": 1284, "died": 1327, "region": "Europe", "role": "King of England"}
+{"id": "isabella-france", "name": "Isabella of France", "wiki": "Isabella of France", "born": 1292, "bornCirca": true, "died": 1358, "region": "Europe", "role": "Queen of England"}
+{"id": "charles-valois", "name": "Charles of Valois", "wiki": "Charles, Count of Valois", "born": 1270, "died": 1325, "region": "Europe", "role": "French prince and general"}
+{"id": "boniface-viii", "name": "Boniface VIII", "wiki": "Pope Boniface VIII", "born": 1230, "bornCirca": true, "died": 1303, "region": "Europe", "role": "Pope"}
+{"id": "philippa-hainault", "name": "Philippa of Hainault", "wiki": "Philippa of Hainault", "born": 1310, "bornCirca": true, "died": 1369, "region": "Europe", "role": "Queen of England"}
+{"id": "jean-froissart", "name": "Jean Froissart", "wiki": "Jean Froissart", "born": 1333, "bornCirca": true, "died": 1410, "diedCirca": true, "region": "Europe", "role": "Chronicler"}
+{"id": "edward-black-prince", "name": "Edward the Black Prince", "wiki": "Edward the Black Prince", "born": 1330, "died": 1376, "region": "Europe", "role": "Prince of Wales and general"}
+{"id": "john-of-gaunt", "name": "John of Gaunt", "wiki": "John of Gaunt", "born": 1340, "died": 1399, "region": "Europe", "role": "Duke of Lancaster"}
+{"id": "john-wycliffe", "name": "John Wycliffe", "wiki": "John Wycliffe", "born": 1320, "bornCirca": true, "died": 1384, "region": "Europe", "role": "Church reformer"}
+{"id": "geoffrey-chaucer", "name": "Geoffrey Chaucer", "wiki": "Geoffrey Chaucer", "born": 1340, "bornCirca": true, "died": 1400, "region": "Europe", "role": "Poet"}
+{"id": "richard-ii-england", "name": "Richard II of England", "wiki": "Richard II of England", "born": 1367, "died": 1400, "region": "Europe", "role": "King of England"}
+{"id": "henry-iv-england", "name": "Henry IV of England", "wiki": "Henry IV of England", "born": 1367, "died": 1413, "region": "Europe", "role": "King of England"}
+{"id": "henry-v-england", "name": "Henry V of England", "wiki": "Henry V of England", "born": 1386, "died": 1422, "region": "Europe", "role": "King of England"}
+{"id": "henry-beaufort", "name": "Henry Beaufort", "wiki": "Henry Beaufort", "born": 1375, "bornCirca": true, "died": 1447, "region": "Europe", "role": "Cardinal and chancellor of England"}
+{"id": "henry-vi-england", "name": "Henry VI of England", "wiki": "Henry VI of England", "born": 1421, "died": 1471, "region": "Europe", "role": "King of England"}
+{"id": "margaret-anjou", "name": "Margaret of Anjou", "wiki": "Margaret of Anjou", "born": 1430, "died": 1482, "region": "Europe", "role": "Queen of England"}
+{"id": "warwick-kingmaker", "name": "Warwick the Kingmaker", "wiki": "Richard Neville, 16th Earl of Warwick", "born": 1428, "died": 1471, "region": "Europe", "role": "English earl and power broker"}
+{"id": "edward-iv-england", "name": "Edward IV of England", "wiki": "Edward IV", "born": 1442, "died": 1483, "region": "Europe", "role": "King of England"}
+{"id": "richard-iii-england", "name": "Richard III of England", "wiki": "Richard III of England", "born": 1452, "died": 1485, "region": "Europe", "role": "King of England"}
+{"id": "elizabeth-york", "name": "Elizabeth of York", "wiki": "Elizabeth of York", "born": 1466, "died": 1503, "region": "Europe", "role": "Queen of England"}
+{"id": "margaret-beaufort", "name": "Margaret Beaufort", "wiki": "Lady Margaret Beaufort", "born": 1443, "died": 1509, "region": "Europe", "role": "Mother of Henry VII"}
+{"id": "louis-xi-france", "name": "Louis XI of France", "wiki": "Louis XI", "born": 1423, "died": 1483, "region": "Europe", "role": "King of France"}
+{"id": "philippe-commines", "name": "Philippe de Commines", "wiki": "Philippe de Commines", "born": 1447, "died": 1511, "region": "Europe", "role": "Diplomat and memoir writer"}
+{"id": "savonarola", "name": "Girolamo Savonarola", "wiki": "Girolamo Savonarola", "born": 1452, "died": 1498, "region": "Europe", "role": "Friar and ruler of Florence"}
+{"id": "lorenzo-medici", "name": "Lorenzo de' Medici", "wiki": "Lorenzo de' Medici", "born": 1449, "died": 1492, "region": "Europe", "role": "Ruler of Florence and patron"}
+{"id": "joan-of-arc", "name": "Joan of Arc", "wiki": "Joan of Arc", "born": 1412, "bornCirca": true, "died": 1431, "region": "Europe", "role": "French military leader"}
+{"id": "charles-vii-france", "name": "Charles VII of France", "wiki": "Charles VII of France", "born": 1403, "died": 1461, "region": "Europe", "role": "King of France"}
+{"id": "jean-dunois", "name": "Jean de Dunois", "wiki": "Jean de Dunois", "born": 1402, "died": 1468, "region": "Europe", "role": "French general"}
+{"id": "pierre-cauchon", "name": "Pierre Cauchon", "wiki": "Pierre Cauchon", "born": 1371, "died": 1442, "region": "Europe", "role": "Bishop and judge of Joan of Arc"}
+{"id": "william-caxton", "name": "William Caxton", "wiki": "William Caxton", "born": 1415, "bornCirca": true, "died": 1492, "diedCirca": true, "region": "Europe", "role": "England's first printer"}
+{"id": "margaret-york", "name": "Margaret of York", "wiki": "Margaret of York", "born": 1446, "died": 1503, "region": "Europe", "role": "Duchess of Burgundy"}
+{"id": "peter-abelard", "name": "Peter Abelard", "wiki": "Peter Abelard", "born": 1079, "bornCirca": true, "died": 1142, "region": "Europe", "role": "Philosopher and teacher"}
+{"id": "heloise", "name": "Héloïse", "wiki": "Héloïse", "born": 1095, "bornCirca": true, "died": 1164, "diedCirca": true, "region": "Europe", "role": "Scholar and abbess"}
+{"id": "peter-venerable", "name": "Peter the Venerable", "wiki": "Peter the Venerable", "born": 1092, "bornCirca": true, "died": 1156, "region": "Europe", "role": "Abbot of Cluny"}
+{"id": "bernard-clairvaux", "name": "Bernard of Clairvaux", "wiki": "Bernard of Clairvaux", "born": 1090, "died": 1153, "region": "Europe", "role": "Cistercian abbot"}
+{"id": "suger", "name": "Suger", "wiki": "Suger", "born": 1081, "bornCirca": true, "died": 1151, "region": "Europe", "role": "Abbot of Saint-Denis and statesman"}
+{"id": "clare-assisi", "name": "Clare of Assisi", "wiki": "Clare of Assisi", "born": 1194, "died": 1253, "region": "Europe", "role": "Founder of the Poor Clares"}
+{"id": "salimbene", "name": "Salimbene di Adam", "wiki": "Salimbene di Adam", "born": 1221, "died": 1290, "diedCirca": true, "region": "Europe", "role": "Franciscan chronicler"}
+{"id": "jean-joinville", "name": "Jean de Joinville", "wiki": "Jean de Joinville", "born": 1224, "bornCirca": true, "died": 1317, "region": "Europe", "role": "Crusader and biographer"}
+{"id": "blanche-castile", "name": "Blanche of Castile", "wiki": "Blanche of Castile", "born": 1188, "died": 1252, "region": "Europe", "role": "Queen and regent of France"}
+{"id": "thomas-aquinas", "name": "Thomas Aquinas", "wiki": "Thomas Aquinas", "born": 1225, "bornCirca": true, "died": 1274, "region": "Europe", "role": "Theologian"}
+{"id": "albertus-magnus", "name": "Albertus Magnus", "wiki": "Albertus Magnus", "born": 1193, "bornCirca": true, "died": 1280, "region": "Europe", "role": "Theologian and naturalist"}
+{"id": "jordan-saxony", "name": "Jordan of Saxony", "wiki": "Jordan of Saxony", "born": 1190, "bornCirca": true, "died": 1237, "region": "Europe", "role": "Head of the Dominicans"}
+{"id": "fibonacci", "name": "Fibonacci", "wiki": "Fibonacci", "born": 1170, "bornCirca": true, "died": 1250, "diedCirca": true, "region": "Europe", "role": "Mathematician"}
+{"id": "michael-scot", "name": "Michael Scot", "wiki": "Michael Scot", "born": 1175, "bornCirca": true, "died": 1236, "diedCirca": true, "region": "Europe", "role": "Scholar and translator"}
+{"id": "petrarch", "name": "Petrarch", "wiki": "Petrarch", "born": 1304, "died": 1374, "region": "Europe", "role": "Poet and scholar"}
+{"id": "boccaccio", "name": "Giovanni Boccaccio", "wiki": "Giovanni Boccaccio", "born": 1313, "died": 1375, "region": "Europe", "role": "Writer"}
+{"id": "cola-rienzo", "name": "Cola di Rienzo", "wiki": "Cola di Rienzo", "born": 1313, "died": 1354, "region": "Europe", "role": "Roman popular leader"}
+{"id": "charles-iv-emperor", "name": "Charles IV", "wiki": "Charles IV, Holy Roman Emperor", "born": 1316, "died": 1378, "region": "Europe", "role": "Holy Roman emperor and king of Bohemia"}
+{"id": "sigismund", "name": "Sigismund", "wiki": "Sigismund, Holy Roman Emperor", "born": 1368, "died": 1437, "region": "Europe", "role": "Holy Roman emperor"}
+{"id": "jan-hus", "name": "Jan Hus", "wiki": "Jan Hus", "born": 1369, "bornCirca": true, "died": 1415, "region": "Europe", "role": "Church reformer"}
+{"id": "eugenius-iv", "name": "Eugenius IV", "wiki": "Pope Eugene IV", "born": 1383, "died": 1447, "region": "Europe", "role": "Pope"}
+{"id": "bessarion", "name": "Bessarion", "wiki": "Bessarion", "born": 1403, "died": 1472, "region": "Europe", "role": "Greek cardinal and scholar"}
+{"id": "gemistos-plethon", "name": "Gemistos Plethon", "wiki": "Gemistos Plethon", "born": 1355, "bornCirca": true, "died": 1454, "diedCirca": true, "region": "Europe", "role": "Greek philosopher"}
+{"id": "cosimo-medici", "name": "Cosimo de' Medici", "wiki": "Cosimo de' Medici", "born": 1389, "died": 1464, "region": "Europe", "role": "Banker and ruler of Florence"}
+{"id": "marsilio-ficino", "name": "Marsilio Ficino", "wiki": "Marsilio Ficino", "born": 1433, "died": 1499, "region": "Europe", "role": "Philosopher and translator"}
+{"id": "pius-ii", "name": "Pius II", "wiki": "Pope Pius II", "born": 1405, "died": 1464, "region": "Europe", "role": "Pope and writer"}
+{"id": "frederick-iii-emperor", "name": "Frederick III", "wiki": "Frederick III, Holy Roman Emperor", "born": 1415, "died": 1493, "region": "Europe", "role": "Holy Roman emperor"}
+{"id": "ferdinand-aragon", "name": "Ferdinand II of Aragon", "wiki": "Ferdinand II of Aragon", "born": 1452, "died": 1516, "region": "Europe", "role": "King of Aragon"}

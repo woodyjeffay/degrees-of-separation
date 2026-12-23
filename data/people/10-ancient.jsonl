@@ -1,0 +1,127 @@
+{"id": "mark-antony", "name": "Mark Antony", "wiki": "Mark Antony", "born": -83, "died": -30, "region": "Europe", "role": "Roman general and triumvir"}
+{"id": "herod-great", "name": "Herod the Great", "wiki": "Herod the Great", "born": -73, "bornCirca": true, "died": -1, "diedCirca": true, "region": "West Asia", "role": "King of Judaea"}
+{"id": "marcus-agrippa", "name": "Marcus Agrippa", "wiki": "Marcus Vipsanius Agrippa", "born": -63, "bornCirca": true, "died": -12, "region": "Europe", "role": "Roman general"}
+{"id": "livia", "name": "Livia", "wiki": "Livia", "born": -59, "died": 29, "region": "Europe", "role": "Roman empress"}
+{"id": "pompey", "name": "Pompey", "wiki": "Pompey", "born": -106, "died": -48, "region": "Europe", "role": "Roman general and statesman"}
+{"id": "marcus-brutus", "name": "Marcus Brutus", "wiki": "Marcus Junius Brutus", "born": -85, "died": -42, "region": "Europe", "role": "Roman senator and assassin of Caesar"}
+{"id": "posidonius", "name": "Posidonius", "wiki": "Posidonius", "born": -135, "bornCirca": true, "died": -51, "diedCirca": true, "region": "Europe", "role": "Stoic philosopher at Rhodes"}
+{"id": "panaetius", "name": "Panaetius", "wiki": "Panaetius", "born": -185, "bornCirca": true, "died": -109, "diedCirca": true, "region": "Europe", "role": "Stoic philosopher"}
+{"id": "scipio-aemilianus", "name": "Scipio Aemilianus", "wiki": "Scipio Aemilianus", "born": -185, "died": -129, "region": "Europe", "role": "Roman general"}
+{"id": "polybius", "name": "Polybius", "wiki": "Polybius", "born": -205, "bornCirca": true, "died": -118, "diedCirca": true, "region": "Europe", "role": "Greek historian"}
+{"id": "masinissa", "name": "Masinissa", "wiki": "Masinissa", "born": -240, "bornCirca": true, "died": -148, "region": "North Africa", "role": "King of Numidia"}
+{"id": "jugurtha", "name": "Jugurtha", "wiki": "Jugurtha", "born": -160, "bornCirca": true, "died": -104, "region": "North Africa", "role": "King of Numidia"}
+{"id": "gaius-marius", "name": "Gaius Marius", "wiki": "Gaius Marius", "born": -157, "bornCirca": true, "died": -86, "region": "Europe", "role": "Roman general"}
+{"id": "sulla", "name": "Sulla", "wiki": "Sulla", "born": -138, "died": -78, "region": "Europe", "role": "Roman general and dictator"}
+{"id": "scipio-africanus", "name": "Scipio Africanus", "wiki": "Scipio Africanus", "born": -236, "died": -183, "region": "Europe", "role": "Roman general"}
+{"id": "hannibal", "name": "Hannibal", "wiki": "Hannibal", "born": -247, "died": -181, "diedCirca": true, "region": "North Africa", "role": "Carthaginian general"}
+{"id": "antiochus-iii", "name": "Antiochus III", "wiki": "Antiochus III the Great", "born": -241, "died": -187, "region": "West Asia", "role": "Seleucid king"}
+{"id": "demetrius-i-bactria", "name": "Demetrius I of Bactria", "wiki": "Demetrius I of Bactria", "born": -222, "bornCirca": true, "died": -167, "diedCirca": true, "region": "Central Asia", "role": "King of Bactria"}
+{"id": "ptolemy-viii", "name": "Ptolemy VIII", "wiki": "Ptolemy VIII Physcon", "born": -184, "bornCirca": true, "died": -116, "region": "North Africa", "role": "King of Egypt"}
+{"id": "caligula", "name": "Caligula", "wiki": "Caligula", "born": 12, "died": 41, "region": "Europe", "role": "Roman emperor"}
+{"id": "herod-agrippa", "name": "Herod Agrippa I", "wiki": "Herod Agrippa", "born": -11, "bornCirca": true, "died": 44, "region": "West Asia", "role": "King of Judaea"}
+{"id": "philo", "name": "Philo of Alexandria", "wiki": "Philo", "born": -20, "bornCirca": true, "died": 50, "diedCirca": true, "region": "North Africa", "role": "Jewish philosopher"}
+{"id": "agrippina-younger", "name": "Agrippina the Younger", "wiki": "Agrippina the Younger", "born": 15, "died": 59, "region": "Europe", "role": "Roman empress"}
+{"id": "seneca", "name": "Seneca", "wiki": "Seneca the Younger", "born": -4, "bornCirca": true, "died": 65, "region": "Europe", "role": "Roman philosopher and tutor"}
+{"id": "gallio", "name": "Gallio", "wiki": "Lucius Junius Gallio Annaeanus", "born": -5, "bornCirca": true, "died": 65, "diedCirca": true, "region": "Europe", "role": "Roman governor of Achaia"}
+{"id": "paul-apostle", "name": "Paul the Apostle", "wiki": "Paul the Apostle", "born": 5, "bornCirca": true, "died": 67, "diedCirca": true, "region": "West Asia", "role": "Christian missionary"}
+{"id": "peter-apostle", "name": "Peter the Apostle", "wiki": "Saint Peter", "born": 1, "bornCirca": true, "died": 68, "diedCirca": true, "region": "West Asia", "role": "Apostle and church leader"}
+{"id": "jesus", "name": "Jesus", "wiki": "Jesus", "born": -6, "bornCirca": true, "died": 36, "diedCirca": true, "region": "West Asia", "role": "Jewish teacher"}
+{"id": "pontius-pilate", "name": "Pontius Pilate", "wiki": "Pontius Pilate", "born": -12, "bornCirca": true, "died": 39, "diedCirca": true, "region": "Europe", "role": "Roman governor of Judaea"}
+{"id": "berenice-judaea", "name": "Berenice of Judaea", "wiki": "Berenice (daughter of Herod Agrippa)", "born": 28, "died": 81, "diedCirca": true, "region": "West Asia", "role": "Herodian queen"}
+{"id": "herod-agrippa-ii", "name": "Herod Agrippa II", "wiki": "Herod Agrippa II", "born": 27, "bornCirca": true, "died": 100, "diedCirca": true, "region": "West Asia", "role": "Herodian king"}
+{"id": "josephus", "name": "Josephus", "wiki": "Josephus", "born": 37, "died": 100, "diedCirca": true, "region": "West Asia", "role": "Jewish historian"}
+{"id": "titus", "name": "Titus", "wiki": "Titus", "born": 39, "died": 81, "region": "Europe", "role": "Roman emperor"}
+{"id": "domitian", "name": "Domitian", "wiki": "Domitian", "born": 51, "died": 96, "region": "Europe", "role": "Roman emperor"}
+{"id": "agricola", "name": "Agricola", "wiki": "Gnaeus Julius Agricola", "born": 40, "died": 93, "region": "Europe", "role": "Roman governor of Britain"}
+{"id": "tacitus", "name": "Tacitus", "wiki": "Tacitus", "born": 56, "bornCirca": true, "died": 120, "diedCirca": true, "region": "Europe", "role": "Roman historian"}
+{"id": "suetonius", "name": "Suetonius", "wiki": "Suetonius", "born": 69, "bornCirca": true, "died": 122, "diedCirca": true, "region": "Europe", "role": "Roman biographer"}
+{"id": "antoninus-pius", "name": "Antoninus Pius", "wiki": "Antoninus Pius", "born": 86, "died": 161, "region": "Europe", "role": "Roman emperor"}
+{"id": "fronto", "name": "Fronto", "wiki": "Marcus Cornelius Fronto", "born": 95, "bornCirca": true, "died": 170, "diedCirca": true, "region": "North Africa", "role": "Orator and imperial tutor"}
+{"id": "lucius-verus", "name": "Lucius Verus", "wiki": "Lucius Verus", "born": 130, "died": 169, "region": "Europe", "role": "Roman emperor"}
+{"id": "herodes-atticus", "name": "Herodes Atticus", "wiki": "Herodes Atticus", "born": 101, "bornCirca": true, "died": 177, "diedCirca": true, "region": "Europe", "role": "Greek orator and patron"}
+{"id": "aelius-aristides", "name": "Aelius Aristides", "wiki": "Aelius Aristides", "born": 117, "bornCirca": true, "died": 181, "diedCirca": true, "region": "West Asia", "role": "Greek orator"}
+{"id": "damianus", "name": "Damianus of Ephesus", "wiki": "Damian of Ephesus", "born": 140, "bornCirca": true, "died": 210, "diedCirca": true, "region": "West Asia", "role": "Greek orator of Ephesus"}
+{"id": "philostratus", "name": "Philostratus", "wiki": "Philostratus", "born": 170, "bornCirca": true, "died": 250, "diedCirca": true, "region": "Europe", "role": "Greek writer"}
+{"id": "julia-domna", "name": "Julia Domna", "wiki": "Julia Domna", "born": 160, "bornCirca": true, "died": 217, "region": "West Asia", "role": "Roman empress"}
+{"id": "julia-maesa", "name": "Julia Maesa", "wiki": "Julia Maesa", "born": 160, "bornCirca": true, "died": 226, "diedCirca": true, "region": "West Asia", "role": "Grandmother of two emperors"}
+{"id": "septimius-severus", "name": "Septimius Severus", "wiki": "Septimius Severus", "born": 145, "died": 211, "region": "North Africa", "role": "Roman emperor"}
+{"id": "caracalla", "name": "Caracalla", "wiki": "Caracalla", "born": 188, "died": 217, "region": "Europe", "role": "Roman emperor"}
+{"id": "galen", "name": "Galen", "wiki": "Galen", "born": 129, "died": 216, "diedCirca": true, "region": "West Asia", "role": "Physician"}
+{"id": "ammonius-saccas", "name": "Ammonius Saccas", "wiki": "Ammonius Saccas", "born": 175, "bornCirca": true, "died": 242, "diedCirca": true, "region": "North Africa", "role": "Philosopher of Alexandria"}
+{"id": "plotinus", "name": "Plotinus", "wiki": "Plotinus", "born": 204, "bornCirca": true, "died": 270, "region": "North Africa", "role": "Philosopher"}
+{"id": "longinus", "name": "Cassius Longinus", "wiki": "Cassius Longinus (philosopher)", "born": 213, "bornCirca": true, "died": 273, "region": "West Asia", "role": "Philosopher and critic"}
+{"id": "gallienus", "name": "Gallienus", "wiki": "Gallienus", "born": 218, "bornCirca": true, "died": 268, "region": "Europe", "role": "Roman emperor"}
+{"id": "valerian", "name": "Valerian", "wiki": "Valerian (emperor)", "born": 199, "bornCirca": true, "died": 264, "diedCirca": true, "region": "Europe", "role": "Roman emperor"}
+{"id": "shapur-i", "name": "Shapur I", "wiki": "Shapur I", "born": 215, "bornCirca": true, "died": 272, "diedCirca": true, "region": "West Asia", "role": "Sasanian king of Persia"}
+{"id": "mani", "name": "Mani", "wiki": "Mani (prophet)", "born": 216, "died": 277, "diedCirca": true, "region": "West Asia", "role": "Founder of Manichaeism"}
+{"id": "zenobia", "name": "Zenobia", "wiki": "Zenobia", "born": 240, "bornCirca": true, "died": 274, "diedCirca": true, "region": "West Asia", "role": "Queen of Palmyra"}
+{"id": "aurelian", "name": "Aurelian", "wiki": "Aurelian", "born": 214, "died": 275, "region": "Europe", "role": "Roman emperor"}
+{"id": "dionysius-alexandria", "name": "Dionysius of Alexandria", "wiki": "Pope Dionysius of Alexandria", "born": 190, "bornCirca": true, "died": 265, "diedCirca": true, "region": "North Africa", "role": "Bishop of Alexandria"}
+{"id": "faustus-alexandria", "name": "Faustus of Alexandria", "wiki": "", "born": 225, "bornCirca": true, "died": 311, "diedCirca": true, "region": "North Africa", "role": "Alexandrian clergyman", "qid": "Q141944579"}
+{"id": "peter-alexandria", "name": "Peter of Alexandria", "wiki": "Pope Peter I of Alexandria", "born": 250, "bornCirca": true, "died": 311, "region": "North Africa", "role": "Bishop of Alexandria"}
+{"id": "arius", "name": "Arius", "wiki": "Arius", "born": 256, "bornCirca": true, "died": 336, "region": "North Africa", "role": "Alexandrian priest"}
+{"id": "alexander-alexandria", "name": "Alexander of Alexandria", "wiki": "Pope Alexander I of Alexandria", "born": 250, "bornCirca": true, "died": 328, "diedCirca": true, "region": "North Africa", "role": "Bishop of Alexandria"}
+{"id": "athanasius", "name": "Athanasius", "wiki": "Athanasius of Alexandria", "born": 296, "bornCirca": true, "died": 373, "region": "North Africa", "role": "Bishop of Alexandria"}
+{"id": "anthony-great", "name": "Anthony the Great", "wiki": "Anthony the Great", "born": 251, "died": 356, "region": "North Africa", "role": "Desert monk"}
+{"id": "eusebius-caesarea", "name": "Eusebius of Caesarea", "wiki": "Eusebius", "born": 260, "bornCirca": true, "died": 339, "diedCirca": true, "region": "West Asia", "role": "Bishop and historian"}
+{"id": "pamphilus", "name": "Pamphilus of Caesarea", "wiki": "Pamphilus of Caesarea", "born": 240, "bornCirca": true, "died": 310, "diedCirca": true, "region": "West Asia", "role": "Christian scholar"}
+{"id": "diocletian", "name": "Diocletian", "wiki": "Diocletian", "born": 243, "bornCirca": true, "died": 313, "diedCirca": true, "region": "Europe", "role": "Roman emperor"}
+{"id": "constantius-i", "name": "Constantius I", "wiki": "Constantius Chlorus", "born": 250, "bornCirca": true, "died": 306, "region": "Europe", "role": "Roman emperor"}
+{"id": "lactantius", "name": "Lactantius", "wiki": "Lactantius", "born": 250, "bornCirca": true, "died": 325, "diedCirca": true, "region": "North Africa", "role": "Christian writer and tutor"}
+{"id": "crispus", "name": "Crispus", "wiki": "Crispus", "born": 295, "bornCirca": true, "died": 326, "region": "Europe", "role": "Son of Constantine"}
+{"id": "aedesius", "name": "Aedesius", "wiki": "Aedesius", "born": 280, "bornCirca": true, "died": 355, "diedCirca": true, "region": "West Asia", "role": "Philosopher at Pergamon"}
+{"id": "maximus-ephesus", "name": "Maximus of Ephesus", "wiki": "Maximus of Ephesus", "born": 310, "bornCirca": true, "died": 372, "diedCirca": true, "region": "West Asia", "role": "Philosopher"}
+{"id": "libanius", "name": "Libanius", "wiki": "Libanius", "born": 314, "bornCirca": true, "died": 393, "diedCirca": true, "region": "West Asia", "role": "Teacher of rhetoric at Antioch"}
+{"id": "john-chrysostom", "name": "John Chrysostom", "wiki": "John Chrysostom", "born": 347, "bornCirca": true, "died": 407, "region": "West Asia", "role": "Bishop of Constantinople"}
+{"id": "aelia-eudoxia", "name": "Aelia Eudoxia", "wiki": "Aelia Eudoxia", "born": 377, "bornCirca": true, "died": 404, "region": "Europe", "role": "Eastern Roman empress"}
+{"id": "basil-great", "name": "Basil of Caesarea", "wiki": "Basil of Caesarea", "born": 330, "bornCirca": true, "died": 379, "region": "West Asia", "role": "Bishop of Caesarea"}
+{"id": "valens", "name": "Valens", "wiki": "Valens", "born": 328, "died": 378, "region": "Europe", "role": "Eastern Roman emperor"}
+{"id": "valentinian-i", "name": "Valentinian I", "wiki": "Valentinian I", "born": 321, "died": 375, "region": "Europe", "role": "Roman emperor"}
+{"id": "gratian", "name": "Gratian", "wiki": "Gratian", "born": 359, "died": 383, "region": "Europe", "role": "Roman emperor"}
+{"id": "ausonius", "name": "Ausonius", "wiki": "Ausonius", "born": 310, "bornCirca": true, "died": 395, "diedCirca": true, "region": "Europe", "role": "Poet and imperial tutor"}
+{"id": "augustine", "name": "Augustine of Hippo", "wiki": "Augustine of Hippo", "born": 354, "died": 430, "region": "North Africa", "role": "Bishop and theologian"}
+{"id": "monica", "name": "Monica", "wiki": "Saint Monica", "born": 332, "bornCirca": true, "died": 387, "region": "North Africa", "role": "Mother of Augustine"}
+{"id": "jerome", "name": "Jerome", "wiki": "Jerome", "born": 342, "bornCirca": true, "died": 420, "diedCirca": true, "region": "Europe", "role": "Bible translator"}
+{"id": "damasus-i", "name": "Pope Damasus I", "wiki": "Pope Damasus I", "born": 305, "bornCirca": true, "died": 384, "region": "Europe", "role": "Bishop of Rome"}
+{"id": "paula-rome", "name": "Paula of Rome", "wiki": "Paula of Rome", "born": 347, "died": 404, "region": "Europe", "role": "Founder of a convent at Bethlehem"}
+{"id": "marcella", "name": "Marcella", "wiki": "Marcella of Rome", "born": 325, "bornCirca": true, "died": 410, "region": "Europe", "role": "Roman ascetic"}
+{"id": "stilicho", "name": "Stilicho", "wiki": "Stilicho", "born": 359, "bornCirca": true, "died": 408, "region": "Europe", "role": "Roman general"}
+{"id": "honorius", "name": "Honorius", "wiki": "Honorius (emperor)", "born": 384, "died": 423, "region": "Europe", "role": "Western Roman emperor"}
+{"id": "galla-placidia", "name": "Galla Placidia", "wiki": "Galla Placidia", "born": 388, "bornCirca": true, "died": 450, "region": "Europe", "role": "Western Roman empress and regent"}
+{"id": "ataulf", "name": "Ataulf", "wiki": "Ataulf", "born": 370, "bornCirca": true, "died": 415, "region": "Europe", "role": "King of the Visigoths"}
+{"id": "valentinian-iii", "name": "Valentinian III", "wiki": "Valentinian III", "born": 419, "died": 455, "region": "Europe", "role": "Western Roman emperor"}
+{"id": "aetius", "name": "Aetius", "wiki": "Flavius Aetius", "born": 390, "bornCirca": true, "died": 454, "region": "Europe", "role": "Roman general"}
+{"id": "attila", "name": "Attila", "wiki": "Attila", "born": 395, "bornCirca": true, "died": 453, "region": "Europe", "role": "King of the Huns"}
+{"id": "priscus", "name": "Priscus", "wiki": "Priscus", "born": 410, "bornCirca": true, "died": 474, "diedCirca": true, "region": "Europe", "role": "Greek envoy and historian"}
+{"id": "pope-leo-i", "name": "Pope Leo I", "wiki": "Pope Leo I", "born": 391, "bornCirca": true, "died": 461, "region": "Europe", "role": "Bishop of Rome"}
+{"id": "orestes-general", "name": "Orestes", "wiki": "Orestes (father of Romulus Augustulus)", "born": 420, "bornCirca": true, "died": 476, "region": "Europe", "role": "Secretary to Attila and Roman general"}
+{"id": "romulus-augustulus", "name": "Romulus Augustulus", "wiki": "Romulus Augustulus", "born": 460, "bornCirca": true, "died": 511, "diedCirca": true, "region": "Europe", "role": "Western Roman emperor"}
+{"id": "odoacer", "name": "Odoacer", "wiki": "Odoacer", "born": 433, "bornCirca": true, "died": 493, "region": "Europe", "role": "King of Italy"}
+{"id": "zeno-emperor", "name": "Zeno", "wiki": "Zeno (emperor)", "born": 425, "bornCirca": true, "died": 491, "region": "West Asia", "role": "Eastern Roman emperor"}
+{"id": "ammianus", "name": "Ammianus Marcellinus", "wiki": "Ammianus Marcellinus", "born": 330, "bornCirca": true, "died": 400, "diedCirca": true, "region": "West Asia", "role": "Soldier and historian"}
+{"id": "ursicinus", "name": "Ursicinus", "wiki": "Ursicinus (magister equitum)", "born": 300, "bornCirca": true, "died": 370, "diedCirca": true, "region": "Europe", "role": "Roman general"}
+{"id": "socrates", "name": "Socrates", "wiki": "Socrates", "born": -470, "bornCirca": true, "died": -399, "region": "Europe", "role": "Athenian philosopher"}
+{"id": "plato", "name": "Plato", "wiki": "Plato", "born": -428, "bornCirca": true, "died": -347, "diedCirca": true, "region": "Europe", "role": "Athenian philosopher"}
+{"id": "xenophon", "name": "Xenophon", "wiki": "Xenophon", "born": -430, "bornCirca": true, "died": -354, "diedCirca": true, "region": "Europe", "role": "Greek soldier and writer"}
+{"id": "alcibiades", "name": "Alcibiades", "wiki": "Alcibiades", "born": -450, "bornCirca": true, "died": -404, "region": "Europe", "role": "Athenian general"}
+{"id": "critias", "name": "Critias", "wiki": "Critias", "born": -460, "bornCirca": true, "died": -403, "region": "Europe", "role": "Leader of the Thirty Tyrants"}
+{"id": "pericles", "name": "Pericles", "wiki": "Pericles", "born": -495, "bornCirca": true, "died": -429, "region": "Europe", "role": "Athenian statesman"}
+{"id": "cyrus-younger", "name": "Cyrus the Younger", "wiki": "Cyrus the Younger", "born": -424, "bornCirca": true, "died": -401, "region": "West Asia", "role": "Persian prince"}
+{"id": "artaxerxes-ii", "name": "Artaxerxes II", "wiki": "Artaxerxes II", "born": -453, "bornCirca": true, "died": -358, "diedCirca": true, "region": "West Asia", "role": "King of Persia"}
+{"id": "ctesias", "name": "Ctesias", "wiki": "Ctesias", "born": -450, "bornCirca": true, "died": -390, "diedCirca": true, "region": "West Asia", "role": "Greek doctor at the Persian court"}
+{"id": "tissaphernes", "name": "Tissaphernes", "wiki": "Tissaphernes", "born": -445, "bornCirca": true, "died": -395, "region": "West Asia", "role": "Persian governor"}
+{"id": "lysander", "name": "Lysander", "wiki": "Lysander", "born": -454, "bornCirca": true, "died": -395, "region": "Europe", "role": "Spartan commander"}
+{"id": "agesilaus", "name": "Agesilaus II", "wiki": "Agesilaus II", "born": -445, "bornCirca": true, "died": -358, "diedCirca": true, "region": "Europe", "role": "King of Sparta"}
+{"id": "pharnabazus", "name": "Pharnabazus", "wiki": "Pharnabazus II", "born": -440, "bornCirca": true, "died": -370, "diedCirca": true, "region": "West Asia", "role": "Persian governor"}
+{"id": "aristotle", "name": "Aristotle", "wiki": "Aristotle", "born": -384, "died": -322, "region": "Europe", "role": "Greek philosopher"}
+{"id": "philip-ii", "name": "Philip II of Macedon", "wiki": "Philip II of Macedon", "born": -382, "died": -336, "region": "Europe", "role": "King of Macedon"}
+{"id": "alexander-great", "name": "Alexander the Great", "wiki": "Alexander the Great", "born": -356, "died": -323, "region": "Europe", "role": "King of Macedon and conqueror"}
+{"id": "aeschines", "name": "Aeschines", "wiki": "Aeschines", "born": -389, "bornCirca": true, "died": -314, "diedCirca": true, "region": "Europe", "role": "Athenian orator"}
+{"id": "demosthenes", "name": "Demosthenes", "wiki": "Demosthenes", "born": -384, "died": -322, "region": "Europe", "role": "Athenian orator"}
+{"id": "ptolemy-i", "name": "Ptolemy I", "wiki": "Ptolemy I Soter", "born": -367, "bornCirca": true, "died": -282, "region": "North Africa", "role": "King of Egypt"}
+{"id": "themistocles", "name": "Themistocles", "wiki": "Themistocles", "born": -524, "bornCirca": true, "died": -459, "diedCirca": true, "region": "Europe", "role": "Athenian statesman"}
+{"id": "aristides", "name": "Aristides", "wiki": "Aristides", "born": -530, "bornCirca": true, "died": -467, "diedCirca": true, "region": "Europe", "role": "Athenian statesman"}
+{"id": "xerxes", "name": "Xerxes I", "wiki": "Xerxes I", "born": -518, "bornCirca": true, "died": -465, "region": "West Asia", "role": "King of Persia"}
+{"id": "artemisia", "name": "Artemisia of Caria", "wiki": "Artemisia I of Caria", "born": -520, "bornCirca": true, "died": -460, "diedCirca": true, "region": "West Asia", "role": "Queen of Halicarnassus"}
+{"id": "artaxerxes-i", "name": "Artaxerxes I", "wiki": "Artaxerxes I", "born": -500, "bornCirca": true, "died": -424, "region": "West Asia", "role": "King of Persia"}
+{"id": "nehemiah", "name": "Nehemiah", "wiki": "Nehemiah", "born": -473, "bornCirca": true, "died": -400, "diedCirca": true, "region": "West Asia", "role": "Governor of Judah"}

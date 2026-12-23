@@ -1,0 +1,85 @@
+{"a": "gregory-vii", "b": "hugh-cluny", "verdict": "keep"}
+{"a": "henry-iv-emperor", "b": "hugh-cluny", "verdict": "keep"}
+{"a": "peter-damian", "b": "henry-iv-emperor", "verdict": "keep"}
+{"a": "otto-i", "b": "bruno-cologne", "verdict": "change", "kind": "source", "set": {"source": "20-eb-bruno", "locator": "Bruno (925-965)", "explain": "Otto made his brother Bruno chancellor in 940, and Bruno helped him put down the revolts of his early reign.", "terms": ["King Otto", "appointed him chancellor", "his brother Otto"]}, "why": "The cited article only says Bruno influenced Otto. Britannica gives the court office that makes contact hard to doubt; still no meeting described, so near-certain stands."}
+{"a": "otto-i", "b": "adelaide-italy", "verdict": "keep"}
+{"a": "otto-i", "b": "john-xii", "verdict": "keep"}
+{"a": "otto-i", "b": "liutprand", "verdict": "keep"}
+{"a": "otto-i", "b": "gerbert", "verdict": "change", "kind": "source", "set": {"start": 971, "end": 971, "source": "20-eb-silvester", "locator": "Silvester II", "explain": "The pope introduced young Gerbert to Otto, and Gerbert told the emperor he knew mathematics well but little logic.", "terms": ["introduced him to the emperor Otto I", "When brought before the emperor"]}, "why": "The cited article says only that the pope recommended Gerbert to Otto, which could have been done at a distance. Britannica says he was introduced to and brought before Otto, and answered him."}
+{"a": "gerbert", "b": "otto-ii", "verdict": "keep"}
+{"a": "gerbert", "b": "otto-iii", "verdict": "keep"}
+{"a": "theophanu", "b": "otto-ii", "verdict": "change", "kind": "date", "set": {"end": 972}, "why": "The event described is the wedding and coronation in Rome in April 972; the range ran to Otto's death."}
+{"a": "theophanu", "b": "otto-iii", "verdict": "keep"}
+{"a": "theophanu", "b": "adelaide-italy", "verdict": "change", "kind": "overstated", "set": {"source": "20-epistolae-adelaide", "locator": "Biography of Adelaide", "explain": "Adelaide came back from Lombardy and met her daughter-in-law Theophanu to recover the captured boy king Otto III.", "terms": ["returned from Lombardy", "her daughter-in-law Theophanu, and her brother"]}, "why": "The cited article says both appeared in Germany, not that they came together or dealt with each other. Epistolae, citing the Quedlinburg annals for 984, says they met."}
+{"a": "liutprand", "b": "constantine-vii", "verdict": "keep"}
+{"a": "liutprand", "b": "nikephoros-ii", "verdict": "change", "kind": "overstated", "set": {"locator": "Ch. 3 onwards", "explain": "Liutprand was led before Nikephoros, who called him a spy, and the two argued over Otto's seizure of Rome.", "terms": ["I was led before Nicephorus", "His discourse began as follows"]}, "why": "The quarrel over titles in ch. 2 was with the emperor's brother Leo. With Nikephoros himself the argument was about Otto's seizure of Rome."}
+{"a": "psellos", "b": "constantine-ix", "verdict": "keep"}
+{"a": "psellos", "b": "theodora-porphyrogenita", "verdict": "keep"}
+{"a": "psellos", "b": "isaac-i-komnenos", "verdict": "keep"}
+{"a": "psellos", "b": "michael-vii", "verdict": "keep"}
+{"a": "michael-vii", "b": "alexios-i", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "explain": "Michael gave young Alexios full command against the rebel Roussel, and was delighted by how he treated the captive he brought back."}, "why": "Anna gives an appointment and says Michael felt the same delight as others. She describes no meeting; the embrace in the passage is from Alexios's cousin."}
+{"a": "theodoric", "b": "leo-i-emperor", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "Jordanes says the boy was brought to Leo as a hostage and won his favour, but describes no meeting."}
+{"a": "theodoric", "b": "boethius", "verdict": "change", "kind": "source", "set": {"start": 523, "end": 524, "place": "Italy", "grade": "documented", "source": "10-valesianus", "locator": "Section 85", "explain": "Boethius stood before Theodoric and told him the treason charge against the senator Albinus was false.", "terms": ["said in the king's presence", "The charge of Cyprianus is false"]}, "why": "The cited article gives only missions and confidence. The Anonymus Valesianus, close to the event, has Boethius speaking to the king in person."}
+{"a": "theodoric", "b": "cassiodorus", "verdict": "change", "kind": "source", "set": {"locator": "Variae 9.24, letter of Athalaric", "explain": "In his free time Theodoric talked with Cassiodorus, asking him about wise men of the past, the stars and the sea.", "terms": ["he had laid aside the cares of State", "he would seek in your conversation"]}, "why": "The cited lines only call the appointment fortunate. The letter Hodgkin translates later in the book describes their conversations."}
+{"a": "theodoric", "b": "caesarius-arles", "verdict": "keep"}
+{"a": "theodoric", "b": "pope-john-i", "verdict": "change", "kind": "source", "set": {"source": "10-valesianus", "locator": "Sections 88-93", "explain": "Theodoric called John to Ravenna and ordered him to Constantinople; John told him to his face which demand he would refuse.", "terms": ["he sent and summoned to Ravenna", "Lo! here I stand before you"]}, "why": "The cited article describes an order, an arrest and a prison, not a meeting. The Anonymus Valesianus gives the exchange face to face at Ravenna."}
+{"a": "pope-john-i", "b": "justin-i", "verdict": "keep"}
+{"a": "agapetus-i", "b": "justinian-i", "verdict": "keep"}
+{"a": "justinian-i", "b": "theodora-empress", "verdict": "change", "kind": "source", "set": {"start": 534, "end": 534, "circa": false, "source": "20-vandal-war", "locator": "Book 4, ch. 9", "explain": "Justinian and Theodora sat together at the triumph over the Vandals and gave money to the family of the old Vandal king.", "terms": ["the Emperor Justinian and the Empress Theodora presented", "And when Gelimer reached the hippodrome"]}, "why": "The cited passage gives only the marriage. Procopius also describes the couple acting together in public at the triumph of 534."}
+{"a": "belisarius", "b": "justinian-i", "verdict": "keep"}
+{"a": "belisarius", "b": "theodora-empress", "verdict": "keep"}
+{"a": "belisarius", "b": "procopius", "verdict": "keep"}
+{"a": "justinian-i", "b": "eutychius", "verdict": "keep"}
+{"a": "gregory-great", "b": "eutychius", "verdict": "keep"}
+{"a": "gregory-great", "b": "leander-seville", "verdict": "keep"}
+{"a": "leander-seville", "b": "isidore-seville", "verdict": "keep"}
+{"a": "tiberius-ii", "b": "maurice-emperor", "verdict": "change", "kind": "source", "set": {"source": "20-john-ephesus-5", "locator": "Book 5, ch. 13", "explain": "The day before he died, Tiberius gave Maurice the crown, having already married him to his daughter.", "terms": ["appoint as Caesar the count Maurice", "he further gave him the royal crown"]}, "why": "Evagrius reports only the succession and the marriage. John of Ephesus, a contemporary in the capital, says Maurice had just arrived and that Tiberius gave him the crown."}
+{"a": "theodore-sykeon", "b": "maurice-emperor", "verdict": "keep"}
+{"a": "theodore-sykeon", "b": "phocas", "verdict": "keep"}
+{"a": "gregory-great", "b": "augustine-canterbury", "verdict": "keep"}
+{"a": "augustine-canterbury", "b": "aethelberht-kent", "verdict": "keep"}
+{"a": "gregory-great", "b": "mellitus", "verdict": "change", "kind": "overstated", "set": {"locator": "Book 1, chs. 29-30", "explain": "Gregory sent Abbot Mellitus from Rome to England at the head of a new party of helpers.", "terms": ["To his most beloved son, the Abbot Mellitus", "since the departure of our congregation"]}, "why": "Bede says Gregory sent Mellitus, not that he chose him. No meeting is described; near-certain rests on Gregory sending the party from Rome and calling it our congregation."}
+{"a": "augustine-canterbury", "b": "mellitus", "verdict": "change", "kind": "place", "set": {"place": "Kent"}, "why": "Bede does not say where the consecration took place."}
+{"a": "augustine-canterbury", "b": "justus", "verdict": "change", "kind": "place", "set": {"place": "Kent"}, "why": "Bede does not say where the consecration took place."}
+{"a": "justus", "b": "paulinus-york", "verdict": "keep"}
+{"a": "paulinus-york", "b": "edwin", "verdict": "keep"}
+{"a": "paulinus-york", "b": "hilda", "verdict": "keep"}
+{"a": "hilda", "b": "edwin", "verdict": "keep"}
+{"a": "aidan", "b": "oswald", "verdict": "keep"}
+{"a": "aidan", "b": "hilda", "verdict": "keep"}
+{"a": "oswiu", "b": "eanflaed", "verdict": "change", "kind": "grade", "set": {"start": 651, "end": 655, "grade": "documented", "locator": "Book 3, ch. 24", "explain": "Eanflæd asked her husband Oswiu to give land for a monastery, to atone for the killing of her kinsman Oswine.", "terms": ["Queen Eanfleda, his kinswoman", "begged of King Oswy"]}, "why": "The cited line only lists them as buried in the same church. The next chapter section has Eanflæd making a request to Oswiu in person."}
+{"a": "oswiu", "b": "wilfrid", "verdict": "keep"}
+{"a": "pope-vitalian", "b": "theodore-tarsus", "verdict": "keep"}
+{"a": "pope-vitalian", "b": "hadrian-canterbury", "verdict": "keep"}
+{"a": "theodore-tarsus", "b": "hadrian-canterbury", "verdict": "change", "kind": "date", "set": {"start": 669, "end": 690, "circa": true, "place": "England", "locator": "Book 4, ch. 2", "explain": "Hadrian went with Theodore on his travels around England and helped him to teach.", "terms": ["THEODORE arrived at his church", "everywhere attended and assisted by Hadrian"]}, "why": "The passage covers Rome in 668 only, while the dates ran to 690. The next chapter shows them working side by side in England."}
+{"a": "theodore-tarsus", "b": "wilfrid", "verdict": "change", "kind": "source", "set": {"place": "London", "source": "20-dnb-theodore", "locator": "Theodore (602?-690)", "explain": "Late in life Theodore asked Wilfrid to meet him in London, where they made peace after years of quarrelling.", "terms": ["desired to be reconciled to Wilfrid", "invited him to meet him in London"]}, "why": "A reconciliation could have been made by letter. The DNB, following Stephen of Ripon ch. 43, says Theodore invited Wilfrid to meet him in London."}
+{"a": "theodore-tarsus", "b": "cuthbert", "verdict": "keep"}
+{"a": "benedict-biscop", "b": "theodore-tarsus", "verdict": "keep"}
+{"a": "benedict-biscop", "b": "wilfrid", "verdict": "keep"}
+{"a": "benedict-biscop", "b": "ceolfrith", "verdict": "keep"}
+{"a": "bede", "b": "benedict-biscop", "verdict": "keep"}
+{"a": "bede", "b": "ceolfrith", "verdict": "keep"}
+{"a": "wilfrid", "b": "acca", "verdict": "keep"}
+{"a": "bede", "b": "acca", "verdict": "keep"}
+{"a": "bede", "b": "egbert-york", "verdict": "change", "kind": "place", "set": {"place": "Northumbria", "explain": "Bede stayed with Egbert for a short time, the year before writing him a long letter of advice.", "terms": ["Epistola ad Ecgbertum", "a short stay he had made with him"]}, "why": "The source mentions a short stay but not York, and that Egbert was Bede's pupil is a later inference."}
+{"a": "egbert-york", "b": "alcuin", "verdict": "keep"}
+{"a": "alcuin", "b": "charlemagne", "verdict": "change", "kind": "date", "set": {"end": 796, "place": "Frankish court"}, "why": "Alcuin left court for Tours in 796, and the court was not settled at Aachen for most of the period."}
+{"a": "willibrord", "b": "boniface", "verdict": "keep"}
+{"a": "boniface", "b": "gregory-ii", "verdict": "change", "kind": "date", "set": {"end": 719, "locator": "Ch. 5"}, "why": "The daily talks belong to the first visit, which ended in spring 719."}
+{"a": "boniface", "b": "gregory-iii", "verdict": "keep"}
+{"a": "boniface", "b": "lull", "verdict": "keep"}
+{"a": "boniface", "b": "leoba", "verdict": "keep"}
+{"a": "lull", "b": "leoba", "verdict": "keep"}
+{"a": "boniface", "b": "sturm", "verdict": "change", "kind": "date", "set": {"start": 742, "end": 744, "place": "Fritzlar", "explain": "Boniface sent for the hermit Sturm, kissed him, sat him at his side and talked over where to build a monastery.", "terms": ["called Frizlar", "after kissing him, commanded him to sit at his side"]}, "why": "The start year was too late for the first report, and no place is given for it. The later meeting is placed at Fritzlar."}
+{"a": "sturm", "b": "charlemagne", "verdict": "change", "kind": "overstated", "set": {"explain": "Soon after becoming king, Charlemagne sent for Sturm, renewed their friendship and gave him rich gifts."}, "why": "The Life reports gifts, favour and an embassy, not a post as adviser."}
+{"a": "leoba", "b": "charlemagne", "verdict": "keep"}
+{"a": "leoba", "b": "hildegard", "verdict": "keep"}
+{"a": "charlemagne", "b": "hildegard", "verdict": "keep"}
+{"a": "stephen-ii", "b": "pippin-iii", "verdict": "keep"}
+{"a": "charlemagne", "b": "hadrian-i", "verdict": "keep"}
+{"a": "charlemagne", "b": "leo-iii-pope", "verdict": "keep"}
+{"a": "charlemagne", "b": "desiderius", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "Einhard gives a siege and a surrender but no meeting between the two kings."}
+{"a": "charlemagne", "b": "paul-deacon", "verdict": "keep"}
+{"a": "charlemagne", "b": "einhard", "verdict": "keep"}
+{"a": "einhard", "b": "louis-pious", "verdict": "keep"}
+{"a": "einhard", "b": "alcuin", "verdict": "change", "kind": "date", "set": {"end": 796}, "why": "Alcuin left the palace school for Tours in 796."}

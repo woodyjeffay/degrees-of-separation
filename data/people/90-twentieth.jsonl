@@ -1,0 +1,89 @@
+{"id": "wilhelm-ii", "name": "Wilhelm II", "wiki": "Wilhelm II", "born": 1859, "died": 1941, "region": "Europe", "role": "German emperor"}
+{"id": "george-v", "name": "George V", "wiki": "George V", "born": 1865, "died": 1936, "region": "Europe", "role": "King of the United Kingdom"}
+{"id": "edward-viii", "name": "Edward VIII", "wiki": "Edward VIII", "born": 1894, "died": 1972, "region": "Europe", "role": "King who abdicated, later Duke of Windsor"}
+{"id": "george-vi", "name": "George VI", "wiki": "George VI", "born": 1895, "died": 1952, "region": "Europe", "role": "King of the United Kingdom"}
+{"id": "nicholas-ii", "name": "Nicholas II", "wiki": "Nicholas II", "born": 1868, "died": 1918, "region": "Europe", "role": "Last emperor of Russia"}
+{"id": "bertrand-russell", "name": "Bertrand Russell", "wiki": "Bertrand Russell", "born": 1872, "died": 1970, "region": "Europe", "role": "Philosopher"}
+{"id": "charlie-chaplin", "name": "Charlie Chaplin", "wiki": "Charlie Chaplin", "born": 1889, "died": 1977, "region": "Europe", "role": "Film actor and director"}
+{"id": "tagore", "name": "Rabindranath Tagore", "wiki": "Rabindranath Tagore", "born": 1861, "died": 1941, "region": "South Asia", "role": "Poet"}
+{"id": "lenin", "name": "Vladimir Lenin", "wiki": "Vladimir Lenin", "born": 1870, "died": 1924, "region": "Europe", "role": "Russian revolutionary leader"}
+{"id": "trotsky", "name": "Leon Trotsky", "wiki": "Leon Trotsky", "born": 1879, "died": 1940, "region": "Europe", "role": "Russian revolutionary leader"}
+{"id": "stalin", "name": "Joseph Stalin", "wiki": "Joseph Stalin", "born": 1878, "died": 1953, "region": "Europe", "role": "Soviet leader"}
+{"id": "wittgenstein", "name": "Ludwig Wittgenstein", "wiki": "Ludwig Wittgenstein", "born": 1889, "died": 1951, "region": "Europe", "role": "Philosopher"}
+{"id": "keynes", "name": "John Maynard Keynes", "wiki": "John Maynard Keynes", "born": 1883, "died": 1946, "region": "Europe", "role": "Economist"}
+{"id": "virginia-woolf", "name": "Virginia Woolf", "wiki": "Virginia Woolf", "born": 1882, "died": 1941, "region": "Europe", "role": "Novelist"}
+{"id": "alan-turing", "name": "Alan Turing", "wiki": "Alan Turing", "born": 1912, "died": 1954, "region": "Europe", "role": "Mathematician and codebreaker"}
+{"id": "sigmund-freud", "name": "Sigmund Freud", "wiki": "Sigmund Freud", "born": 1856, "died": 1939, "region": "Europe", "role": "Founder of psychoanalysis"}
+{"id": "carl-jung", "name": "Carl Jung", "wiki": "Carl Jung", "born": 1875, "died": 1961, "region": "Europe", "role": "Psychiatrist"}
+{"id": "niels-bohr", "name": "Niels Bohr", "wiki": "Niels Bohr", "born": 1885, "died": 1962, "region": "Europe", "role": "Physicist"}
+{"id": "marie-curie", "name": "Marie Curie", "wiki": "Marie Curie", "born": 1867, "died": 1934, "region": "Europe", "role": "Physicist and chemist"}
+{"id": "gertrude-stein", "name": "Gertrude Stein", "wiki": "Gertrude Stein", "born": 1874, "died": 1946, "region": "North America", "role": "Writer and art collector"}
+{"id": "hemingway", "name": "Ernest Hemingway", "wiki": "Ernest Hemingway", "born": 1899, "died": 1961, "region": "North America", "role": "Novelist"}
+{"id": "pablo-picasso", "name": "Pablo Picasso", "wiki": "Pablo Picasso", "born": 1881, "died": 1973, "region": "Europe", "role": "Painter"}
+{"id": "oppenheimer", "name": "J. Robert Oppenheimer", "wiki": "J. Robert Oppenheimer", "born": 1904, "died": 1967, "region": "North America", "role": "Physicist and atomic bomb director"}
+{"id": "harry-truman", "name": "Harry S. Truman", "wiki": "Harry S. Truman", "born": 1884, "died": 1972, "region": "North America", "role": "President of the United States"}
+{"id": "marilyn-monroe", "name": "Marilyn Monroe", "wiki": "Marilyn Monroe", "born": 1926, "died": 1962, "region": "North America", "role": "Film actor"}
+{"id": "andy-warhol", "name": "Andy Warhol", "wiki": "Andy Warhol", "born": 1928, "died": 1987, "region": "North America", "role": "Artist"}
+{"id": "david-bowie", "name": "David Bowie", "wiki": "David Bowie", "born": 1947, "died": 2016, "region": "Europe", "role": "Singer"}
+{"id": "elvis-presley", "name": "Elvis Presley", "wiki": "Elvis Presley", "born": 1935, "died": 1977, "region": "North America", "role": "Singer"}
+{"id": "louis-armstrong", "name": "Louis Armstrong", "wiki": "Louis Armstrong", "born": 1901, "died": 1971, "region": "North America", "role": "Jazz trumpeter"}
+{"id": "kwame-nkrumah", "name": "Kwame Nkrumah", "wiki": "Kwame Nkrumah", "born": 1909, "died": 1972, "region": "Sub-Saharan Africa", "role": "First president of Ghana"}
+{"id": "diego-rivera", "name": "Diego Rivera", "wiki": "Diego Rivera", "born": 1886, "died": 1957, "region": "Latin America", "role": "Painter"}
+{"id": "frida-kahlo", "name": "Frida Kahlo", "wiki": "Frida Kahlo", "born": 1907, "died": 1954, "region": "Latin America", "role": "Painter"}
+{"id": "chaim-weizmann", "name": "Chaim Weizmann", "wiki": "Chaim Weizmann", "born": 1874, "died": 1952, "region": "West Asia", "role": "Chemist and first president of Israel"}
+{"id": "faisal-i", "name": "Faisal I of Iraq", "wiki": "Faisal I of Iraq", "born": 1885, "died": 1933, "region": "West Asia", "role": "King of Iraq"}
+{"id": "t-e-lawrence", "name": "T. E. Lawrence", "wiki": "T. E. Lawrence", "born": 1888, "died": 1935, "region": "Europe", "role": "British officer and writer"}
+{"id": "gertrude-bell", "name": "Gertrude Bell", "wiki": "Gertrude Bell", "born": 1868, "died": 1926, "region": "Europe", "role": "Traveller, archaeologist and official"}
+{"id": "mussolini", "name": "Benito Mussolini", "wiki": "Benito Mussolini", "born": 1883, "died": 1945, "region": "Europe", "role": "Dictator of Italy"}
+{"id": "hitler", "name": "Adolf Hitler", "wiki": "Adolf Hitler", "born": 1889, "died": 1945, "region": "Europe", "role": "Dictator of Germany"}
+{"id": "franco", "name": "Francisco Franco", "wiki": "Francisco Franco", "born": 1892, "died": 1975, "region": "Europe", "role": "Dictator of Spain"}
+{"id": "ataturk", "name": "Mustafa Kemal Atatürk", "wiki": "Mustafa Kemal Atatürk", "born": 1881, "died": 1938, "region": "West Asia", "role": "First president of Turkey"}
+{"id": "reza-shah", "name": "Reza Shah", "wiki": "Reza Shah", "born": 1878, "died": 1944, "region": "West Asia", "role": "Shah of Iran"}
+{"id": "hirohito", "name": "Hirohito", "wiki": "Hirohito", "born": 1901, "died": 1989, "region": "East Asia", "role": "Emperor of Japan"}
+{"id": "douglas-macarthur", "name": "Douglas MacArthur", "wiki": "Douglas MacArthur", "born": 1880, "died": 1964, "region": "North America", "role": "American general"}
+{"id": "nehru", "name": "Jawaharlal Nehru", "wiki": "Jawaharlal Nehru", "born": 1889, "died": 1964, "region": "South Asia", "role": "First prime minister of India"}
+{"id": "indira-gandhi", "name": "Indira Gandhi", "wiki": "Indira Gandhi", "born": 1917, "died": 1984, "region": "South Asia", "role": "Prime minister of India"}
+{"id": "jinnah", "name": "Muhammad Ali Jinnah", "wiki": "Muhammad Ali Jinnah", "born": 1876, "died": 1948, "region": "South Asia", "role": "Founder of Pakistan"}
+{"id": "ambedkar", "name": "B. R. Ambedkar", "wiki": "B. R. Ambedkar", "born": 1891, "died": 1956, "region": "South Asia", "role": "Jurist and campaigner against caste"}
+{"id": "mountbatten", "name": "Lord Mountbatten", "wiki": "Louis Mountbatten, 1st Earl Mountbatten of Burma", "born": 1900, "died": 1979, "region": "Europe", "role": "Last viceroy of India"}
+{"id": "ibn-saud", "name": "Ibn Saud", "wiki": "Ibn Saud", "born": 1875, "died": 1953, "region": "West Asia", "role": "Founder of Saudi Arabia"}
+{"id": "chiang-kai-shek", "name": "Chiang Kai-shek", "wiki": "Chiang Kai-shek", "born": 1887, "died": 1975, "region": "East Asia", "role": "Leader of Nationalist China"}
+{"id": "soong-mei-ling", "name": "Soong Mei-ling", "wiki": "Soong Mei-ling", "born": 1898, "died": 2003, "region": "East Asia", "role": "First lady of Nationalist China"}
+{"id": "sun-yat-sen", "name": "Sun Yat-sen", "wiki": "Sun Yat-sen", "born": 1866, "died": 1925, "region": "East Asia", "role": "First president of the Chinese republic"}
+{"id": "mao-zedong", "name": "Mao Zedong", "wiki": "Mao Zedong", "born": 1893, "died": 1976, "region": "East Asia", "role": "Founder of the People's Republic of China"}
+{"id": "zhou-enlai", "name": "Zhou Enlai", "wiki": "Zhou Enlai", "born": 1898, "died": 1976, "region": "East Asia", "role": "First premier of the People's Republic of China"}
+{"id": "charles-de-gaulle", "name": "Charles de Gaulle", "wiki": "Charles de Gaulle", "born": 1890, "died": 1970, "region": "Europe", "role": "General and president of France"}
+{"id": "eleanor-roosevelt", "name": "Eleanor Roosevelt", "wiki": "Eleanor Roosevelt", "born": 1884, "died": 1962, "region": "North America", "role": "First lady and human rights campaigner"}
+{"id": "amelia-earhart", "name": "Amelia Earhart", "wiki": "Amelia Earhart", "born": 1897, "died": 1937, "region": "North America", "role": "Aviator"}
+{"id": "rosa-parks", "name": "Rosa Parks", "wiki": "Rosa Parks", "born": 1913, "died": 2005, "region": "North America", "role": "Civil rights activist"}
+{"id": "dwight-eisenhower", "name": "Dwight D. Eisenhower", "wiki": "Dwight D. Eisenhower", "born": 1890, "died": 1969, "region": "North America", "role": "General and president of the United States"}
+{"id": "khrushchev", "name": "Nikita Khrushchev", "wiki": "Nikita Khrushchev", "born": 1894, "died": 1971, "region": "Europe", "role": "Soviet leader"}
+{"id": "john-f-kennedy", "name": "John F. Kennedy", "wiki": "John F. Kennedy", "born": 1917, "died": 1963, "region": "North America", "role": "President of the United States"}
+{"id": "richard-nixon", "name": "Richard Nixon", "wiki": "Richard Nixon", "born": 1913, "died": 1994, "region": "North America", "role": "President of the United States"}
+{"id": "henry-kissinger", "name": "Henry Kissinger", "wiki": "Henry Kissinger", "born": 1923, "died": 2023, "region": "North America", "role": "American diplomat"}
+{"id": "anwar-sadat", "name": "Anwar Sadat", "wiki": "Anwar Sadat", "born": 1918, "died": 1981, "region": "North Africa", "role": "President of Egypt"}
+{"id": "gamal-abdel-nasser", "name": "Gamal Abdel Nasser", "wiki": "Gamal Abdel Nasser", "born": 1918, "died": 1970, "region": "North Africa", "role": "President of Egypt"}
+{"id": "josip-broz-tito", "name": "Josip Broz Tito", "wiki": "Josip Broz Tito", "born": 1892, "died": 1980, "region": "Europe", "role": "President of Yugoslavia"}
+{"id": "jomo-kenyatta", "name": "Jomo Kenyatta", "wiki": "Jomo Kenyatta", "born": 1897, "died": 1978, "region": "Sub-Saharan Africa", "role": "First president of Kenya", "bornCirca": true}
+{"id": "haile-selassie", "name": "Haile Selassie", "wiki": "Haile Selassie", "born": 1892, "died": 1975, "region": "Sub-Saharan Africa", "role": "Emperor of Ethiopia"}
+{"id": "fidel-castro", "name": "Fidel Castro", "wiki": "Fidel Castro", "born": 1926, "died": 2016, "region": "Latin America", "role": "Leader of Cuba"}
+{"id": "che-guevara", "name": "Che Guevara", "wiki": "Che Guevara", "born": 1928, "died": 1967, "region": "Latin America", "role": "Revolutionary"}
+{"id": "lee-kuan-yew", "name": "Lee Kuan Yew", "wiki": "Lee Kuan Yew", "born": 1923, "died": 2015, "region": "Southeast Asia", "role": "First prime minister of Singapore"}
+{"id": "sukarno", "name": "Sukarno", "wiki": "Sukarno", "born": 1901, "died": 1970, "region": "Southeast Asia", "role": "First president of Indonesia"}
+{"id": "golda-meir", "name": "Golda Meir", "wiki": "Golda Meir", "born": 1898, "died": 1978, "region": "West Asia", "role": "Prime minister of Israel"}
+{"id": "ben-gurion", "name": "David Ben-Gurion", "wiki": "David Ben-Gurion", "born": 1886, "died": 1973, "region": "West Asia", "role": "First prime minister of Israel"}
+{"id": "menachem-begin", "name": "Menachem Begin", "wiki": "Menachem Begin", "born": 1913, "died": 1992, "region": "West Asia", "role": "Prime minister of Israel"}
+{"id": "martin-luther-king-jr", "name": "Martin Luther King Jr.", "wiki": "Martin Luther King Jr.", "born": 1929, "died": 1968, "region": "North America", "role": "Civil rights leader"}
+{"id": "malcolm-x", "name": "Malcolm X", "wiki": "Malcolm X", "born": 1925, "died": 1965, "region": "North America", "role": "Black nationalist leader"}
+{"id": "muhammad-ali", "name": "Muhammad Ali", "wiki": "Muhammad Ali", "born": 1942, "died": 2016, "region": "North America", "role": "Boxer"}
+{"id": "w-e-b-du-bois", "name": "W. E. B. Du Bois", "wiki": "W. E. B. Du Bois", "born": 1868, "died": 1963, "region": "North America", "role": "Historian and civil rights leader"}
+{"id": "jimmy-carter", "name": "Jimmy Carter", "wiki": "Jimmy Carter", "born": 1924, "died": 2024, "region": "North America", "role": "President of the United States"}
+{"id": "deng-xiaoping", "name": "Deng Xiaoping", "wiki": "Deng Xiaoping", "born": 1904, "died": 1997, "region": "East Asia", "role": "Leader of China"}
+{"id": "ronald-reagan", "name": "Ronald Reagan", "wiki": "Ronald Reagan", "born": 1911, "died": 2004, "region": "North America", "role": "President of the United States"}
+{"id": "gorbachev", "name": "Mikhail Gorbachev", "wiki": "Mikhail Gorbachev", "born": 1931, "died": 2022, "region": "Europe", "role": "Last leader of the Soviet Union"}
+{"id": "mother-teresa", "name": "Mother Teresa", "wiki": "Mother Teresa", "born": 1910, "died": 1997, "region": "South Asia", "role": "Catholic nun and founder of a charity"}
+{"id": "john-paul-ii", "name": "John Paul II", "wiki": "Pope John Paul II", "born": 1920, "died": 2005, "region": "Europe", "role": "Pope"}
+{"id": "desmond-tutu", "name": "Desmond Tutu", "wiki": "Desmond Tutu", "born": 1931, "died": 2021, "region": "Sub-Saharan Africa", "role": "Archbishop and campaigner against apartheid"}
+{"id": "nelson-mandela", "name": "Nelson Mandela", "wiki": "Nelson Mandela", "born": 1918, "died": 2013, "region": "Sub-Saharan Africa", "role": "President of South Africa"}
+{"id": "oliver-tambo", "name": "Oliver Tambo", "wiki": "Oliver Tambo", "born": 1917, "died": 1993, "region": "Sub-Saharan Africa", "role": "President of the African National Congress"}
+{"id": "princess-diana", "name": "Diana, Princess of Wales", "wiki": "Diana, Princess of Wales", "born": 1961, "died": 1997, "region": "Europe", "role": "Princess and charity campaigner"}

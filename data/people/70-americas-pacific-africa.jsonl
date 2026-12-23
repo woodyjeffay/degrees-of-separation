@@ -1,0 +1,102 @@
+{"id": "moctezuma-ii", "name": "Moctezuma II", "wiki": "Moctezuma II", "born": 1466, "died": 1520, "bornCirca": true, "region": "Latin America", "role": "Aztec emperor"}
+{"id": "la-malinche", "name": "Malintzin", "wiki": "La Malinche", "born": 1496, "died": 1529, "bornCirca": true, "diedCirca": true, "region": "Latin America", "role": "Nahua interpreter for Cortés"}
+{"id": "cuauhtemoc", "name": "Cuauhtémoc", "wiki": "Cuauhtémoc", "born": 1495, "died": 1525, "bornCirca": true, "region": "Latin America", "role": "Last Aztec emperor"}
+{"id": "bernal-diaz", "name": "Bernal Díaz del Castillo", "wiki": "Bernal Díaz del Castillo", "born": 1492, "died": 1584, "bornCirca": true, "region": "Latin America", "role": "Soldier and chronicler of the conquest of Mexico"}
+{"id": "bartolome-casas", "name": "Bartolomé de las Casas", "wiki": "Bartolomé de las Casas", "born": 1484, "died": 1566, "region": "Latin America", "role": "Friar who defended Indigenous people"}
+{"id": "christopher-columbus", "name": "Christopher Columbus", "wiki": "Christopher Columbus", "born": 1451, "died": 1506, "bornCirca": true, "region": "Europe", "role": "Genoese navigator"}
+{"id": "isabella-castile", "name": "Isabella I of Castile", "wiki": "Isabella I of Castile", "born": 1451, "died": 1504, "region": "Europe", "role": "Queen of Castile"}
+{"id": "catherine-aragon", "name": "Catherine of Aragon", "wiki": "Catherine of Aragon", "born": 1485, "died": 1536, "region": "Europe", "role": "Queen of England, first wife of Henry VIII"}
+{"id": "francisco-pizarro", "name": "Francisco Pizarro", "wiki": "Francisco Pizarro", "born": 1471, "died": 1541, "bornCirca": true, "region": "Latin America", "role": "Spanish conqueror of Peru"}
+{"id": "atahualpa", "name": "Atahualpa", "wiki": "Atahualpa", "born": 1497, "died": 1533, "bornCirca": true, "region": "Latin America", "role": "Inca emperor"}
+{"id": "powhatan", "name": "Powhatan", "wiki": "Powhatan (Native American leader)", "born": 1540, "died": 1618, "bornCirca": true, "region": "North America", "role": "Paramount chief in Tidewater Virginia"}
+{"id": "pocahontas", "name": "Pocahontas", "wiki": "Pocahontas", "born": 1595, "died": 1617, "bornCirca": true, "region": "North America", "role": "Daughter of Powhatan"}
+{"id": "john-smith", "name": "John Smith", "wiki": "John Smith (explorer)", "born": 1580, "died": 1631, "region": "Europe", "role": "English soldier and Virginia colonist"}
+{"id": "john-rolfe", "name": "John Rolfe", "wiki": "John Rolfe", "born": 1585, "died": 1622, "bornCirca": true, "region": "North America", "role": "Virginia tobacco planter"}
+{"id": "anne-denmark", "name": "Anne of Denmark", "wiki": "Anne of Denmark", "born": 1574, "died": 1619, "region": "Europe", "role": "Queen of Scotland and England"}
+{"id": "squanto", "name": "Tisquantum (Squanto)", "wiki": "Squanto", "born": 1580, "died": 1622, "bornCirca": true, "region": "North America", "role": "Patuxet interpreter at Plymouth"}
+{"id": "massasoit", "name": "Massasoit", "wiki": "Massasoit", "born": 1581, "died": 1661, "bornCirca": true, "region": "North America", "role": "Wampanoag leader"}
+{"id": "metacom", "name": "Metacom (King Philip)", "wiki": "Metacomet", "born": 1638, "died": 1676, "bornCirca": true, "region": "North America", "role": "Wampanoag leader in King Philip's War"}
+{"id": "edward-winslow", "name": "Edward Winslow", "wiki": "Edward Winslow", "born": 1595, "died": 1655, "region": "North America", "role": "Governor of Plymouth Colony"}
+{"id": "william-bradford", "name": "William Bradford", "wiki": "William Bradford (governor)", "born": 1590, "died": 1657, "bornCirca": true, "region": "North America", "role": "Governor of Plymouth Colony"}
+{"id": "william-laud", "name": "William Laud", "wiki": "William Laud", "born": 1573, "died": 1645, "region": "Europe", "role": "Archbishop of Canterbury"}
+{"id": "roger-williams", "name": "Roger Williams", "wiki": "Roger Williams", "born": 1603, "died": 1683, "bornCirca": true, "region": "North America", "role": "Founder of Rhode Island"}
+{"id": "john-adams", "name": "John Adams", "wiki": "John Adams", "born": 1735, "died": 1826, "region": "North America", "role": "Second president of the United States"}
+{"id": "abigail-adams", "name": "Abigail Adams", "wiki": "Abigail Adams", "born": 1744, "died": 1818, "region": "North America", "role": "Letter writer and first lady"}
+{"id": "alexander-hamilton", "name": "Alexander Hamilton", "wiki": "Alexander Hamilton", "born": 1755, "died": 1804, "bornCirca": true, "region": "North America", "role": "First US treasury secretary"}
+{"id": "joseph-brant", "name": "Joseph Brant (Thayendanegea)", "wiki": "Joseph Brant", "born": 1743, "died": 1807, "region": "North America", "role": "Mohawk leader"}
+{"id": "red-jacket", "name": "Red Jacket (Sagoyewatha)", "wiki": "Red Jacket", "born": 1750, "died": 1830, "bornCirca": true, "region": "North America", "role": "Seneca orator"}
+{"id": "cornplanter", "name": "Cornplanter", "wiki": "Cornplanter", "born": 1732, "died": 1836, "bornCirca": true, "region": "North America", "role": "Seneca war chief and diplomat"}
+{"id": "andrew-jackson", "name": "Andrew Jackson", "wiki": "Andrew Jackson", "born": 1767, "died": 1845, "region": "North America", "role": "Seventh president of the United States"}
+{"id": "black-hawk", "name": "Black Hawk", "wiki": "Black Hawk (Sauk leader)", "born": 1767, "died": 1838, "region": "North America", "role": "Sauk war leader"}
+{"id": "phillis-wheatley", "name": "Phillis Wheatley", "wiki": "Phillis Wheatley", "born": 1753, "died": 1784, "bornCirca": true, "region": "North America", "role": "Poet, first African American to publish a book of verse"}
+{"id": "sally-hemings", "name": "Sally Hemings", "wiki": "Sally Hemings", "born": 1773, "died": 1835, "bornCirca": true, "region": "North America", "role": "Woman enslaved by Thomas Jefferson"}
+{"id": "meriwether-lewis", "name": "Meriwether Lewis", "wiki": "Meriwether Lewis", "born": 1774, "died": 1809, "region": "North America", "role": "Explorer of the American West"}
+{"id": "william-clark", "name": "William Clark", "wiki": "William Clark", "born": 1770, "died": 1838, "region": "North America", "role": "Explorer of the American West"}
+{"id": "sacagawea", "name": "Sacagawea", "wiki": "Sacagawea", "born": 1788, "died": 1812, "bornCirca": true, "region": "North America", "role": "Shoshone interpreter with Lewis and Clark"}
+{"id": "tecumseh", "name": "Tecumseh", "wiki": "Tecumseh", "born": 1768, "died": 1813, "bornCirca": true, "region": "North America", "role": "Shawnee leader"}
+{"id": "isaac-brock", "name": "Isaac Brock", "wiki": "Isaac Brock", "born": 1769, "died": 1812, "region": "Europe", "role": "British general in Canada"}
+{"id": "william-henry-harrison", "name": "William Henry Harrison", "wiki": "William Henry Harrison", "born": 1773, "died": 1841, "region": "North America", "role": "Ninth president of the United States"}
+{"id": "francisco-miranda", "name": "Francisco de Miranda", "wiki": "Francisco de Miranda", "born": 1750, "died": 1816, "region": "Latin America", "role": "Venezuelan revolutionary"}
+{"id": "simon-bolivar", "name": "Simón Bolívar", "wiki": "Simón Bolívar", "born": 1783, "died": 1830, "region": "Latin America", "role": "Liberator of northern South America"}
+{"id": "jose-san-martin", "name": "José de San Martín", "wiki": "José de San Martín", "born": 1778, "died": 1850, "region": "Latin America", "role": "Liberator of Argentina, Chile and Peru"}
+{"id": "toussaint-louverture", "name": "Toussaint Louverture", "wiki": "Toussaint Louverture", "born": 1743, "died": 1803, "region": "Latin America", "role": "Leader of the Haitian Revolution"}
+{"id": "isaac-louverture", "name": "Isaac Louverture", "wiki": "Isaac Louverture", "born": 1784, "died": 1854, "bornCirca": true, "diedCirca": true, "region": "Latin America", "role": "Son of Toussaint Louverture"}
+{"id": "john-brown", "name": "John Brown", "wiki": "John Brown (abolitionist)", "born": 1800, "died": 1859, "region": "North America", "role": "Militant abolitionist"}
+{"id": "harriet-beecher-stowe", "name": "Harriet Beecher Stowe", "wiki": "Harriet Beecher Stowe", "born": 1811, "died": 1896, "region": "North America", "role": "Author of Uncle Tom's Cabin"}
+{"id": "harriet-tubman", "name": "Harriet Tubman", "wiki": "Harriet Tubman", "born": 1820, "died": 1913, "bornCirca": true, "region": "North America", "role": "Rescuer of enslaved people"}
+{"id": "wendell-phillips", "name": "Wendell Phillips", "wiki": "Wendell Phillips", "born": 1811, "died": 1884, "region": "North America", "role": "Abolitionist orator"}
+{"id": "ulysses-grant", "name": "Ulysses S. Grant", "wiki": "Ulysses S. Grant", "born": 1822, "died": 1885, "region": "North America", "role": "Union general and US president"}
+{"id": "robert-e-lee", "name": "Robert E. Lee", "wiki": "Robert E. Lee", "born": 1807, "died": 1870, "region": "North America", "role": "Confederate general"}
+{"id": "elizabeth-keckley", "name": "Elizabeth Keckley", "wiki": "Elizabeth Keckley", "born": 1818, "died": 1907, "region": "North America", "role": "Dressmaker and memoirist"}
+{"id": "mary-todd-lincoln", "name": "Mary Todd Lincoln", "wiki": "Mary Todd Lincoln", "born": 1818, "died": 1882, "region": "North America", "role": "First lady of the United States"}
+{"id": "sojourner-truth", "name": "Sojourner Truth", "wiki": "Sojourner Truth", "born": 1797, "died": 1883, "bornCirca": true, "region": "North America", "role": "Abolitionist and preacher"}
+{"id": "susan-b-anthony", "name": "Susan B. Anthony", "wiki": "Susan B. Anthony", "born": 1820, "died": 1906, "region": "North America", "role": "Campaigner for women's suffrage"}
+{"id": "grover-cleveland", "name": "Grover Cleveland", "wiki": "Grover Cleveland", "born": 1837, "died": 1908, "region": "North America", "role": "Twice president of the United States"}
+{"id": "buffalo-bill", "name": "Buffalo Bill Cody", "wiki": "Buffalo Bill", "born": 1846, "died": 1917, "region": "North America", "role": "Scout and showman"}
+{"id": "annie-oakley", "name": "Annie Oakley", "wiki": "Annie Oakley", "born": 1860, "died": 1926, "region": "North America", "role": "Sharpshooter"}
+{"id": "sitting-bull", "name": "Sitting Bull", "wiki": "Sitting Bull", "born": 1831, "died": 1890, "bornCirca": true, "region": "North America", "role": "Hunkpapa Lakota leader"}
+{"id": "geronimo", "name": "Geronimo", "wiki": "Geronimo", "born": 1829, "died": 1909, "region": "North America", "role": "Apache leader"}
+{"id": "nelson-miles", "name": "Nelson A. Miles", "wiki": "Nelson A. Miles", "born": 1839, "died": 1925, "region": "North America", "role": "US Army general"}
+{"id": "pedro-ii", "name": "Pedro II of Brazil", "wiki": "Pedro II of Brazil", "born": 1825, "died": 1891, "region": "Latin America", "role": "Last emperor of Brazil"}
+{"id": "robert-louis-stevenson", "name": "Robert Louis Stevenson", "wiki": "Robert Louis Stevenson", "born": 1850, "died": 1894, "region": "Europe", "role": "Scottish novelist who settled in Samoa"}
+{"id": "meiji", "name": "Emperor Meiji", "wiki": "Emperor Meiji", "born": 1852, "died": 1912, "region": "East Asia", "role": "Emperor of Japan"}
+{"id": "omai", "name": "Mai (Omai)", "wiki": "Omai", "born": 1751, "died": 1780, "bornCirca": true, "diedCirca": true, "region": "Oceania", "role": "Ra'iatean who visited Britain"}
+{"id": "tupaia", "name": "Tupaia", "wiki": "Tupaia (navigator)", "born": 1724, "died": 1770, "bornCirca": true, "region": "Oceania", "role": "Ra'iatean navigator and priest"}
+{"id": "bennelong", "name": "Bennelong", "wiki": "Bennelong", "born": 1764, "died": 1813, "bornCirca": true, "region": "Oceania", "role": "Wangal man who dealt with the first Sydney colonists"}
+{"id": "arthur-phillip", "name": "Arthur Phillip", "wiki": "Arthur Phillip", "born": 1738, "died": 1814, "region": "Oceania", "role": "First governor of New South Wales"}
+{"id": "john-hunter", "name": "John Hunter", "wiki": "John Hunter (Royal Navy officer)", "born": 1737, "died": 1821, "region": "Oceania", "role": "Second governor of New South Wales"}
+{"id": "matthew-flinders", "name": "Matthew Flinders", "wiki": "Matthew Flinders", "born": 1774, "died": 1814, "region": "Oceania", "role": "Navigator who charted Australia"}
+{"id": "hongi-hika", "name": "Hongi Hika", "wiki": "Hongi Hika", "born": 1772, "died": 1828, "bornCirca": true, "region": "Oceania", "role": "Ngāpuhi chief and war leader"}
+{"id": "samuel-marsden", "name": "Samuel Marsden", "wiki": "Samuel Marsden", "born": 1765, "died": 1838, "region": "Oceania", "role": "Chaplain and missionary"}
+{"id": "kamehameha-i", "name": "Kamehameha I", "wiki": "Kamehameha I", "born": 1736, "died": 1819, "bornCirca": true, "region": "Oceania", "role": "Founder of the Hawaiian kingdom"}
+{"id": "george-vancouver", "name": "George Vancouver", "wiki": "George Vancouver", "born": 1757, "died": 1798, "region": "Europe", "role": "British naval explorer"}
+{"id": "liliuokalani", "name": "Liliʻuokalani", "wiki": "Liliʻuokalani", "born": 1838, "died": 1917, "region": "Oceania", "role": "Last queen of Hawaii"}
+{"id": "kalakaua", "name": "Kalākaua", "wiki": "Kalākaua", "born": 1836, "died": 1891, "region": "Oceania", "role": "King of Hawaii"}
+{"id": "queen-emma", "name": "Queen Emma of Hawaii", "wiki": "Queen Emma of Hawaii", "born": 1836, "died": 1885, "region": "Oceania", "role": "Queen consort of Hawaii"}
+{"id": "chulalongkorn", "name": "Chulalongkorn", "wiki": "Chulalongkorn", "born": 1853, "died": 1910, "region": "Southeast Asia", "role": "King of Siam"}
+{"id": "leo-xiii", "name": "Pope Leo XIII", "wiki": "Pope Leo XIII", "born": 1810, "died": 1903, "region": "Europe", "role": "Pope"}
+{"id": "ayuba-diallo", "name": "Ayuba Suleiman Diallo", "wiki": "Ayuba Suleiman Diallo", "born": 1701, "died": 1773, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "Fulbe scholar freed from slavery"}
+{"id": "john-montagu", "name": "John Montagu, 2nd Duke of Montagu", "wiki": "John Montagu, 2nd Duke of Montagu", "born": 1690, "died": 1749, "region": "Europe", "role": "English duke and patron"}
+{"id": "ignatius-sancho", "name": "Ignatius Sancho", "wiki": "Ignatius Sancho", "born": 1729, "died": 1780, "bornCirca": true, "region": "Europe", "role": "Black British writer and shopkeeper"}
+{"id": "thomas-gainsborough", "name": "Thomas Gainsborough", "wiki": "Thomas Gainsborough", "born": 1727, "died": 1788, "region": "Europe", "role": "English painter"}
+{"id": "olaudah-equiano", "name": "Olaudah Equiano", "wiki": "Olaudah Equiano", "born": 1745, "died": 1797, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "Abolitionist writer once enslaved"}
+{"id": "mungo-park", "name": "Mungo Park", "wiki": "Mungo Park (explorer)", "born": 1771, "died": 1806, "region": "Europe", "role": "Scottish explorer of the Niger"}
+{"id": "shaka", "name": "Shaka", "wiki": "Shaka", "born": 1787, "died": 1828, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "Founder of the Zulu kingdom"}
+{"id": "henry-fynn", "name": "Henry Francis Fynn", "wiki": "Henry Francis Fynn", "born": 1803, "died": 1861, "region": "Sub-Saharan Africa", "role": "Trader among the Zulu"}
+{"id": "dingane", "name": "Dingane", "wiki": "Dingane", "born": 1795, "died": 1840, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "Zulu king, half-brother of Shaka"}
+{"id": "mpande", "name": "Mpande", "wiki": "Mpande", "born": 1798, "died": 1872, "region": "Sub-Saharan Africa", "role": "Zulu king, half-brother of Shaka"}
+{"id": "cetshwayo", "name": "Cetshwayo", "wiki": "Cetshwayo", "born": 1826, "died": 1884, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "Zulu king defeated by Britain"}
+{"id": "khama-iii", "name": "Khama III", "wiki": "Khama III", "born": 1835, "died": 1923, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "King of the Bangwato"}
+{"id": "joseph-chamberlain", "name": "Joseph Chamberlain", "wiki": "Joseph Chamberlain", "born": 1836, "died": 1914, "region": "Europe", "role": "British colonial secretary"}
+{"id": "david-livingstone", "name": "David Livingstone", "wiki": "David Livingstone", "born": 1813, "died": 1873, "region": "Europe", "role": "Missionary and explorer in Africa"}
+{"id": "henry-stanley", "name": "Henry Morton Stanley", "wiki": "Henry Morton Stanley", "born": 1841, "died": 1904, "region": "Europe", "role": "Journalist and explorer in Africa"}
+{"id": "mutesa-i", "name": "Mutesa I of Buganda", "wiki": "Mutesa I of Buganda", "born": 1837, "died": 1884, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "King of Buganda"}
+{"id": "john-speke", "name": "John Hanning Speke", "wiki": "John Hanning Speke", "born": 1827, "died": 1864, "region": "Europe", "role": "Explorer of the Nile's source"}
+{"id": "richard-burton", "name": "Richard Francis Burton", "wiki": "Richard Francis Burton", "born": 1821, "died": 1890, "region": "Europe", "role": "Explorer and translator"}
+{"id": "tippu-tip", "name": "Tippu Tip", "wiki": "Tippu Tip", "born": 1832, "died": 1905, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "Zanzibari trader in ivory and slaves"}
+{"id": "robert-moffat", "name": "Robert Moffat", "wiki": "Robert Moffat (missionary)", "born": 1795, "died": 1883, "region": "Europe", "role": "Missionary at Kuruman"}
+{"id": "mzilikazi", "name": "Mzilikazi", "wiki": "Mzilikazi", "born": 1790, "died": 1868, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "Founder of the Ndebele kingdom"}
+{"id": "samuel-crowther", "name": "Samuel Ajayi Crowther", "wiki": "Samuel Ajayi Crowther", "born": 1806, "died": 1891, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "Yoruba bishop and linguist"}
+{"id": "sarah-bonetta", "name": "Sarah Forbes Bonetta", "wiki": "Sarah Forbes Bonetta", "born": 1843, "died": 1880, "bornCirca": true, "region": "Sub-Saharan Africa", "role": "Yoruba girl taken from Dahomey, goddaughter of Queen Victoria"}
+{"id": "menelik-ii", "name": "Menelik II", "wiki": "Menelik II", "born": 1844, "died": 1913, "region": "Sub-Saharan Africa", "role": "Emperor of Ethiopia"}
+{"id": "robert-skinner", "name": "Robert P. Skinner", "wiki": "Robert Peet Skinner", "born": 1866, "died": 1960, "region": "North America", "role": "US diplomat, first envoy to Ethiopia"}

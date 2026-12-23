@@ -1,0 +1,88 @@
+{"a": "cleopatra", "b": "julius-caesar", "verdict": "keep"}
+{"a": "cleopatra", "b": "mark-antony", "verdict": "keep"}
+{"a": "cleopatra", "b": "cicero", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "explain": "Cicero complained of the queen's haughtiness at her villa across the Tiber, but his letter does not say outright that he met her there."}, "why": "Att. 15.15 shows dealings through Ammonius and a promise, and one face-to-face visit by Sara, not by the queen. A personal meeting is a common inference that the letter does not state."}
+{"a": "cleopatra", "b": "herod-great", "verdict": "keep"}
+{"a": "herod-great", "b": "mark-antony", "verdict": "keep"}
+{"a": "herod-great", "b": "augustus", "verdict": "keep"}
+{"a": "herod-great", "b": "marcus-agrippa", "verdict": "keep"}
+{"a": "augustus", "b": "marcus-agrippa", "verdict": "change", "kind": "source", "set": {"locator": "2.90 and 2.93"}, "why": "Ch. 90 gives the friendship and offices only; the marriage to Julia is in ch. 93."}
+{"a": "augustus", "b": "livia", "verdict": "keep"}
+{"a": "augustus", "b": "tiberius", "verdict": "change", "kind": "overstated", "set": {"place": "Naples", "locator": "ch. 97–98", "explain": "In the last weeks of his life Augustus watched games at Naples and then set out with Tiberius to see him on his way to the Balkans.", "terms": ["crossed over to Naples", "started with Tiberius for his destination"]}, "why": "The deathbed talk is contested: Tacitus (Annals 1.5) says it was unclear whether Tiberius found Augustus alive. The journey together just before is in the same passage and in Velleius 2.123, who was a contemporary."}
+{"a": "julius-caesar", "b": "augustus", "verdict": "keep"}
+{"a": "julius-caesar", "b": "cicero", "verdict": "keep"}
+{"a": "julius-caesar", "b": "pompey", "verdict": "keep"}
+{"a": "julius-caesar", "b": "mark-antony", "verdict": "change", "kind": "overstated", "set": {"locator": "Philippic 2.85–87", "explain": "At the Lupercalia festival Antony put a crown on Caesar's head in front of the Roman crowd, and Caesar rejected it.", "terms": ["you display a diadem", "groan over the whole forum", "You placed the diadem"]}, "why": "The locator named no speech, and the sentence left out that Caesar refused the crown, which Cicero says in the same passage."}
+{"a": "cicero", "b": "augustus", "verdict": "keep"}
+{"a": "cicero", "b": "marcus-brutus", "verdict": "keep"}
+{"a": "cicero", "b": "pompey", "verdict": "keep"}
+{"a": "cicero", "b": "posidonius", "verdict": "change", "kind": "source", "set": {"locator": "On the Nature of the Gods 1.3 (1.6), in the same volume", "explain": "Cicero names Posidonius among the philosophers who taught him and talked with him daily.", "terms": ["conversed daily with me", "Antiochus, and Posidonius", "under whom I was bred"]}, "why": "Tusculans 2.61 says only that he had often seen him. The same volume has Cicero's own statement that Posidonius taught him. Neither passage names Rhodes or a year, so the date stays an estimate."}
+{"a": "pompey", "b": "posidonius", "verdict": "keep"}
+{"a": "posidonius", "b": "panaetius", "verdict": "keep"}
+{"a": "panaetius", "b": "scipio-aemilianus", "verdict": "keep"}
+{"a": "scipio-aemilianus", "b": "ptolemy-viii", "verdict": "keep"}
+{"a": "scipio-aemilianus", "b": "polybius", "verdict": "keep"}
+{"a": "scipio-aemilianus", "b": "jugurtha", "verdict": "keep"}
+{"a": "jugurtha", "b": "sulla", "verdict": "keep"}
+{"a": "jugurtha", "b": "gaius-marius", "verdict": "keep"}
+{"a": "gaius-marius", "b": "sulla", "verdict": "change", "kind": "date", "set": {"start": -107, "end": -106, "circa": true}, "why": "Sallust puts Sulla's arrival during the siege of the fort near the Muluccha, usually dated to 106 BC, though he was quaestor for 107."}
+{"a": "sulla", "b": "pompey", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "start": -83, "end": -81, "explain": "Pompey joined Sulla with three legions, won battles for his side and was hailed by him as Magnus, the Great."}, "why": "The article gives an alliance and a greeting but describes no meeting. The detailed meeting scene is in Plutarch, over 150 years later, and Diodorus 38.10 mentions a letter."}
+{"a": "polybius", "b": "masinissa", "verdict": "keep"}
+{"a": "masinissa", "b": "scipio-africanus", "verdict": "keep"}
+{"a": "scipio-africanus", "b": "hannibal", "verdict": "keep"}
+{"a": "hannibal", "b": "antiochus-iii", "verdict": "keep"}
+{"a": "antiochus-iii", "b": "demetrius-i-bactria", "verdict": "keep"}
+{"a": "tiberius", "b": "caligula", "verdict": "keep"}
+{"a": "tiberius", "b": "herod-agrippa", "verdict": "keep"}
+{"a": "caligula", "b": "herod-agrippa", "verdict": "keep"}
+{"a": "claudius", "b": "herod-agrippa", "verdict": "keep"}
+{"a": "caligula", "b": "claudius", "verdict": "change", "kind": "overstated", "set": {"locator": "ch. 7", "explain": "Caligula shared the consulship with his uncle Claudius for two months and had him preside at games in his place."}, "why": "Ch. 8 describes mockery at dinners but does not say they were Caligula's dinners."}
+{"a": "caligula", "b": "philo", "verdict": "keep"}
+{"a": "claudius", "b": "agrippina-younger", "verdict": "keep"}
+{"a": "agrippina-younger", "b": "nero", "verdict": "keep"}
+{"a": "nero", "b": "seneca", "verdict": "keep"}
+{"a": "nero", "b": "vespasian", "verdict": "keep"}
+{"a": "seneca", "b": "gallio", "verdict": "keep"}
+{"a": "gallio", "b": "paul-apostle", "verdict": "keep"}
+{"a": "paul-apostle", "b": "peter-apostle", "verdict": "keep"}
+{"a": "peter-apostle", "b": "jesus", "verdict": "keep"}
+{"a": "jesus", "b": "pontius-pilate", "verdict": "keep"}
+{"a": "paul-apostle", "b": "herod-agrippa-ii", "verdict": "keep"}
+{"a": "paul-apostle", "b": "berenice-judaea", "verdict": "keep"}
+{"a": "berenice-judaea", "b": "titus", "verdict": "keep"}
+{"a": "josephus", "b": "vespasian", "verdict": "keep"}
+{"a": "josephus", "b": "titus", "verdict": "keep"}
+{"a": "vespasian", "b": "titus", "verdict": "keep"}
+{"a": "vespasian", "b": "domitian", "verdict": "keep"}
+{"a": "titus", "b": "domitian", "verdict": "keep"}
+{"a": "domitian", "b": "agricola", "verdict": "change", "kind": "overstated", "set": {"explain": "Domitian received Agricola at the palace by night with a brief embrace and no conversation when he returned from Britain."}, "why": "The passage says not a word was spoken; it does not mention thanks."}
+{"a": "agricola", "b": "tacitus", "verdict": "keep"}
+{"a": "tacitus", "b": "pliny-younger", "verdict": "keep"}
+{"a": "pliny-younger", "b": "suetonius", "verdict": "keep"}
+{"a": "hadrian", "b": "antoninus-pius", "verdict": "keep"}
+{"a": "antoninus-pius", "b": "marcus-aurelius", "verdict": "keep"}
+{"a": "marcus-aurelius", "b": "fronto", "verdict": "keep"}
+{"a": "lucius-verus", "b": "fronto", "verdict": "keep"}
+{"a": "marcus-aurelius", "b": "lucius-verus", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "The passage gives the shared rule and the marriage tie, but describes no meeting."}
+{"a": "marcus-aurelius", "b": "galen", "verdict": "change", "kind": "overstated", "set": {"explain": "The emperor called Galen to Aquileia, returned to Rome with him and was reluctantly persuaded not to take him to war."}, "why": "The article does not say that Galen treated Marcus."}
+{"a": "commodus", "b": "galen", "verdict": "keep"}
+{"a": "marcus-aurelius", "b": "herodes-atticus", "verdict": "keep"}
+{"a": "marcus-aurelius", "b": "aelius-aristides", "verdict": "keep"}
+{"a": "aelius-aristides", "b": "damianus", "verdict": "keep"}
+{"a": "damianus", "b": "philostratus", "verdict": "keep"}
+{"a": "philostratus", "b": "julia-domna", "verdict": "keep"}
+{"a": "julia-domna", "b": "septimius-severus", "verdict": "keep"}
+{"a": "julia-domna", "b": "caracalla", "verdict": "keep"}
+{"a": "julia-domna", "b": "julia-maesa", "verdict": "keep"}
+{"a": "julia-maesa", "b": "julia-mamaea", "verdict": "keep"}
+{"a": "septimius-severus", "b": "caracalla", "verdict": "keep"}
+{"a": "septimius-severus", "b": "cassius-dio", "verdict": "keep"}
+{"a": "caracalla", "b": "cassius-dio", "verdict": "keep"}
+{"a": "origen", "b": "ammonius-saccas", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "explain": "Porphyry says Origen attended the lectures of Ammonius, but Eusebius disputes parts of his account and scholars debate which Origen and which Ammonius are meant."}, "why": "Porphyry is quoted by Eusebius, who contradicts him about both men in the same chapter. Whether this is the same Origen and the same Ammonius is a long-running scholarly debate."}
+{"a": "ammonius-saccas", "b": "plotinus", "verdict": "keep"}
+{"a": "plotinus", "b": "porphyry", "verdict": "keep"}
+{"a": "longinus", "b": "porphyry", "verdict": "keep"}
+{"a": "plotinus", "b": "gallienus", "verdict": "keep"}
+{"a": "gallienus", "b": "valerian", "verdict": "keep"}
+{"a": "valerian", "b": "shapur-i", "verdict": "keep"}
+{"a": "shapur-i", "b": "mani", "verdict": "change", "kind": "legend", "set": {"start": 240, "end": 243, "explain": "Mani began to preach his new religion at the court of Shapur early in the king's reign."}, "why": "The article itself marks the coronation-day date as a story, and the year of the coronation is debated, so the claim and the exact year should go."}
+{"a": "aurelian", "b": "zenobia", "verdict": "keep"}

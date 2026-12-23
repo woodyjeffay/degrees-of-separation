@@ -1,0 +1,88 @@
+{"a": "longinus", "b": "zenobia", "verdict": "keep"}
+{"a": "origen", "b": "dionysius-alexandria", "verdict": "keep"}
+{"a": "dionysius-alexandria", "b": "faustus-alexandria", "verdict": "keep"}
+{"a": "faustus-alexandria", "b": "peter-alexandria", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "explain": "Eusebius lists a priest named Faustus with Bishop Peter in the persecution. He is probably, but not certainly, the Faustus who stood trial with Dionysius over forty years earlier."}, "why": "Eusebius never says the Faustus of 8.13 is the deacon of 7.11. The standard annotated translation (McGiffert, note on 8.13) calls it probable but says it 'cannot be insisted upon'. No contact with Peter is described either."}
+{"a": "peter-alexandria", "b": "arius", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "explain": "Sozomen, writing over a century later, says Peter made Arius a deacon and then threw him out in a row over the Melitians. Modern historians doubt that story."}, "why": "Only Sozomen (c. 443) ties Arius to Peter through the Melitian quarrel; the NPNF note says no one else suggests that early link, and Rowan Williams (1986) rejects Arius's part in it."}
+{"a": "arius", "b": "alexander-alexandria", "verdict": "keep"}
+{"a": "arius", "b": "constantine", "verdict": "keep"}
+{"a": "alexander-alexandria", "b": "athanasius", "verdict": "keep"}
+{"a": "athanasius", "b": "constantine", "verdict": "keep"}
+{"a": "athanasius", "b": "constantius-ii", "verdict": "keep"}
+{"a": "athanasius", "b": "anthony-great", "verdict": "keep"}
+{"a": "eusebius-caesarea", "b": "pamphilus", "verdict": "keep"}
+{"a": "eusebius-caesarea", "b": "constantine", "verdict": "keep"}
+{"a": "constantine", "b": "diocletian", "verdict": "keep"}
+{"a": "constantine", "b": "constantius-i", "verdict": "change", "kind": "overstated", "set": {"start": 305, "explain": "Constantine rejoined his father Constantius shortly before he died and succeeded him. Eusebius sets the reunion at the deathbed, but another early account has them meet earlier, in Gaul."}, "why": "The Origo Constantini (Excerpta Valesiana 2.4) has Constantine reach his father at Boulogne before the Pictish campaign, so the deathbed leap from the couch is not safe as fact. The meeting itself is."}
+{"a": "lactantius", "b": "crispus", "verdict": "keep"}
+{"a": "crispus", "b": "constantine", "verdict": "keep"}
+{"a": "iamblichus", "b": "aedesius", "verdict": "keep"}
+{"a": "aedesius", "b": "julian", "verdict": "keep"}
+{"a": "julian", "b": "maximus-ephesus", "verdict": "keep"}
+{"a": "julian", "b": "valentinian-i", "verdict": "keep"}
+{"a": "valentinian-i", "b": "valens", "verdict": "keep"}
+{"a": "valentinian-i", "b": "gratian", "verdict": "keep"}
+{"a": "gratian", "b": "theodosius-i", "verdict": "keep"}
+{"a": "gratian", "b": "ausonius", "verdict": "keep"}
+{"a": "basil-great", "b": "gregory-nazianzus", "verdict": "keep"}
+{"a": "basil-great", "b": "valens", "verdict": "keep"}
+{"a": "libanius", "b": "john-chrysostom", "verdict": "keep"}
+{"a": "john-chrysostom", "b": "aelia-eudoxia", "verdict": "keep"}
+{"a": "john-chrysostom", "b": "theodosius-ii", "verdict": "remove", "kind": "no-meeting", "why": "The exchange in 6.11 is between Eudoxia and John. Theodosius was an infant laid at John's knees as part of her plea and did not interact with him."}
+{"a": "pulcheria", "b": "theodosius-ii", "verdict": "keep"}
+{"a": "ambrose", "b": "theodosius-i", "verdict": "keep"}
+{"a": "ambrose", "b": "augustine", "verdict": "keep"}
+{"a": "augustine", "b": "monica", "verdict": "keep"}
+{"a": "ambrose", "b": "monica", "verdict": "keep"}
+{"a": "jerome", "b": "gregory-nazianzus", "verdict": "keep"}
+{"a": "jerome", "b": "damasus-i", "verdict": "keep"}
+{"a": "jerome", "b": "paula-rome", "verdict": "keep"}
+{"a": "jerome", "b": "marcella", "verdict": "keep"}
+{"a": "theodosius-i", "b": "honorius", "verdict": "keep"}
+{"a": "theodosius-i", "b": "stilicho", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "locator": "4.57 and 4.59", "explain": "Stilicho was one of Theodosius's top generals and had married his niece. The emperor left him in command in the West and as guardian of his son Honorius."}, "why": "The passage gives an appointment and a marriage tie, but describes no meeting."}
+{"a": "stilicho", "b": "honorius", "verdict": "keep"}
+{"a": "honorius", "b": "galla-placidia", "verdict": "keep"}
+{"a": "galla-placidia", "b": "ataulf", "verdict": "keep"}
+{"a": "galla-placidia", "b": "valentinian-iii", "verdict": "keep"}
+{"a": "galla-placidia", "b": "aetius", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "explain": "Procopius, over a century later, says Aetius told Placidia that his rival Boniface was plotting to seize Africa. Aetius was probably in Gaul at the time."}, "why": "Bury (Later Roman Empire, ch. 8, note 21) rejects the scene: Aetius was 'almost certainly in Gaul' in 427, and the contemporary chronicler Prosper does not give Aetius this part."}
+{"a": "valentinian-iii", "b": "theodosius-ii", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "explain": "Valentinian travelled to Constantinople, the capital of his cousin Theodosius, and married his daughter there."}, "why": "The consultation in 7.44 was by message. The trip and wedding make a meeting hard to doubt, but Socrates does not describe one."}
+{"a": "priscus", "b": "attila", "verdict": "keep"}
+{"a": "priscus", "b": "orestes-general", "verdict": "keep"}
+{"a": "orestes-general", "b": "attila", "verdict": "keep"}
+{"a": "attila", "b": "pope-leo-i", "verdict": "keep"}
+{"a": "orestes-general", "b": "romulus-augustulus", "verdict": "keep"}
+{"a": "romulus-augustulus", "b": "odoacer", "verdict": "keep"}
+{"a": "odoacer", "b": "theodoric", "verdict": "keep"}
+{"a": "theodoric", "b": "zeno-emperor", "verdict": "keep"}
+{"a": "zeno-emperor", "b": "ariadne", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "The passage gives the marriage but no meeting."}
+{"a": "ammianus", "b": "ursicinus", "verdict": "keep"}
+{"a": "ursicinus", "b": "constantius-ii", "verdict": "keep"}
+{"a": "socrates", "b": "plato", "verdict": "keep"}
+{"a": "socrates", "b": "xenophon", "verdict": "keep"}
+{"a": "socrates", "b": "critias", "verdict": "keep"}
+{"a": "socrates", "b": "alcibiades", "verdict": "keep"}
+{"a": "alcibiades", "b": "pericles", "verdict": "keep"}
+{"a": "alcibiades", "b": "tissaphernes", "verdict": "keep"}
+{"a": "tissaphernes", "b": "cyrus-younger", "verdict": "keep"}
+{"a": "xenophon", "b": "cyrus-younger", "verdict": "keep"}
+{"a": "cyrus-younger", "b": "artaxerxes-ii", "verdict": "keep"}
+{"a": "ctesias", "b": "artaxerxes-ii", "verdict": "keep"}
+{"a": "lysander", "b": "cyrus-younger", "verdict": "keep"}
+{"a": "lysander", "b": "agesilaus", "verdict": "keep"}
+{"a": "agesilaus", "b": "pharnabazus", "verdict": "keep"}
+{"a": "agesilaus", "b": "xenophon", "verdict": "keep"}
+{"a": "plato", "b": "aristotle", "verdict": "keep"}
+{"a": "aristotle", "b": "alexander-great", "verdict": "keep"}
+{"a": "philip-ii", "b": "alexander-great", "verdict": "keep"}
+{"a": "aeschines", "b": "alexander-great", "verdict": "remove", "kind": "no-meeting", "why": "In the very next section (1.169) Aeschines says he has had no conversation with Alexander because of his youth. 1.168 only reports Demosthenes's story of the boy performing at a banquet."}
+{"a": "aeschines", "b": "philip-ii", "verdict": "keep"}
+{"a": "demosthenes", "b": "philip-ii", "verdict": "keep"}
+{"a": "aeschines", "b": "demosthenes", "verdict": "keep"}
+{"a": "alexander-great", "b": "ptolemy-i", "verdict": "keep"}
+{"a": "themistocles", "b": "aristides", "verdict": "keep"}
+{"a": "xerxes", "b": "artemisia", "verdict": "keep"}
+{"a": "xerxes", "b": "artaxerxes-i", "verdict": "keep"}
+{"a": "themistocles", "b": "artaxerxes-i", "verdict": "keep"}
+{"a": "artaxerxes-i", "b": "nehemiah", "verdict": "keep"}
+{"a": "claudius", "b": "herod-agrippa-ii", "verdict": "keep"}
+{"a": "herod-agrippa", "b": "berenice-judaea", "verdict": "keep"}
+{"a": "herod-agrippa-ii", "b": "berenice-judaea", "verdict": "keep"}

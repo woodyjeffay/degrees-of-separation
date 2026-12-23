@@ -1,0 +1,84 @@
+{"a":"cleopatra","b":"augustus","verdict":"keep"}
+{"a":"augustus","b":"claudius","verdict":"keep"}
+{"a":"claudius","b":"vespasian","verdict":"change","kind":"grade","set":{"grade":"near-certain","explain":"Vespasian commanded a legion in the invasion of Britain, and Suetonius says part of his fighting was done under Claudius's own leadership."},"why":"Suet. Vesp. 4 describes service partly under the emperor himself, not a meeting. An army shared by two men is not enough for documented."}
+{"a":"vespasian","b":"pliny-elder","verdict":"keep"}
+{"a":"pliny-elder","b":"pliny-younger","verdict":"keep"}
+{"a":"pliny-younger","b":"trajan","verdict":"keep"}
+{"a":"trajan","b":"hadrian","verdict":"keep"}
+{"a":"hadrian","b":"marcus-aurelius","verdict":"change","kind":"grade","set":{"grade":"near-certain","explain":"Hadrian favoured the young Marcus, his relative, nicknamed him Verissimus (truest) and arranged for him to be adopted into the succession."},"why":"Dio 69.21 gives kinship, favour, a nickname and an adoption arranged through Antoninus. No meeting is described."}
+{"a":"marcus-aurelius","b":"commodus","verdict":"change","kind":"grade","set":{"grade":"near-certain","end":180,"explain":"Marcus called his son Commodus from Rome to join him when Avidius Cassius rebelled."},"why":"Dio 72.22 reports only a summons. Herodian 1.4 (livius.org) puts Commodus at his father's deathbed in 180 and would support documented if added as a source."}
+{"a":"commodus","b":"cassius-dio","verdict":"keep"}
+{"a":"cassius-dio","b":"severus-alexander","verdict":"keep"}
+{"a":"severus-alexander","b":"julia-mamaea","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"The cited text is a detached fragment appended to Book 80, not Dio's continuous text, and gives only a mother running affairs for her son. Herodian 6.1 and 6.9 (livius.org), who has them killed together, would support documented if added as a source."}
+{"a":"julia-mamaea","b":"origen","verdict":"keep"}
+{"a":"origen","b":"porphyry","verdict":"change","kind":"overstated","set":{"locator":"6.19.5, quoting Porphyry","explain":"Eusebius quotes Porphyry, a hostile critic of the Christians, saying he met Origen when he was young.","terms":["whom I met when I was young","I refer to Origen"]},"why":"Meeting stands: Porphyry's own words, about the Origen who interpreted Jewish scripture and lived as a Christian. Stanford Encyclopedia reads it the same way. Re-anchored on the direct quotation. Place and date are modern inference."}
+{"a":"porphyry","b":"iamblichus","verdict":"change","kind":"grade","set":{"grade":"disputed","explain":"Eunapius, writing about a century later, says Iamblichus left his first teacher and became a pupil of Porphyry; modern scholars disagree on how far to trust him."},"why":"Eunapius is the only explicit witness and is hagiographical. Stanford Encyclopedia is split: the Porphyry article says he \"may have been\" the teacher and the evidence is not beyond dispute; the Iamblichus article thinks it very likely."}
+{"a":"iamblichus","b":"sopater","verdict":"keep"}
+{"a":"sopater","b":"constantine","verdict":"keep"}
+{"a":"constantine","b":"constantius-ii","verdict":"change","kind":"grade","set":{"grade":"documented","start":335,"end":336,"locator":"4.49","explain":"Constantine celebrated the wedding of his son Constantius, attending on him at the ceremony and entertaining the guests.","terms":["Marriage of his Son Constantius","attending on his son at the ceremony"]},"why":"4.51-52 speaks of the sons as a group and says some guidance came by letter. 4.49 describes the two men together at a named event."}
+{"a":"constantius-ii","b":"julian","verdict":"keep"}
+{"a":"julian","b":"gregory-nazianzus","verdict":"keep"}
+{"a":"gregory-nazianzus","b":"theodosius-i","verdict":"change","kind":"overstated","set":{"grade":"near-certain","explain":"Theodosius entered Constantinople, took its churches from the Arians and judged Gregory, who led the Nicene Christians there, worthy to be its bishop."},"why":"Sozomen 7.5-7 never puts them face to face, and says Gregory gave up his post to the bishops, not the emperor. The Catholic Encyclopedia on Gregory (newadvent.org/cathen/07010b.htm) says Theodosius escorted him to St Sophia; adding it as a source would support documented."}
+{"a":"theodosius-i","b":"arcadius","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"Socrates 5.10 and 5.12 give a proclamation and a delegation of authority between father and son, with no scene of the two together."}
+{"a":"arcadius","b":"pulcheria","verdict":"change","kind":"overstated","set":{"explain":"Pulcheria was the emperor Arcadius's daughter, still a young child when he died."},"why":"Sozomen 9.1 says only that Arcadius left three daughters of tender age. The palace upbringing and her age of nine are not in the passage."}
+{"a":"pulcheria","b":"marcian","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"Evagrius 2.1 gives her recommendation and the marriage, but no meeting."}
+{"a":"marcian","b":"aspar","verdict":"change","kind":"grade","set":{"grade":"near-certain","explain":"Before his reign Marcian served as Aspar's personal aide on the campaign against the Vandals, Procopius says.","terms":["Among these happened to be Marcian","confidential adviser of Aspar"]},"why":"A post on a general's staff, reported inside an omen story, with no meeting described. The old terms matched the book's index, not the passage."}
+{"a":"aspar","b":"leo-i-emperor","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"Procopius gives king-making, a quarrel and a killing on Leo's orders; none is a described meeting."}
+{"a":"leo-i-emperor","b":"ariadne","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"Evagrius 2.15 rests on kinship: a father giving his daughter in marriage."}
+{"a":"ariadne","b":"anastasius-i","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"Evagrius 3.29 gives the choice of emperor and the marriage, but no meeting."}
+{"a":"anastasius-i","b":"justin-i","verdict":"keep"}
+{"a":"justin-i","b":"justinian-i","verdict":"change","kind":"grade","set":{"grade":"near-certain","explain":"Justinian ran affairs for his ageing uncle, had him change the law on marriage and was made his co-emperor."},"why":"Procopius describes a dominant minister and his uncle, not a meeting. He says Justinian made him annul the law, not persuaded him."}
+{"a":"justinian-i","b":"justin-ii","verdict":"keep"}
+{"a":"justin-ii","b":"tiberius-ii","verdict":"keep"}
+{"a":"tiberius-ii","b":"gregory-great","verdict":"keep"}
+{"a":"gregory-great","b":"paulinus-york","verdict":"remove","kind":"no-meeting","why":"Bede 1.29 lists Paulinus among helpers Gregory sent; no contact between them is described. DNB gives his membership of Gregory's monastery only as \"it is said\". A documented route exists: Gregory, Augustine, Justus, Paulinus."}
+{"a":"paulinus-york","b":"eanflaed","verdict":"keep"}
+{"a":"eanflaed","b":"wilfrid","verdict":"keep"}
+{"a":"wilfrid","b":"willibrord","verdict":"keep"}
+{"a":"willibrord","b":"pippin-iii","verdict":"keep"}
+{"a":"pippin-iii","b":"charlemagne","verdict":"change","kind":"overstated","set":{"explain":"Charlemagne was Pippin's son, and he and his brother Carloman shared the kingdom when their father died."},"why":"Einhard ch. 3 does not say eldest son or describe the upbringing. The father and son relationship holds at near-certain."}
+{"a":"charlemagne","b":"louis-pious","verdict":"keep"}
+{"a":"louis-pious","b":"charles-bald","verdict":"keep"}
+{"a":"charles-bald","b":"aethelwulf","verdict":"keep"}
+{"a":"aethelwulf","b":"judith-flanders","verdict":"keep"}
+{"a":"charles-bald","b":"judith-flanders","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"Asser ch. 13 mentions in passing that Æthelwulf received Judith from her father. That is kinship plus a marriage, not a described meeting."}
+{"a":"aethelwulf","b":"alfred","verdict":"keep"}
+{"a":"alfred","b":"judith-flanders","verdict":"keep"}
+{"a":"alfred","b":"asser","verdict":"keep"}
+{"a":"alfred","b":"guthrum","verdict":"keep"}
+{"a":"alfred","b":"edward-elder","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"Asser ch. 75 describes a child brought up at court in obedience to his father: parent and child who lived together, which the guide grades near-certain."}
+{"a":"edward-elder","b":"eadgifu-kent","verdict":"keep"}
+{"a":"eadgifu-kent","b":"eadred","verdict":"keep"}
+{"a":"eadred","b":"dunstan","verdict":"change","kind":"overstated","set":{"place":"England","explain":"Eadred, who was strongly attached to Dunstan, his chief adviser, pressed him to become a bishop, but Dunstan refused.","terms":["strong attachment existed between him and the king","pressed Dunstan to accept the see"]},"why":"An office alone is only near-certain; the same article gives direct dealings between them. Glastonbury is where the treasure was kept, not where they met."}
+{"a":"eadgifu-kent","b":"dunstan","verdict":"keep"}
+{"a":"edmund-i","b":"dunstan","verdict":"keep"}
+{"a":"aethelstan","b":"edmund-i","verdict":"change","kind":"terms","set":{"locator":"Year 937 (printed under 938)","terms":["Here Athelstan king","Edmund atheling"]},"why":"The quoted line is a bracketed entry in this edition. The battle poem just after it says the same and is the better evidence."}
+{"a":"aethelstan","b":"edith-england","verdict":"keep"}
+{"a":"edith-england","b":"otto-i","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"Æthelweard gives the choice and the marriage, but no meeting."}
+{"a":"dunstan","b":"edgar-king","verdict":"keep"}
+{"a":"dunstan","b":"aethelwold-winchester","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"The passage only says Æthelwold left Glastonbury for Abingdon. DNB on Ethelwold says he was dean there under Dunstan, who later consecrated him bishop; adding it as a source would support documented."}
+{"a":"dunstan","b":"aethelred-ii","verdict":"change","kind":"date","set":{"start":978,"end":979,"locator":"Year 978","explain":"Dunstan and Archbishop Oswald crowned and consecrated the young Æthelred at Kingston.","terms":["archbishops Dunstan and Oswald","Sunday after Easter"]},"why":"The 1016 entry looks back and is built round a prophecy. The entry for 978 records the coronation itself, with place; chronicles differ between 978 and 979."}
+{"a":"aethelred-ii","b":"olaf-tryggvason","verdict":"keep"}
+{"a":"aethelred-ii","b":"emma-normandy","verdict":"change","kind":"grade","set":{"grade":"near-certain"},"why":"Florence gives the marriage but no meeting."}
+{"a":"emma-normandy","b":"cnut","verdict":"keep"}
+{"a":"cnut","b":"edmund-ironside","verdict":"keep"}
+{"a":"cnut","b":"conrad-ii","verdict":"keep"}
+{"a":"emma-normandy","b":"edward-confessor","verdict":"keep"}
+{"a":"edward-confessor","b":"william-i","verdict":"change","kind":"grade","set":{"grade":"disputed","explain":"One version of the Anglo-Saxon Chronicle says William crossed the sea with many followers and was received by King Edward; some historians doubt the visit."},"why":"Only one version of the Chronicle has the visit, Norman writers do not mention it, and D. C. Douglas and others have doubted it."}
+{"a":"edward-confessor","b":"harold-godwinson","verdict":"keep"}
+{"a":"harold-godwinson","b":"william-i","verdict":"keep"}
+{"a":"william-i","b":"henry-i-england","verdict":"keep"}
+{"a":"william-i","b":"malcolm-iii","verdict":"keep"}
+{"a":"william-i","b":"lanfranc","verdict":"change","kind":"grade","set":{"start":1072,"end":1072,"place":"Winchester and Windsor","locator":"Book 3, council of 1072","explain":"William was present when Lanfranc argued, and won, Canterbury's claim to rank above York.","terms":["in presence of himself, his bishops","primacy which Lanfranc"],"circa":false},"why":"Taking advice is only a relationship. The council record quoted in the same book puts both men in the room."}
+{"a":"lanfranc","b":"anselm","verdict":"keep"}
+{"a":"anselm","b":"henry-i-england","verdict":"keep"}
+{"a":"anselm","b":"matilda-scotland","verdict":"keep"}
+{"a":"henry-i-england","b":"matilda-scotland","verdict":"keep"}
+{"a":"anselm","b":"hugh-cluny","verdict":"change","kind":"source","set":{"start":1100,"end":1100,"locator":"Book 4, citing Eadmer"},"why":"The passage is in Book 4, not Book 5, and falls shortly before William II was killed in August 1100."}
+{"a":"conrad-ii","b":"henry-iii-emperor","verdict":"change","kind":"date","set":{"start":1038,"end":1038,"place":"Italy and Burgundy"},"why":"The passage dates the Italian journey and the grant of Burgundy to 1038."}
+{"a":"conrad-ii","b":"leo-ix","verdict":"keep"}
+{"a":"leo-ix","b":"gregory-vii","verdict":"keep"}
+{"a":"leo-ix","b":"hugh-cluny","verdict":"keep"}
+{"a":"gregory-vii","b":"henry-iv-emperor","verdict":"keep"}
+{"a":"gregory-vii","b":"matilda-tuscany","verdict":"keep"}
+{"a":"henry-iv-emperor","b":"matilda-tuscany","verdict":"keep"}
