@@ -1,0 +1,48 @@
+{"a":"john-locke","b":"robert-boyle","verdict":"keep"}
+{"a":"john-locke","b":"william-iii-england","verdict":"keep"}
+{"a":"george-berkeley","b":"caroline-ansbach","verdict":"change","kind":"overstated","set":{"explain":"Caroline had Berkeley to her parties twice a week, where he debated with other churchmen."},"why":"The passage does not say the parties were in the evening, and it names the other debaters as Hoadly, Clarke and Sherlock."}
+{"a":"george-berkeley","b":"jonathan-swift","verdict":"keep"}
+{"a":"jonathan-swift","b":"alexander-pope","verdict":"keep"}
+{"a":"jonathan-swift","b":"robert-walpole","verdict":"keep"}
+{"a":"montesquieu","b":"caroline-ansbach","verdict":"keep"}
+{"a":"johann-gottlieb-fichte","b":"immanuel-kant","verdict":"change","kind":"date","set":{"source":"b8-smith-fichte","locator":"Pages 55-56","explain":"Fichte travelled to Königsberg and called on Kant as soon as he arrived, but was chilled by a formal reception.","terms":["left that city on the 25th of June for","he visited Kant, but his first impressions"]},"why":"The SEP passage gives no year for the interview. The Memoir dates the journey from Warsaw to 25 June, a few months after a letter of March 1791."}
+{"a":"johann-gottlieb-fichte","b":"friedrich-schiller","verdict":"keep"}
+{"a":"moses-mendelssohn","b":"immanuel-kant","verdict":"keep"}
+{"a":"hegel","b":"friedrich-schelling","verdict":"keep"}
+{"a":"hegel","b":"goethe","verdict":"keep"}
+{"a":"friedrich-schelling","b":"goethe","verdict":"change","kind":"source","set":{"start":1799,"end":1799,"place":"Weimar or Jena","source":"b8ra-goethe-annals","locator":"Annals for 1799, page 237","explain":"Schelling shared the introduction to his book on nature with Goethe and Schiller, and gladly talked over points of physics.","terms":["Schelling courteously communicated","talked over with pleasure many physical topics"]},"why":"The Britannica says only that the two were on excellent terms and describes no meeting. Goethe himself records their talks under 1799, but names no place."}
+{"a":"arthur-schopenhauer","b":"goethe","verdict":"change","kind":"date","set":{"start":1813,"end":1814,"circa":false,"source":"b8ra-eb-schopenhauer","locator":"Paragraph on his return to Weimar","explain":"Back in Weimar for a few months, Schopenhauer became friends with Goethe, who drew him into his research on colours.","terms":["In November 1813 Schopenhauer returned to Weimar","This was with Goethe, who succeeded in securing his interest"]},"why":"The cited page gives no year. The Britannica dates the friendship to his stay in Weimar from November 1813 to May 1814."}
+{"a":"john-stuart-mill","b":"david-ricardo","verdict":"keep"}
+{"a":"john-stuart-mill","b":"jeremy-bentham","verdict":"keep"}
+{"a":"john-stuart-mill","b":"thomas-carlyle","verdict":"keep"}
+{"a":"david-ricardo","b":"thomas-robert-malthus","verdict":"change","kind":"date","set":{"locator":"Letter 8, 17 October 1811"},"why":"Letter 8 is dated 17 October 1811, not summer. The visit it recalls still fits 1811: letter 7, of 17 July, plans one before the summer ends."}
+{"a":"herbert-spencer","b":"john-stuart-mill","verdict":"keep"}
+{"a":"herbert-spencer","b":"george-eliot","verdict":"change","kind":"overstated","set":{"start":1851,"end":1852,"locator":"Chapter on 1852, pages 456-457","explain":"Spencer first met the future novelist in the summer of 1851, and then saw her at weekly parties at her publisher's house.","terms":["My acquaintance with her dated back to midsummer","saw her from time to time at his weekly soirees"]},"why":"The cited letter says the pair really did introduce Spencer to a possible wife, so it was more than a joke. This later passage states the acquaintance and its date plainly."}
+{"a":"herbert-spencer","b":"thomas-huxley","verdict":"keep"}
+{"a":"harriet-martineau","b":"thomas-robert-malthus","verdict":"keep"}
+{"a":"harriet-martineau","b":"samuel-taylor-coleridge","verdict":"keep"}
+{"a":"elizabeth-cady-stanton","b":"harriet-martineau","verdict":"change","kind":"grade","set":{"grade":"disputed","explain":"Stanton recalled visiting Martineau at two homes on her honeymoon trip. But Martineau was ill in lodgings at Tynemouth that summer, so the memory is at least muddled."},"why":"Lucretia Mott's diary for August 1840 finds Martineau ill in seaside lodgings at Tynemouth, and Fenwick Miller's life says she had stopped going out. That does not fit a country home and a town house, recalled nearly sixty years later."}
+{"a":"elizabeth-cady-stanton","b":"susan-b-anthony","verdict":"keep"}
+{"a":"elizabeth-cady-stanton","b":"frederick-douglass","verdict":"change","kind":"date","set":{"start":1887,"end":1887,"circa":false},"why":"The same chapter dates her stay in Paris from 14 April to October 1887."}
+{"a":"clara-barton","b":"susan-b-anthony","verdict":"keep"}
+{"a":"ida-b-wells","b":"susan-b-anthony","verdict":"change","kind":"date","set":{"start":1895,"end":1895,"source":"b8ra-harper-anthony","locator":"Chapter 44","explain":"Anthony spoke up for Wells when a heckler interrupted her lecture on lynching, then took her home as a guest.","terms":["Miss Ida Wells, lecture on the lynching of negroes","She took Miss Wells home with her"]},"why":"The museum page says 1894. Anthony's authorised biography, written three years later, puts the stay shortly after March 1895 and describes it more fully."}
+{"a":"mikhail-bakunin","b":"karl-marx","verdict":"keep"}
+{"a":"mikhail-bakunin","b":"richard-wagner","verdict":"keep"}
+{"a":"mikhail-bakunin","b":"george-sand","verdict":"change","kind":"date","set":{"start":1844,"end":1847,"circa":false,"source":"b8ra-guillaume-bakunin","locator":"Section 2","explain":"Bakunin was on friendly terms with the novelist while he was living in Paris.","terms":["where he remained until 1847","on friendly terms with George Sand"]},"why":"The Britannica line gives no year. Guillaume, who knew Bakunin, dates the Paris stay to 1844-1847. The Britannica confirms that they met."}
+{"a":"pierre-joseph-proudhon","b":"karl-marx","verdict":"keep"}
+{"a":"peter-kropotkin","b":"jane-addams","verdict":"change","kind":"date","set":{"start":1901,"end":1901,"source":"b8ra-addams-ely","locator":"Whole letter","explain":"Kropotkin was at Addams's settlement house on a lecture tour. She wrote that he was one of the most charming people she had ever met.","terms":["His throat is still quite inflamed","most charming personalities I have ever encountered"]},"why":"Her memoir puts the visit two years before McKinley was shot, which would be 1899. Her own letters date his stay at Hull House to April 1901."}
+{"a":"peter-kropotkin","b":"emma-goldman","verdict":"keep"}
+{"a":"emma-goldman","b":"lenin","verdict":"keep"}
+{"a":"emma-goldman","b":"bertrand-russell","verdict":"keep"}
+{"a":"rosa-luxemburg","b":"trotsky","verdict":"keep"}
+{"a":"rosa-luxemburg","b":"lenin","verdict":"keep"}
+{"a":"eduard-bernstein","b":"karl-marx","verdict":"keep"}
+{"a":"eduard-bernstein","b":"friedrich-engels","verdict":"keep"}
+{"a":"thomas-paine","b":"benjamin-franklin","verdict":"keep"}
+{"a":"thomas-paine","b":"george-washington","verdict":"change","kind":"source","set":{"start":1783,"end":1783,"grade":"documented","source":"b8ra-paine-fever","locator":"Paragraphs on Rocky Hill","explain":"Paine and Washington sat at either end of a boat and lit gas bubbling up from a river, to settle an argument about why it burned.","terms":["against the next evening, November 5th","General Washington placed himself at one end of the scow and I at the other"]},"why":"The cited line is only an inference about where Paine wrote a pamphlet. Paine's own account describes the two together on 5 November 1783."}
+{"a":"alexis-de-tocqueville","b":"george-sand","verdict":"keep"}
+{"a":"henri-bergson","b":"albert-einstein","verdict":"change","kind":"source","set":{"source":"b8ra-aeon-bergson","locator":"Opening paragraphs","explain":"At a packed Paris lecture on relativity, Bergson was pressed to speak and challenged Einstein about time. Einstein took a minute to disagree.","terms":["On the evening of 6 April 1922, during a lecture in Paris","clashed over the nature of time"]},"why":"The SEP wrongly sets the debate in a League of Nations committee and does not mention Paris. This essay by a philosopher gives the date, place and exchange."}
+{"a":"emile-durkheim","b":"henri-bergson","verdict":"remove","kind":"no-meeting","why":"The source says only that both were admitted to the same college. Searches found them called classmates, but no account of any contact between them."}
+{"a":"edmund-husserl","b":"martin-heidegger","verdict":"keep"}
+{"a":"martin-heidegger","b":"hannah-arendt","verdict":"keep"}
+{"a":"hannah-arendt","b":"walter-benjamin","verdict":"keep"}

@@ -1,0 +1,67 @@
+{"id": "montesquieu", "name": "Montesquieu", "wiki": "Montesquieu", "born": 1689, "died": 1755, "region": "Europe", "role": "French political philosopher"}
+{"id": "john-locke", "name": "John Locke", "wiki": "John Locke", "born": 1632, "died": 1704, "region": "Europe", "role": "English philosopher"}
+{"id": "george-berkeley", "name": "George Berkeley", "wiki": "George Berkeley", "born": 1685, "died": 1753, "region": "Europe", "role": "Irish philosopher and bishop"}
+{"id": "jonathan-swift", "name": "Jonathan Swift", "wiki": "Jonathan Swift", "born": 1667, "died": 1745, "region": "Europe", "role": "Writer and dean of St Patrick's, Dublin"}
+{"id": "alexander-pope", "name": "Alexander Pope", "wiki": "Alexander Pope", "born": 1688, "died": 1744, "region": "Europe", "role": "English poet"}
+{"id": "immanuel-kant", "name": "Immanuel Kant", "wiki": "Immanuel Kant", "born": 1724, "died": 1804, "region": "Europe", "role": "German philosopher"}
+{"id": "moses-mendelssohn", "name": "Moses Mendelssohn", "wiki": "Moses Mendelssohn", "born": 1729, "died": 1786, "region": "Europe", "role": "German Jewish philosopher"}
+{"id": "hegel", "name": "Georg Wilhelm Friedrich Hegel", "wiki": "Georg Wilhelm Friedrich Hegel", "born": 1770, "died": 1831, "region": "Europe", "role": "German philosopher"}
+{"id": "johann-gottlieb-fichte", "name": "Johann Gottlieb Fichte", "wiki": "Johann Gottlieb Fichte", "born": 1762, "died": 1814, "region": "Europe", "role": "German philosopher"}
+{"id": "friedrich-schelling", "name": "Friedrich Wilhelm Joseph Schelling", "wiki": "Friedrich Wilhelm Joseph Schelling", "born": 1775, "died": 1854, "region": "Europe", "role": "German philosopher"}
+{"id": "arthur-schopenhauer", "name": "Arthur Schopenhauer", "wiki": "Arthur Schopenhauer", "born": 1788, "died": 1860, "region": "Europe", "role": "German philosopher"}
+{"id": "john-stuart-mill", "name": "John Stuart Mill", "wiki": "John Stuart Mill", "born": 1806, "died": 1873, "region": "Europe", "role": "English philosopher and economist"}
+{"id": "harriet-martineau", "name": "Harriet Martineau", "wiki": "Harriet Martineau", "born": 1802, "died": 1876, "region": "Europe", "role": "English writer on society"}
+{"id": "mikhail-bakunin", "name": "Mikhail Bakunin", "wiki": "Mikhail Bakunin", "born": 1814, "died": 1876, "region": "Europe", "role": "Russian anarchist"}
+{"id": "pierre-joseph-proudhon", "name": "Pierre-Joseph Proudhon", "wiki": "Pierre-Joseph Proudhon", "born": 1809, "died": 1865, "region": "Europe", "role": "French anarchist thinker"}
+{"id": "peter-kropotkin", "name": "Peter Kropotkin", "wiki": "Peter Kropotkin", "born": 1842, "died": 1921, "region": "Europe", "role": "Russian anarchist and geographer"}
+{"id": "emma-goldman", "name": "Emma Goldman", "wiki": "Emma Goldman", "born": 1869, "died": 1940, "region": "North America", "role": "Anarchist writer and speaker"}
+{"id": "rosa-luxemburg", "name": "Rosa Luxemburg", "wiki": "Rosa Luxemburg", "born": 1871, "died": 1919, "region": "Europe", "role": "Marxist revolutionary"}
+{"id": "eduard-bernstein", "name": "Eduard Bernstein", "wiki": "Eduard Bernstein", "born": 1850, "died": 1932, "region": "Europe", "role": "German social democrat"}
+{"id": "thomas-paine", "name": "Thomas Paine", "wiki": "Thomas Paine", "born": 1737, "died": 1809, "region": "North America", "role": "Revolutionary writer"}
+{"id": "david-ricardo", "name": "David Ricardo", "wiki": "David Ricardo", "born": 1772, "died": 1823, "region": "Europe", "role": "English economist"}
+{"id": "thomas-robert-malthus", "name": "Thomas Robert Malthus", "wiki": "Thomas Robert Malthus", "born": 1766, "died": 1834, "region": "Europe", "role": "English economist"}
+{"id": "alexis-de-tocqueville", "name": "Alexis de Tocqueville", "wiki": "Alexis de Tocqueville", "born": 1805, "died": 1859, "region": "Europe", "role": "French political thinker"}
+{"id": "herbert-spencer", "name": "Herbert Spencer", "wiki": "Herbert Spencer", "born": 1820, "died": 1903, "region": "Europe", "role": "English philosopher"}
+{"id": "max-weber", "name": "Max Weber", "wiki": "Max Weber", "born": 1864, "died": 1920, "region": "Europe", "role": "German sociologist"}
+{"id": "emile-durkheim", "name": "Émile Durkheim", "wiki": "Émile Durkheim", "born": 1858, "died": 1917, "region": "Europe", "role": "French sociologist"}
+{"id": "henri-bergson", "name": "Henri Bergson", "wiki": "Henri Bergson", "born": 1859, "died": 1941, "region": "Europe", "role": "French philosopher"}
+{"id": "edmund-husserl", "name": "Edmund Husserl", "wiki": "Edmund Husserl", "born": 1859, "died": 1938, "region": "Europe", "role": "Founder of phenomenology"}
+{"id": "martin-heidegger", "name": "Martin Heidegger", "wiki": "Martin Heidegger", "born": 1889, "died": 1976, "region": "Europe", "role": "German philosopher"}
+{"id": "hannah-arendt", "name": "Hannah Arendt", "wiki": "Hannah Arendt", "born": 1906, "died": 1975, "region": "North America", "role": "Political philosopher"}
+{"id": "theodor-adorno", "name": "Theodor W. Adorno", "wiki": "Theodor W. Adorno", "born": 1903, "died": 1969, "region": "Europe", "role": "German philosopher and critic"}
+{"id": "walter-benjamin", "name": "Walter Benjamin", "wiki": "Walter Benjamin", "born": 1892, "died": 1940, "region": "Europe", "role": "German critic and essayist"}
+{"id": "isaiah-berlin", "name": "Isaiah Berlin", "wiki": "Isaiah Berlin", "born": 1909, "died": 1997, "region": "Europe", "role": "Historian of ideas"}
+{"id": "michel-foucault", "name": "Michel Foucault", "wiki": "Michel Foucault", "born": 1926, "died": 1984, "region": "Europe", "role": "French philosopher"}
+{"id": "jacques-derrida", "name": "Jacques Derrida", "wiki": "Jacques Derrida", "born": 1930, "died": 2004, "region": "Europe", "role": "French philosopher"}
+{"id": "raymond-aron", "name": "Raymond Aron", "wiki": "Raymond Aron", "born": 1905, "died": 1983, "region": "Europe", "role": "French political thinker"}
+{"id": "john-dewey", "name": "John Dewey", "wiki": "John Dewey", "born": 1859, "died": 1952, "region": "North America", "role": "American philosopher and educator"}
+{"id": "friedrich-hayek", "name": "Friedrich Hayek", "wiki": "Friedrich Hayek", "born": 1899, "died": 1992, "region": "Europe", "role": "Economist and political thinker"}
+{"id": "milton-friedman", "name": "Milton Friedman", "wiki": "Milton Friedman", "born": 1912, "died": 2006, "region": "North America", "role": "American economist"}
+{"id": "paul-samuelson", "name": "Paul Samuelson", "wiki": "Paul Samuelson", "born": 1915, "died": 2009, "region": "North America", "role": "American economist"}
+{"id": "john-kenneth-galbraith", "name": "John Kenneth Galbraith", "wiki": "John Kenneth Galbraith", "born": 1908, "died": 2006, "region": "North America", "role": "Economist and diplomat"}
+{"id": "john-rawls", "name": "John Rawls", "wiki": "John Rawls", "born": 1921, "died": 2002, "region": "North America", "role": "American political philosopher"}
+{"id": "emmeline-pankhurst", "name": "Emmeline Pankhurst", "wiki": "Emmeline Pankhurst", "born": 1858, "died": 1928, "region": "Europe", "role": "British suffragette leader"}
+{"id": "elizabeth-cady-stanton", "name": "Elizabeth Cady Stanton", "wiki": "Elizabeth Cady Stanton", "born": 1815, "died": 1902, "region": "North America", "role": "American women's rights leader"}
+{"id": "jane-addams", "name": "Jane Addams", "wiki": "Jane Addams", "born": 1860, "died": 1935, "region": "North America", "role": "American social reformer"}
+{"id": "margaret-sanger", "name": "Margaret Sanger", "wiki": "Margaret Sanger", "born": 1879, "died": 1966, "region": "North America", "role": "American birth control campaigner"}
+{"id": "maria-montessori", "name": "Maria Montessori", "wiki": "Maria Montessori", "born": 1870, "died": 1952, "region": "Europe", "role": "Italian doctor and educator"}
+{"id": "clara-barton", "name": "Clara Barton", "wiki": "Clara Barton", "born": 1821, "died": 1912, "region": "North America", "role": "Founder of the American Red Cross"}
+{"id": "marcus-garvey", "name": "Marcus Garvey", "wiki": "Marcus Garvey", "born": 1887, "died": 1940, "region": "Latin America", "role": "Jamaican Pan-African leader"}
+{"id": "ida-b-wells", "name": "Ida B. Wells", "wiki": "Ida B. Wells", "born": 1862, "died": 1931, "region": "North America", "role": "Journalist and anti-lynching campaigner"}
+{"id": "dorothy-day", "name": "Dorothy Day", "wiki": "Dorothy Day", "born": 1897, "died": 1980, "region": "North America", "role": "Founder of the Catholic Worker movement"}
+{"id": "simone-weil", "name": "Simone Weil", "wiki": "Simone Weil", "born": 1909, "died": 1943, "region": "Europe", "role": "French philosopher"}
+{"id": "albert-schweitzer", "name": "Albert Schweitzer", "wiki": "Albert Schweitzer", "born": 1875, "died": 1965, "region": "Europe", "role": "Theologian, organist and doctor"}
+{"id": "karl-barth", "name": "Karl Barth", "wiki": "Karl Barth", "born": 1886, "died": 1968, "region": "Europe", "role": "Swiss theologian"}
+{"id": "dietrich-bonhoeffer", "name": "Dietrich Bonhoeffer", "wiki": "Dietrich Bonhoeffer", "born": 1906, "died": 1945, "region": "Europe", "role": "German pastor who resisted Hitler"}
+{"id": "john-wesley", "name": "John Wesley", "wiki": "John Wesley", "born": 1703, "died": 1791, "region": "Europe", "role": "Founder of Methodism"}
+{"id": "joseph-smith", "name": "Joseph Smith", "wiki": "Joseph Smith", "born": 1805, "died": 1844, "region": "North America", "role": "Founder of the Latter Day Saint movement"}
+{"id": "mary-baker-eddy", "name": "Mary Baker Eddy", "wiki": "Mary Baker Eddy", "born": 1821, "died": 1910, "region": "North America", "role": "Founder of Christian Science"}
+{"id": "helena-blavatsky", "name": "Helena Blavatsky", "wiki": "Helena Blavatsky", "born": 1831, "died": 1891, "region": "Europe", "role": "Co-founder of the Theosophical Society"}
+{"id": "swami-vivekananda", "name": "Swami Vivekananda", "wiki": "Swami Vivekananda", "born": 1863, "died": 1902, "region": "South Asia", "role": "Hindu monk and teacher"}
+{"id": "ramakrishna", "name": "Ramakrishna", "wiki": "Ramakrishna", "born": 1836, "died": 1886, "region": "South Asia", "role": "Bengali Hindu mystic"}
+{"id": "sri-aurobindo", "name": "Sri Aurobindo", "wiki": "Sri Aurobindo", "born": 1872, "died": 1950, "region": "South Asia", "role": "Indian philosopher and yogi"}
+{"id": "paramahansa-yogananda", "name": "Paramahansa Yogananda", "wiki": "Paramahansa Yogananda", "born": 1893, "died": 1952, "region": "South Asia", "role": "Indian yoga teacher"}
+{"id": "theodor-herzl", "name": "Theodor Herzl", "wiki": "Theodor Herzl", "born": 1860, "died": 1904, "region": "Europe", "role": "Founder of political Zionism"}
+{"id": "martin-van-buren", "name": "Martin Van Buren", "wiki": "Martin Van Buren", "born": 1782, "died": 1862, "region": "North America", "role": "Eighth US president"}
+{"id": "amos-bronson-alcott", "name": "Bronson Alcott", "wiki": "Amos Bronson Alcott", "born": 1799, "died": 1888, "region": "North America", "role": "American teacher and philosopher"}
+{"id": "keshab-chandra-sen", "name": "Keshab Chandra Sen", "wiki": "Keshub Chandra Sen", "born": 1838, "died": 1884, "region": "South Asia", "role": "Bengali religious reformer"}

@@ -1,0 +1,47 @@
+{"a": "hannah-arendt", "b": "raymond-aron", "verdict": "keep"}
+{"a": "theodor-adorno", "b": "walter-benjamin", "verdict": "change", "kind": "date", "set": {"start": 1931, "end": 1933, "explain": "They were close intellectual friends, and through Benjamin in Berlin Adorno met his future wife."}, "why": "The passage describes the friendship around the thesis finished in 1931 and gives no 1923 meeting. Adorno left Germany in 1934."}
+{"a": "theodor-adorno", "b": "charlie-chaplin", "verdict": "keep"}
+{"a": "max-weber", "b": "w-e-b-du-bois", "verdict": "keep"}
+{"a": "john-rawls", "b": "isaiah-berlin", "verdict": "change", "kind": "date", "set": {"locator": "Section 1, life and work; the year is in the Internet Encyclopedia of Philosophy article on Rawls"}, "why": "The passage gives no year. The Internet Encyclopedia of Philosophy (iep.utm.edu/rawls/) dates his Oxford year, and his encounter with Berlin there, to 1952-53."}
+{"a": "isaiah-berlin", "b": "sigmund-freud", "verdict": "keep"}
+{"a": "jacques-derrida", "b": "nelson-mandela", "verdict": "remove", "kind": "date", "why": "One second-hand line, 'He talked about meeting Nelson Mandela', with no year or place. A 1998 report shows Derrida lecturing in Cape Town but does not mention Mandela. The only text found that dates a meeting is a Japanese PDF that could not be opened. Foucault keeps a better route: he debated Chomsky face to face in 1971 (transcript at chomsky.info/1971xxxx/)."}
+{"a": "michel-foucault", "b": "jacques-derrida", "verdict": "keep"}
+{"a": "john-dewey", "b": "trotsky", "verdict": "keep"}
+{"a": "john-dewey", "b": "sun-yat-sen", "verdict": "keep"}
+{"a": "john-dewey", "b": "jane-addams", "verdict": "keep"}
+{"a": "jane-addams", "b": "leo-tolstoy", "verdict": "keep"}
+{"a": "jane-addams", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "friedrich-hayek", "b": "ronald-reagan", "verdict": "keep"}
+{"a": "milton-friedman", "b": "ronald-reagan", "verdict": "keep"}
+{"a": "milton-friedman", "b": "richard-nixon", "verdict": "change", "kind": "place", "set": {"place": "White House, Washington, DC", "locator": "Answer on politicians he had met; the Oval Office is in his PBS Commanding Heights interview"}, "why": "The passage gives no place. In the PBS interview Friedman describes seeing Nixon in the Oval Office."}
+{"a": "milton-friedman", "b": "friedrich-hayek", "verdict": "keep"}
+{"a": "paul-samuelson", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "paul-samuelson", "b": "milton-friedman", "verdict": "change", "kind": "source", "set": {"grade": "documented", "source": "b8rb-uchicago-samuelson", "locator": "Opening paragraph", "place": "University of Chicago", "explain": "Samuelson met Friedman, then a graduate student, while he was an undergraduate at Chicago, and they became friends.", "terms": ["he met a brilliant economics graduate student named Milton Friedman", "the two became friends"]}, "why": "The cited passage only puts them at the same university. The university's own obituary says they met there and became friends. It has Samuelson starting in 1932 and graduating in 1935."}
+{"a": "john-kenneth-galbraith", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "john-kenneth-galbraith", "b": "nehru", "verdict": "keep"}
+{"a": "emmeline-pankhurst", "b": "elizabeth-cady-stanton", "verdict": "change", "kind": "date", "set": {"start": 1890, "end": 1891, "grade": "near-certain"}, "why": "The passage lists Stanton in the salon's circle but describes no visit. Her memoir, Eighty Years and More, has her leaving England in March 1888, back from March 1890 and sailing home in August 1891, so 1892-93 is impossible."}
+{"a": "margaret-sanger", "b": "gandhi", "verdict": "keep"}
+{"a": "margaret-sanger", "b": "tagore", "verdict": "keep"}
+{"a": "maria-montessori", "b": "gandhi", "verdict": "keep"}
+{"a": "marcus-garvey", "b": "w-e-b-du-bois", "verdict": "keep"}
+{"a": "dorothy-day", "b": "mother-teresa", "verdict": "keep"}
+{"a": "dorothy-day", "b": "trotsky", "verdict": "keep"}
+{"a": "simone-weil", "b": "trotsky", "verdict": "change", "kind": "date", "set": {"locator": "Page 638; the date is in Pierre Broué, Trotsky (1988), chapter 50"}, "why": "The passage gives no year. Broué (marxists.org, PB_tky_50.htm) puts Trotsky at a meeting in the Weil family's Paris flat on 30 December 1933."}
+{"a": "albert-schweitzer", "b": "bertrand-russell", "verdict": "change", "kind": "source", "set": {"source": "b8rb-bracers-80327", "locator": "Record 80327, letter of November 1955", "terms": ["touched by BR taking the trouble to see him in London", "1955/11"]}, "why": "Record 80159 gives the date but not the place or who visited whom. Record 80327 describes the same letter and has Schweitzer thanking Russell for coming to see him in London."}
+{"a": "karl-barth", "b": "martin-luther-king-jr", "verdict": "keep"}
+{"a": "dietrich-bonhoeffer", "b": "karl-barth", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded", "explain": "Bonhoeffer had long admired Barth's writing, and when they met he was even more struck by his conversation."}, "why": "The page never mentions Bonn or a journey there, and no source that could be opened and cited did."}
+{"a": "john-wesley", "b": "samuel-johnson", "verdict": "keep"}
+{"a": "john-wesley", "b": "pasquale-paoli", "verdict": "keep"}
+{"a": "joseph-smith", "b": "martin-van-buren", "verdict": "change", "kind": "terms", "set": {"locator": "Recollection of the man who introduced them", "terms": ["It fell to my lot to introduce him to the President", "the prophet Smith and I called at the white house"]}, "why": "The stored words come from a picture caption. The chapter quotes the man who took Smith in to see the president."}
+{"a": "martin-van-buren", "b": "andrew-jackson", "verdict": "change", "kind": "source", "set": {"start": 1829, "end": 1829, "place": "White House, Washington, DC", "source": "b8rb-vanburen-auto", "locator": "Pages 231-232", "explain": "On the night he reached Washington to join the cabinet, Van Buren called on Jackson, who welcomed him warmly and then sent him off to bed.", "terms": ["A solitary lamp in the vestibule", "greeted by General Jackson on my visit to the White House"]}, "why": "The cited page gives an office but describes no meeting. Van Buren's own memoir does. The Miller Center page dates his move to the cabinet to early 1829."}
+{"a": "mary-baker-eddy", "b": "amos-bronson-alcott", "verdict": "change", "kind": "source", "set": {"circa": false, "place": "Place not recorded", "source": "b8rb-alcott-eddy", "locator": "Letter of 30 January 1876", "explain": "Alcott visited Eddy, then called Mrs Glover, and wrote afterwards that he hoped to meet her again.", "terms": ["My visit left pleasant memories", "Hoping to meet you again"]}, "why": "Milmine gives no year for the visit to Lynn. Alcott's own letter, days after he asked to call on her, thanks her for a visit in January 1876 but names no place."}
+{"a": "amos-bronson-alcott", "b": "thomas-carlyle", "verdict": "keep"}
+{"a": "helena-blavatsky", "b": "gandhi", "verdict": "change", "kind": "date", "set": {"end": 1890}, "why": "Gandhi places this towards the end of his second year in England, which runs into 1890, but also just after Besant joined in 1889."}
+{"a": "swami-vivekananda", "b": "ramakrishna", "verdict": "keep"}
+{"a": "keshab-chandra-sen", "b": "ramakrishna", "verdict": "change", "kind": "date", "set": {"start": 1875}, "why": "Mozoomdar says some time in 1876, but the chronology in the Gospel of Sri Ramakrishna (ramakrishnavivekananda.info) puts their first meeting in 1875."}
+{"a": "keshab-chandra-sen", "b": "queen-victoria", "verdict": "keep"}
+{"a": "sri-aurobindo", "b": "tagore", "verdict": "keep"}
+{"a": "paramahansa-yogananda", "b": "gandhi", "verdict": "keep"}
+{"a": "paramahansa-yogananda", "b": "tagore", "verdict": "keep"}
+{"a": "theodor-herzl", "b": "wilhelm-ii", "verdict": "keep"}
+{"a": "theodor-herzl", "b": "joseph-chamberlain", "verdict": "keep"}
