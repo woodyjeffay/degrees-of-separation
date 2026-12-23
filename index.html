@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Same Room: chains of people who really met</title>
-    <meta name="description" content="Choose two well-known people, living or dead, and see the shortest chain of real meetings between them. Every link shows its source." />
+    <title>Same Room</title>
+    <meta name="description" content="The shortest chain of meetings between two people, living or dead, with a source for each." />
     <meta property="og:title" content="Same Room" />
-    <meta property="og:description" content="The shortest chain of real meetings between two well-known people, living or dead, with a source for every link." />
+    <meta property="og:description" content="The shortest chain of meetings between two people, living or dead, with a source for each." />
     <meta property="og:type" content="website" />
     <meta name="theme-color" content="#e6ebf5" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
@@ -14,11 +14,10 @@
   <body>
     <div id="root">
       <!-- Shown while the meetings download, then replaced by the app. -->
-      <header class="top"><a class="brand" href="/">Same Room</a></header>
+      <header class="top"><h1><a href="/">Same Room</a></h1></header>
       <main>
-        <h1>Who met whom, all the way back</h1>
-        <p class="intro">Choose two well-known people, living or dead. You get the shortest chain of people who really met, with a source for every meeting.</p>
-        <p class="try">Loading the meetings…</p>
+        <p class="intro">Pick two people, living or dead, to see the shortest chain of meetings between them.</p>
+        <p class="try">Loading…</p>
       </main>
     </div>
     <script type="module" src="/src/main.tsx"></script>

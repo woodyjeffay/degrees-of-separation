@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { buildGraph, cutLinks, shortestPath } from '../lib/graph.ts'
+import { buildGraph, shortestPath } from '../lib/graph.ts'
 import { links, people, personById } from '../lib/data.ts'
-import { lastYear, yearsBetween } from '../lib/format.ts'
 import { PersonPicker } from './PersonPicker.tsx'
 import { Cascade } from './Cascade.tsx'
 import { Chain } from './Chain.tsx'
@@ -21,7 +20,6 @@ function readUrl(): Query {
 }
 const toUrl = (q: Query) => `?from=${q.from}&to=${q.to}${q.disputed ? '&disputed=1' : ''}`
 const nameOf = (id: string) => personById.get(id)!.name
-const plural = (n: number, one: string, many: string) => `${n.toLocaleString('en')} ${n === 1 ? one : many}`
 
 export function App() {
   const [q, setQ] = useState(readUrl)
@@ -38,8 +36,8 @@ export function App() {
 
   const graph = q.disputed ? all : sure
   const path = useMemo(() => shortestPath(graph, q.from, q.to), [graph, q.from, q.to])
-  const cuts = useMemo(() => new Set(path ? cutLinks(graph, path) : []), [graph, path])
   const a = personById.get(q.from)!, b = personById.get(q.to)!
+  const n = path?.links.length
 
   const surprise = () => {
     const ids = [...graph.keys()]
@@ -55,48 +53,37 @@ export function App() {
     el?.focus({ preventScroll: true })
   }
 
-  let years = 0
-  if (path) {
-    const mids = path.people.map(id => personById.get(id)!)
-    years = yearsBetween(Math.min(...mids.map(p => p.born)), Math.max(...mids.map(lastYear)))
-  }
-
   return (
     <>
       <header className="top">
-        <a className="brand" href="/">Same Room</a>
-        <nav><a href="#rule">What counts</a> <a href="#checked">How it was checked</a></nav>
+        <h1><a href="/">Same Room</a></h1>
+        <a href="#checked">How this was made</a>
       </header>
       <main>
-        <h1>Who met whom, all the way back</h1>
-        <p className="intro">Choose two well-known people, living or dead. You get the shortest chain of people who really met, with a source for every meeting.</p>
+        <p className="intro">Pick two people, living or dead, to see the shortest chain of meetings between them.</p>
 
         <form className="ask" onSubmit={e => e.preventDefault()}>
           <PersonPicker label="From" people={withDisputed} value={a} onChange={from => go({ from })} />
           <button type="button" className="swap" onClick={() => go({ from: q.to, to: q.from })} aria-label="Swap the two people">⇄</button>
           <PersonPicker label="To" people={withDisputed} value={b} onChange={to => go({ to })} />
           <div className="options">
-            <button type="button" onClick={surprise}>Pick two at random</button>
-            <label><input type="checkbox" checked={q.disputed} onChange={e => go({ disputed: e.target.checked })} /> Allow disputed meetings</label>
+            <button type="button" onClick={surprise}>Random pair</button>
+            <label><input type="checkbox" checked={q.disputed} onChange={e => go({ disputed: e.target.checked })} /> Include disputed meetings</label>
           </div>
         </form>
 
-        <p className="try">Or try {EXAMPLES.map((e, i) => (
+        <p className="try">Try {EXAMPLES.map((e, i) => (
           <span key={e.from + e.to}>{i > 0 && (i === EXAMPLES.length - 1 ? ' or ' : ', ')}
             <a href={toUrl({ ...e, disputed: false })} onClick={ev => { ev.preventDefault(); go({ ...e, disputed: false }) }}>{nameOf(e.from)} to {nameOf(e.to)}</a>
-          </span>))}.</p>
+          </span>))}</p>
 
         <section className="result" aria-live="polite">
-          {q.from === q.to ? <h2>That is the same person twice. Choose someone else.</h2>
+          {q.from === q.to ? <h2>Pick two different people</h2>
             : path ? (
               <>
-                <h2>{path.links.length === 1 ? `${a.name} and ${b.name} met in person` : `${plural(path.links.length, 'meeting', 'meetings')} join ${a.name} and ${b.name}`}</h2>
-                <p className="span">
-                  {path.links.length === 1 ? 'No go-between needed.' : `${plural(path.people.length - 2, 'person stands', 'people stand')} between them. Together, these lives span ${years.toLocaleString('en')} years.`}
-                </p>
+                <h2>{n === 1 ? 'They met' : `${n} meetings apart`}</h2>
                 <Cascade path={path} onPick={jump} />
-                <p className="key"><span className="k life">A life</span> <span className="k join">When they met</span></p>
-                <Chain path={path} cuts={cuts} />
+                <Chain path={path} />
               </>
             ) : <NoChain q={q} go={go} />}
         </section>
@@ -110,10 +97,10 @@ function NoChain({ q, go }: { q: Query; go: (n: Partial<Query>) => void }) {
   const withThem = !q.disputed && shortestPath(all, q.from, q.to)
   return (
     <div className="empty">
-      <h2>We have no chain between {nameOf(q.from)} and {nameOf(q.to)}</h2>
+      <h2>No chain found</h2>
       {withThem
-        ? <p>One exists only if you accept meetings that historians dispute. <button type="button" onClick={() => go({ disputed: true })}>Allow disputed meetings</button></p>
-        : <p>One of them belongs to a circle we have not yet joined to the rest with good evidence. We leave the gap open instead of filling it with a guess.</p>}
+        ? <p>{nameOf(q.from)} and {nameOf(q.to)} connect only through disputed meetings. <button type="button" onClick={() => go({ disputed: true })}>Include disputed meetings</button></p>
+        : <p>We have no well-sourced link between {nameOf(q.from)} and {nameOf(q.to)}.</p>}
     </div>
   )
 }

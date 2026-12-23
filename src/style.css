@@ -23,17 +23,15 @@ button, input { font: inherit; color: inherit; }
 
 .top, main { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
 .top { display: flex; flex-wrap: wrap; gap: 0.25rem 2rem; align-items: baseline; justify-content: space-between; padding: 1.25rem 0; }
-.brand { font: 700 1.5rem/1 var(--serif); color: var(--ink); text-decoration: none; }
-.top nav { display: flex; gap: 1.5rem; }
+.top h1 a { color: var(--ink); text-decoration: none; }
 main { padding-bottom: 5rem; }
 
-h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); margin-top: clamp(1rem, 4vw, 2.75rem); letter-spacing: -0.015em; }
-.intro { margin-top: 0.75rem; max-width: 36rem; font-size: 1.3125rem; color: var(--soft); }
+h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); letter-spacing: -0.015em; }
+.intro { text-wrap: balance; max-width: 36rem; font-size: 1.3125rem; color: var(--soft); }
 
 /* The question */
 .ask { margin-top: 2rem; display: grid; grid-template-columns: 1fr auto 1fr; gap: 0.75rem; align-items: end; }
 .picker { position: relative; min-width: 0; }
-.picker label { display: block; color: var(--soft); margin-bottom: 0.2rem; }
 .picker input {
   width: 100%; padding: 0.5rem 0.9rem 0.6rem; border: 2px solid var(--ink); border-radius: 4px; background: var(--panel);
   font: 700 clamp(1.35rem, 1rem + 1.4vw, 1.9rem)/1.2 var(--serif); text-overflow: ellipsis;
@@ -62,7 +60,6 @@ h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); margin-top: clamp(1rem, 4v
 /* The answer */
 .result { margin-top: clamp(2.5rem, 6vw, 4rem); }
 .result h2 { font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem); }
-.span { margin-top: 0.4rem; color: var(--soft); }
 .cascade { margin-top: 1.5rem; }
 .cascade svg { display: block; overflow: visible; }
 .tick line { stroke: var(--line); stroke-width: 1; }
@@ -77,11 +74,6 @@ h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); margin-top: clamp(1rem, 4v
 .join.disputed { fill: var(--doubt); }
 .cascade .bar, .cascade .join { animation: arrive 260ms ease-out backwards; animation-delay: inherit; }
 @keyframes arrive { from { opacity: 0; } }
-.key { display: flex; gap: 1.5rem; margin-top: 0.5rem; color: var(--soft); }
-.k::before { content: ''; display: inline-block; margin-right: 0.5rem; }
-.k.life { cursor: default; }
-.k.life::before { width: 1.6rem; height: 0.6rem; background: var(--life); }
-.k.join::before { width: 0.3rem; height: 1rem; background: var(--meet); vertical-align: -0.15rem; }
 
 /* The evidence */
 .chain { list-style: none; margin: 2.5rem 0 0; padding: 0; max-width: 46rem; }
@@ -94,12 +86,11 @@ h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); margin-top: clamp(1rem, 4v
 .chain > li.disputed::after { border-left-style: dashed; border-color: var(--doubt); }
 .chain h3 { font-size: 1.625rem; }
 .who { color: var(--soft); }
-.meeting { margin-top: 0.75rem; padding: 0.9rem 1.1rem 1rem; background: var(--panel); border-radius: 4px; }
-.where { display: flex; flex-wrap: wrap; gap: 0 1rem; justify-content: space-between; }
+.meeting { margin-top: 0.75rem; }
+.where { display: flex; flex-wrap: wrap; gap: 0 1rem; }
 .grade { color: var(--soft); }
 .disputed > .meeting .grade { color: var(--doubt); font-weight: 700; }
 .source { margin-top: 0.5rem; font-size: 1.0625rem; color: var(--soft); overflow-wrap: anywhere; }
-.cut { margin-top: 0.5rem; padding-left: 0.75rem; border-left: 0.3rem solid var(--ink); }
 .empty { max-width: 40rem; }
 .empty p { margin-top: 0.75rem; }
 .empty button { margin-top: 0.75rem; display: block; }
@@ -120,10 +111,9 @@ h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); margin-top: clamp(1rem, 4v
   body { font-size: 1.125rem; }
   .ask { grid-template-columns: 1fr 1fr; }
   .picker { grid-column: 1 / -1; }
-  .swap { grid-column: 1 / -1; justify-self: center; transform: rotate(90deg); height: 2.75rem; width: 2.75rem; margin: -0.35rem 0 -1.6rem; }
+  .swap { grid-column: 1 / -1; justify-self: center; transform: rotate(90deg); height: 2.75rem; width: 2.75rem; margin: -0.35rem 0; }
   .chain > li { padding-left: 1.9rem; }
   .chain > li::before { width: 1.25rem; }
   .chain > li:not(.last)::after { left: 0.45rem; }
-  .meeting { padding: 0.8rem 0.9rem 0.9rem; }
 }
 @media (prefers-reduced-motion: reduce) { .cascade .bar, .cascade .join { animation: none; } }

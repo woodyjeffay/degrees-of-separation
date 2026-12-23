@@ -39,9 +39,8 @@ export function PersonPicker({ label, people, value, onChange }: Props) {
 
   return (
     <div className="picker">
-      <label htmlFor={id}>{label}</label>
       <input
-        ref={input} id={id} role="combobox" type="text" autoComplete="off" autoCorrect="off" spellCheck={false}
+        ref={input} id={id} role="combobox" type="text" aria-label={label} autoComplete="off" autoCorrect="off" spellCheck={false}
         aria-expanded={open} aria-controls={`${id}-list`} aria-autocomplete="list"
         aria-activedescendant={open && found[active] ? `${id}-${found[active].id}` : undefined}
         placeholder={open ? value.name : undefined} value={open ? text : value.name}
@@ -56,8 +55,8 @@ export function PersonPicker({ label, people, value, onChange }: Props) {
               <strong>{p.name}</strong> <span>{p.role}, {lifespan(p)}</span>
             </li>
           ))}
-          {matches.length > MOST && <li className="none">{(matches.length - MOST).toLocaleString('en')} more. Keep typing to narrow the list.</li>}
-          {!found.length && <li className="none">Nobody called “{text}” here yet. Try a surname, a role or a region.</li>}
+          {matches.length > MOST && <li className="none">{(matches.length - MOST).toLocaleString('en')} more</li>}
+          {!found.length && <li className="none">No match</li>}
         </ul>
       )}
     </div>

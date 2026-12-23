@@ -20,9 +20,6 @@ export function when(l: Link): string {
   return `${c}${l.start}–${l.end}`
 }
 
-/** Years between two dates. There is no year 0, so crossing BC to AD loses one. */
-export const yearsBetween = (a: number, b: number) => Math.abs(b - a) - (Math.sign(a) !== Math.sign(b) ? 1 : 0)
-
 export const fold = (s: string) =>
   s.replace(/[æÆ]/g, 'ae').replace(/[øØ]/g, 'o').replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036fʻ’'ʿʾ]/g, '').toLowerCase()
 
