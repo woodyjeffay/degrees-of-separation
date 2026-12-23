@@ -1,0 +1,78 @@
+{"a": "booker-t-washington", "b": "susan-b-anthony", "verdict": "change", "kind": "source", "set": {"start": 1902, "end": 1902, "place": "Rochester, New York", "source": "70-harper3", "locator": "1902, p. 1257", "explain": "Washington was among the guests at Anthony's home in Rochester in 1902, while the last volume of her suffrage history was being finished.", "terms": ["Among other guests", "Booker T. Washington"]}, "why": "Ch. 16 only puts both in one touring party at Windsor and says he was impressed; no exchange between them is described. Harper names him as a guest in Anthony's house."}
+{"a": "booker-t-washington", "b": "frederick-douglass", "verdict": "keep"}
+{"a": "booker-t-washington", "b": "henry-stanley", "verdict": "keep"}
+{"a": "booker-t-washington", "b": "grover-cleveland", "verdict": "change", "kind": "overstated", "set": {"explain": "Washington first met Cleveland when the president spent an hour in the Negro Building at the Atlanta Exposition."}, "why": "The text says the visit was 'at the request of myself and others', and the explanation never said the two met, which the passage does."}
+{"a": "booker-t-washington", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "buffalo-bill", "b": "queen-victoria", "verdict": "keep"}
+{"a": "annie-oakley", "b": "queen-victoria", "verdict": "keep"}
+{"a": "annie-oakley", "b": "sitting-bull", "verdict": "change", "kind": "overstated", "set": {"explain": "Sitting Bull adopted Oakley as a daughter in a hotel ceremony in Saint Paul and gave her a gold nugget.", "terms": ["The ceremony took place in the hotel", "gave to the girl a golden nugget"]}, "why": "The photographs went back and forth by messenger, and he shouted the name from a theatre seat. The adoption ceremony a page later is the actual meeting."}
+{"a": "buffalo-bill", "b": "annie-oakley", "verdict": "keep"}
+{"a": "buffalo-bill", "b": "sitting-bull", "verdict": "keep"}
+{"a": "annie-oakley", "b": "edward-vii", "verdict": "keep"}
+{"a": "geronimo", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "geronimo", "b": "nelson-miles", "verdict": "keep"}
+{"a": "alexander-graham-bell", "b": "pedro-ii", "verdict": "keep"}
+{"a": "alexander-graham-bell", "b": "helen-keller", "verdict": "change", "kind": "date", "set": {"start": 1886, "end": 1886}, "why": "The passage covers one interview when Keller was about six. Nothing in it supports 1904."}
+{"a": "helen-keller", "b": "mark-twain", "verdict": "keep"}
+{"a": "mark-twain", "b": "robert-louis-stevenson", "verdict": "keep"}
+{"a": "mark-twain", "b": "ulysses-grant", "verdict": "keep"}
+{"a": "ulysses-grant", "b": "queen-victoria", "verdict": "keep"}
+{"a": "ulysses-grant", "b": "edward-vii", "verdict": "change", "kind": "place", "set": {"place": "Epsom", "explain": "Grant first met the Prince of Wales at the Oaks, the horse race at Epsom, the morning after he reached London."}, "why": "The passage puts the meeting at the Oaks at Epsom, not in London."}
+{"a": "ulysses-grant", "b": "meiji", "verdict": "keep"}
+{"a": "ulysses-grant", "b": "li-hongzhang", "verdict": "keep"}
+{"a": "omai", "b": "samuel-johnson", "verdict": "change", "kind": "date", "set": {"start": 1774, "end": 1776, "locator": "Under 3 April 1776", "explain": "Johnson dined with Omai at Streatham and, with the light behind the guests, was afraid of mistaking him for Lord Mulgrave."}, "why": "Boswell gives no date for the dinner, only an undated remark placed by April 1776; Omai reached England in 1774. The light was behind the guests, not dim."}
+{"a": "omai", "b": "fanny-burney", "verdict": "keep"}
+{"a": "omai", "b": "joseph-banks", "verdict": "keep"}
+{"a": "omai", "b": "george-iii", "verdict": "change", "kind": "source", "set": {"start": 1774, "end": 1774, "place": "Kew", "source": "70-cook2", "locator": "Book 1, ch. 12", "explain": "Lord Sandwich introduced Omai to George III at Kew soon after he reached England, and the king received him graciously.", "terms": ["introduced him to his majesty at Kew", "most gracious reception"]}, "why": "Burney mentions only a sword and a visit to court, which that day was to hear the king's speech in the Lords. Cook describes the audience itself."}
+{"a": "omai", "b": "james-cook", "verdict": "keep"}
+{"a": "tupaia", "b": "james-cook", "verdict": "keep"}
+{"a": "tupaia", "b": "joseph-banks", "verdict": "keep"}
+{"a": "bennelong", "b": "arthur-phillip", "verdict": "keep"}
+{"a": "bennelong", "b": "john-hunter", "verdict": "keep"}
+{"a": "john-hunter", "b": "matthew-flinders", "verdict": "keep"}
+{"a": "matthew-flinders", "b": "joseph-banks", "verdict": "keep"}
+{"a": "hongi-hika", "b": "samuel-marsden", "verdict": "keep"}
+{"a": "hongi-hika", "b": "george-iv", "verdict": "keep"}
+{"a": "kamehameha-i", "b": "george-vancouver", "verdict": "keep"}
+{"a": "george-vancouver", "b": "james-cook", "verdict": "keep"}
+{"a": "liliuokalani", "b": "queen-victoria", "verdict": "keep"}
+{"a": "liliuokalani", "b": "grover-cleveland", "verdict": "keep"}
+{"a": "liliuokalani", "b": "queen-emma", "verdict": "keep"}
+{"a": "liliuokalani", "b": "kalakaua", "verdict": "change", "kind": "date", "set": {"start": 1856}, "why": "The passage shows them together at the 1856 wedding. Her adoption at birth into another household means contact from 1838 cannot be assumed."}
+{"a": "kalakaua", "b": "meiji", "verdict": "keep"}
+{"a": "kalakaua", "b": "li-hongzhang", "verdict": "keep"}
+{"a": "kalakaua", "b": "chulalongkorn", "verdict": "keep"}
+{"a": "kalakaua", "b": "leo-xiii", "verdict": "keep"}
+{"a": "kalakaua", "b": "edward-vii", "verdict": "keep"}
+{"a": "kalakaua", "b": "queen-victoria", "verdict": "keep"}
+{"a": "queen-emma", "b": "queen-victoria", "verdict": "keep"}
+{"a": "robert-louis-stevenson", "b": "kalakaua", "verdict": "keep"}
+{"a": "ayuba-diallo", "b": "hans-sloane", "verdict": "keep"}
+{"a": "ayuba-diallo", "b": "george-ii", "verdict": "keep"}
+{"a": "ayuba-diallo", "b": "john-montagu", "verdict": "keep"}
+{"a": "ignatius-sancho", "b": "john-montagu", "verdict": "keep"}
+{"a": "ignatius-sancho", "b": "thomas-gainsborough", "verdict": "keep"}
+{"a": "olaudah-equiano", "b": "queen-charlotte", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "explain": "Equiano wrote that he had the honour of presenting the queen with a petition for enslaved Africans, but he does not say he met her, and some accounts say he sent it."}, "why": "The petition is a written address, and the text describes no audience or words exchanged. Modern accounts split between presented and sent."}
+{"a": "mungo-park", "b": "joseph-banks", "verdict": "change", "kind": "overstated", "set": {"start": 1791, "end": 1794, "explain": "Park was introduced to Banks, whose influence got him a post as assistant surgeon on an East India ship and who later offered to back him for African travel."}, "why": "The article dates the job search to late 1791, and the post was assistant medical officer, not ship's surgeon."}
+{"a": "shaka", "b": "henry-fynn", "verdict": "keep"}
+{"a": "shaka", "b": "dingane", "verdict": "keep"}
+{"a": "dingane", "b": "mpande", "verdict": "change", "kind": "source", "set": {"start": 1828, "end": 1839, "source": "70-bird", "locator": "Minutes of the Volksraad, October 1839, pp. 536-538", "explain": "Mpande testified that when he came home from war to find his half-brother Dingane on the throne, Dingane would not let his captains kill him.", "terms": ["wished to kill me", "Dingaan would not allow it"]}, "why": "Britannica shows only kinship and a rebellion, and nothing about Mpande living under Dingane. Mpande's own testimony gives direct dealings, though no scene, so near-certain stands."}
+{"a": "mpande", "b": "cetshwayo", "verdict": "keep"}
+{"a": "cetshwayo", "b": "queen-victoria", "verdict": "keep"}
+{"a": "khama-iii", "b": "joseph-chamberlain", "verdict": "keep"}
+{"a": "khama-iii", "b": "queen-victoria", "verdict": "keep"}
+{"a": "david-livingstone", "b": "henry-stanley", "verdict": "keep"}
+{"a": "david-livingstone", "b": "queen-victoria", "verdict": "keep"}
+{"a": "david-livingstone", "b": "prince-albert", "verdict": "keep"}
+{"a": "henry-stanley", "b": "queen-victoria", "verdict": "keep"}
+{"a": "henry-stanley", "b": "mutesa-i", "verdict": "keep"}
+{"a": "john-speke", "b": "mutesa-i", "verdict": "keep"}
+{"a": "john-speke", "b": "richard-burton", "verdict": "keep"}
+{"a": "henry-stanley", "b": "tippu-tip", "verdict": "keep"}
+{"a": "robert-moffat", "b": "mzilikazi", "verdict": "keep"}
+{"a": "robert-moffat", "b": "david-livingstone", "verdict": "change", "kind": "date", "set": {"start": 1843, "end": 1843, "place": "Vaal River, South Africa", "locator": "P. 243", "explain": "Livingstone rode about 150 miles from Kuruman to welcome the Moffats as they travelled home from England.", "terms": ["delighted to meet David Livingstone", "He had ridden from Kuruman"]}, "why": "The cited passage gives a visit to the station and the marriage, and does not describe the two men together. Pp. 243-244 describe a meeting on the road; 1840-1858 was unsupported."}
+{"a": "samuel-crowther", "b": "queen-victoria", "verdict": "keep"}
+{"a": "samuel-crowther", "b": "prince-albert", "verdict": "keep"}
+{"a": "sarah-bonetta", "b": "queen-victoria", "verdict": "keep"}
+{"a": "menelik-ii", "b": "robert-skinner", "verdict": "keep"}
+{"a": "robert-skinner", "b": "theodore-roosevelt", "verdict": "keep"}

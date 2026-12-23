@@ -9,7 +9,9 @@ const get = async (u: string): Promise<any> => {
     const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(20000) })
     if (r.ok) return r.json()
     if (i === 5) throw new Error(`HTTP ${r.status}`)
-    await new Promise(f => setTimeout(f, 4000 * (i + 1)))
+    const wait = +(r.headers.get('retry-after') ?? 0) || 4 * (i + 1)
+    console.error(`HTTP ${r.status}, waiting ${wait}s`)
+    await new Promise(f => setTimeout(f, (wait + 1) * 1000))
   }
 }
 const chunk = <T>(xs: T[], n: number) => Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n))
@@ -30,6 +32,12 @@ for (const titles of chunk(todo, 50)) {
     if (byTitle.get(x)) qids.set(t, byTitle.get(x))
   }
 }
+// Saved after every batch, so a run that is cut short can carry on where it stopped.
+function save() {
+  if (prefix) return
+  const sorted = Object.fromEntries(Object.entries(wikidata).sort(([a], [b]) => a < b ? -1 : 1))
+  writeFileSync(new URL('../data/wikidata.json', import.meta.url), JSON.stringify(sorted).replaceAll('},"', '},\n"') + '\n')
+}
 const years = (claims: any[] = []) => claims.filter(c => c.rank !== 'deprecated').flatMap(c => {
   const v = c.mainsnak.datavalue?.value
   return v && v.precision >= 7 ? [+v.time.slice(0, v.time.indexOf('-', 1))] : []
@@ -43,9 +51,8 @@ for (const part of chunk([...qids], 50)) {
       human: (c.P31 ?? []).some((x: any) => x.mainsnak.datavalue?.value?.id === 'Q5'),
     } satisfies WikidataRow
   }
+  save()
 }
-const sorted = Object.fromEntries(Object.entries(wikidata).sort(([a], [b]) => a < b ? -1 : 1))
-if (!prefix) writeFileSync(new URL('../data/wikidata.json', import.meta.url), JSON.stringify(sorted, null, 0).replaceAll('},"', '},\n"') + '\n')
 
 for (const p of people) {
   const w = wikidata[p.wiki]

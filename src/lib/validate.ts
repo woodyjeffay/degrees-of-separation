@@ -75,7 +75,7 @@ export function validateAll(people: Person[], links: Link[], sources: Map<string
   const qids = new Map<string, string>()
   for (const p of people) {
     if (map.has(p.id)) e.push(`${p.id}: duplicate person`)
-    if (qids.has(p.qid)) e.push(`${p.id}: same Wikidata id as ${qids.get(p.qid)}`)
+    if (p.qid && qids.has(p.qid)) e.push(`${p.id}: same Wikidata id as ${qids.get(p.qid)}`)
     map.set(p.id, p)
     qids.set(p.qid, p.id)
     e.push(...validatePerson(p))
