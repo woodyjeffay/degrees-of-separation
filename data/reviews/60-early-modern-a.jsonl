@@ -1,0 +1,66 @@
+{"a": "henry-vii-england", "b": "henry-viii", "verdict": "keep"}
+{"a": "wolsey", "b": "henry-vii-england", "verdict": "keep"}
+{"a": "erasmus", "b": "henry-viii", "verdict": "keep"}
+{"a": "erasmus", "b": "thomas-more", "verdict": "change", "kind": "date", "set": {"start": 1509, "end": 1509, "place": "Bucklersbury, London", "source": "60-eb-erasmus", "locator": "Paragraph on his return from Italy", "explain": "Back from Italy, Erasmus stayed at More’s London house and wrote In Praise of Folly there.", "terms": ["in Thomas More’s house in Bucklersbury", "In the autumn he reached London"]}, "why": "The DNB puts In Praise of Folly in 1508, but Erasmus was still in Italy then. Britannica has him come from Rome to More's house in the autumn of 1509 and write it there. It places his return about eighteen months before April 1511."}
+{"a": "thomas-more", "b": "henry-viii", "verdict": "keep"}
+{"a": "wolsey", "b": "henry-viii", "verdict": "keep"}
+{"a": "henry-viii", "b": "charles-v", "verdict": "keep"}
+{"a": "henry-viii", "b": "francis-i-france", "verdict": "keep"}
+{"a": "cranmer", "b": "henry-viii", "verdict": "keep"}
+{"a": "cranmer", "b": "edward-vi", "verdict": "keep"}
+{"a": "edward-vi", "b": "elizabeth-i", "verdict": "change", "kind": "overstated", "set": {"source": "60-dnb-elizabeth", "locator": "Paragraph on Henry VIII’s death", "explain": "Edward was with his sister Elizabeth at Enfield when she was told that their father, Henry VIII, was dead.", "terms": ["in presence of her brother", "news of her father's death"]}, "why": "The cited line only says a third person moved both children to Enfield. The DNB on Elizabeth puts them together when she heard of their father's death."}
+{"a": "edward-vi", "b": "mary-i-england", "verdict": "keep"}
+{"a": "mary-i-england", "b": "elizabeth-i", "verdict": "keep"}
+{"a": "philip-ii-spain", "b": "elizabeth-i", "verdict": "keep"}
+{"a": "mary-i-england", "b": "philip-ii-spain", "verdict": "keep"}
+{"a": "reginald-pole", "b": "mary-i-england", "verdict": "keep"}
+{"a": "reginald-pole", "b": "philip-ii-spain", "verdict": "keep"}
+{"a": "reginald-pole", "b": "henry-viii", "verdict": "change", "kind": "overstated", "set": {"explain": "At an interview in York Place Pole urged Henry to give up the divorce. Accounts differ on details, but one has the furious king reach for his dagger."}, "why": "The interview is well attested, but the DNB itself notes that accounts of it differ, so the dagger should not be stated as plain fact."}
+{"a": "reginald-pole", "b": "william-cecil", "verdict": "keep"}
+{"a": "elizabeth-i", "b": "william-cecil", "verdict": "keep"}
+{"a": "elizabeth-i", "b": "walter-raleigh", "verdict": "keep"}
+{"a": "elizabeth-i", "b": "robert-cecil", "verdict": "keep"}
+{"a": "walter-raleigh", "b": "robert-cecil", "verdict": "keep"}
+{"a": "walter-raleigh", "b": "james-vi-i", "verdict": "keep"}
+{"a": "robert-cecil", "b": "james-vi-i", "verdict": "change", "kind": "terms", "set": {"terms": ["He was continued as secretary by James I", "Baron Cecil of Essendine"]}, "why": "The stored terms sit in a passage about nicknames, one of them used in letters. The article states elsewhere that James kept him as secretary, which is what supports the grade."}
+{"a": "francis-bacon", "b": "james-vi-i", "verdict": "change", "kind": "overstated", "set": {"place": "England", "source": "60-bacon-letters3", "locator": "Letter to the Earl of Northumberland, 1603, pp. 76–77", "explain": "Bacon was welcomed by the new king but complained that he never got the private talk he had come for.", "terms": ["no private conference to", "Majesty's first welcome"]}, "why": "Bacon's own letter says he was welcomed by the king but had no private conference to any purpose, so there was no private meeting. Neither source names London."}
+{"a": "francis-bacon", "b": "elizabeth-i", "verdict": "keep"}
+{"a": "john-dee", "b": "edward-vi", "verdict": "remove", "kind": "no-meeting", "why": "The DNB compresses Dee's own account. In the Compendious Rehearsal, ch. 3, where he lists every mark of royal favour, Dee says he was sent for to speak with Cecil, but of Edward he reports only the gift of a pension and a rectory."}
+{"a": "john-dee", "b": "william-cecil", "verdict": "change", "kind": "source", "set": {"source": "60-dee-tracts", "locator": "Compendious Rehearsal, ch. 3", "explain": "Told of Dee by the king’s tutor John Cheke, Cecil sent for him, and Dee still remembered their talk forty years later.", "terms": ["to come to the speech of the said Mr. Secretary"]}, "why": "Dee's own account is better evidence and dates the interview to 12 December 1551."}
+{"a": "john-dee", "b": "elizabeth-i", "verdict": "keep"}
+{"a": "john-dee", "b": "rudolf-ii", "verdict": "keep"}
+{"a": "john-knox", "b": "mary-queen-scots", "verdict": "keep"}
+{"a": "john-knox", "b": "john-calvin", "verdict": "keep"}
+{"a": "mary-queen-scots", "b": "james-vi-i", "verdict": "keep"}
+{"a": "mary-queen-scots", "b": "catherine-medici", "verdict": "keep"}
+{"a": "ben-jonson", "b": "francis-bacon", "verdict": "change", "kind": "source", "set": {"start": 1618, "end": 1618, "circa": false, "source": "60-drummond", "locator": "Section 13", "explain": "When Jonson was about to walk to Scotland, Bacon joked to him that he disliked seeing poetry go on any feet but dactyls and spondees.", "terms": ["Sir Francis Bacon said to him"]}, "why": "The DNB gives general familiarity with no date, and 1621 was a guess. Its own source, Drummond's notes of Jonson's talk, records a face-to-face remark in 1618."}
+{"a": "ben-jonson", "b": "shakespeare", "verdict": "keep"}
+{"a": "thomas-hobbes", "b": "francis-bacon", "verdict": "keep"}
+{"a": "thomas-hobbes", "b": "ben-jonson", "verdict": "change", "kind": "grade", "set": {"start": 1628, "end": 1629, "grade": "near-certain", "source": "60-aubrey", "locator": "Life of Sir Robert Aiton", "explain": "Hobbes told Aubrey that he used Jonson and Robert Aiton as critics for the dedication of his translation of Thucydides.", "terms": ["together with Ben Johnson", "translation of Thucydides"]}, "why": "The DNB only lists Jonson among his literary friends. Aubrey, who had it from Hobbes, gives a specific contact, though it could partly have been on paper."}
+{"a": "thomas-hobbes", "b": "galileo", "verdict": "keep"}
+{"a": "thomas-hobbes", "b": "descartes", "verdict": "change", "kind": "date", "set": {"start": 1647, "end": 1648}, "why": "Newcastle reached Paris only in April 1645 (DNB), and Descartes visited France only in 1644, 1647 and 1648 (Britannica), so the dinner cannot be 1644 to 1646."}
+{"a": "thomas-hobbes", "b": "charles-ii", "verdict": "keep"}
+{"a": "henry-wotton", "b": "james-vi-i", "verdict": "keep"}
+{"a": "henry-wotton", "b": "kepler", "verdict": "keep"}
+{"a": "henry-wotton", "b": "john-milton", "verdict": "keep"}
+{"a": "tycho-brahe", "b": "james-vi-i", "verdict": "keep"}
+{"a": "tycho-brahe", "b": "kepler", "verdict": "keep"}
+{"a": "tycho-brahe", "b": "rudolf-ii", "verdict": "change", "kind": "grade", "set": {"start": 1599, "end": 1599, "grade": "documented", "explain": "Rudolf received Tycho in audience soon after he reached Prague, talked with him at length in Latin and was given three volumes of his works.", "terms": ["received in audience by the Emperor", "three volumes of his works"]}, "why": "The cited line says only that he rarely went to Prague. The same book describes his audience with the emperor in 1599."}
+{"a": "kepler", "b": "rudolf-ii", "verdict": "keep"}
+{"a": "james-vi-i", "b": "charles-i", "verdict": "keep"}
+{"a": "charles-i", "b": "charles-ii", "verdict": "keep"}
+{"a": "charles-ii", "b": "james-ii-england", "verdict": "keep"}
+{"a": "oliver-cromwell", "b": "charles-i", "verdict": "keep"}
+{"a": "oliver-cromwell", "b": "george-fox", "verdict": "keep"}
+{"a": "george-fox", "b": "william-penn", "verdict": "keep"}
+{"a": "john-milton", "b": "galileo", "verdict": "keep"}
+{"a": "william-penn", "b": "james-ii-england", "verdict": "keep"}
+{"a": "william-penn", "b": "peter-great", "verdict": "change", "kind": "date", "set": {"start": 1698, "end": 1698, "place": "London", "locator": "Paragraph on 1697"}, "why": "Peter was in England only from January to April 1698 (Evelyn's diary, 30 January and 21 April 1698). The DNB's 1697 is probably the old-style year. Clarkson's life of Penn puts the visit at the tsar's London house, not Deptford."}
+{"a": "william-penn", "b": "queen-anne", "verdict": "keep"}
+{"a": "samuel-pepys", "b": "charles-ii", "verdict": "change", "kind": "overstated", "set": {"start": 1666, "end": 1666, "place": "Whitehall", "locator": "2 September 1666", "explain": "Pepys told the king about the Great Fire, and Charles sent him to the Lord Mayor with orders to pull down houses in its path.", "terms": ["did tell the King and Duke of Yorke what I saw", "the King commanded me to go to my Lord Mayor"]}, "why": "In the 1660 entry the king tells his tale to the company on deck and is not said to address Pepys. On 2 September 1666 the two speak directly."}
+{"a": "samuel-pepys", "b": "james-ii-england", "verdict": "keep"}
+{"a": "john-evelyn", "b": "samuel-pepys", "verdict": "change", "kind": "place", "set": {"place": "London or Deptford"}, "why": "The entry does not say London. Evelyn's home was Sayes Court in Deptford, though he also lodged in Whitehall, so the place is uncertain."}
+{"a": "john-evelyn", "b": "christopher-wren", "verdict": "change", "kind": "place", "set": {"place": "London or Deptford"}, "why": "The entry does not say London. Evelyn's home was Sayes Court in Deptford, though he also lodged in Whitehall, so the place is uncertain."}
+{"a": "samuel-pepys", "b": "christopher-wren", "verdict": "change", "kind": "place", "set": {"place": "London or Deptford"}, "why": "The entry does not say London. Evelyn's home was Sayes Court in Deptford, though he also lodged in Whitehall, so the place is uncertain."}
+{"a": "john-evelyn", "b": "hans-sloane", "verdict": "change", "kind": "no-meeting", "set": {"start": 1698, "end": 1698, "grade": "documented", "locator": "7 December 1698", "explain": "Evelyn and Sloane, then secretary of the Royal Society, went together with a small deputation to swear in its new president.", "terms": ["our Secretary, Dr. Sloane", "wait on our new President"]}, "why": "The 1691 entry describes the collection and never says Sloane was there. The entry for 7 December 1698 puts both men on one small Royal Society deputation."}
+{"a": "john-evelyn", "b": "charles-ii", "verdict": "keep"}

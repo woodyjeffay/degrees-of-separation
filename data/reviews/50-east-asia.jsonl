@@ -1,0 +1,114 @@
+{"a": "genghis-khan", "b": "qiu-chuji", "verdict": "keep"}
+{"a": "genghis-khan", "b": "yelu-chucai", "verdict": "change", "kind": "date", "set": {"start": 1218, "end": 1227, "place": "Mongolia and Central Asia", "locator": "Extract from the Si yu lu, pp. 9–13", "explain": "A captive since Beijing fell in 1215, Yelü Chucai reached the khan’s camp in 1218 and went with him on the western campaign.", "terms": ["accompanied Chinghiz", "reached the camp of"]}, "why": "The same book has him travel to the khan's camp only in spring 1218, three years after Beijing fell, so 1215 and Beijing are wrong for the meeting."}
+{"a": "genghis-khan", "b": "kublai-khan", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "The article says the boy took part in the campaign but describes no contact. Shared service in an army is not a meeting; the grandfather and grandson tie makes one hard to doubt."}
+{"a": "kublai-khan", "b": "hulagu-khan", "verdict": "change", "kind": "date", "set": {"start": 1251, "end": 1251, "place": "Mongolia", "explain": "The brothers Kublai and Hulagu stood together among the princes at the feast for Möngke’s enthronement."}, "why": "The passage covers the 1251 enthronement only. It also puts the princes in general on the right, not these two by name."}
+{"a": "mongke-khan", "b": "kublai-khan", "verdict": "keep"}
+{"a": "mongke-khan", "b": "hulagu-khan", "verdict": "keep"}
+{"a": "sorghaghtani", "b": "mongke-khan", "verdict": "keep"}
+{"a": "sorghaghtani", "b": "kublai-khan", "verdict": "keep"}
+{"a": "sorghaghtani", "b": "hulagu-khan", "verdict": "keep"}
+{"a": "william-rubruck", "b": "mongke-khan", "verdict": "keep"}
+{"a": "william-rubruck", "b": "batu-khan", "verdict": "keep"}
+{"a": "william-rubruck", "b": "guillaume-boucher", "verdict": "keep"}
+{"a": "john-plano-carpini", "b": "guyuk-khan", "verdict": "keep"}
+{"a": "john-plano-carpini", "b": "innocent-iv", "verdict": "change", "kind": "date", "set": {"start": 1247, "end": 1247, "place": "Lyon", "grade": "documented", "source": "50-eb-carpini", "locator": "Carpini, Joannes de Plano", "explain": "Back from Mongolia, the friar found the pope still at Lyon and handed over his report and the great khan’s letter.", "terms": ["found the pope still at Lyons", "delivered their report"]}, "why": "The cited article wrongly has him sent after the council; he left Lyon on 16 April 1245, before it opened, as Beazley notes. The return in 1247 is a described meeting."}
+{"a": "marco-polo", "b": "kublai-khan", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "explain": "Polo’s own book says his father presented him to Kublai, who welcomed him to court. Most historians accept that he reached China, but a few doubt it and many think he inflated his role there."}, "why": "One self-interested account, co-written with a romance author, and no independent record of the audience. Rossabi and others accept the journey but say he exaggerated his part. Not strong enough for documented; the outright doubters are too few for disputed."}
+{"a": "rabban-bar-sauma", "b": "arghun", "verdict": "keep"}
+{"a": "rabban-bar-sauma", "b": "andronikos-ii", "verdict": "keep"}
+{"a": "rabban-bar-sauma", "b": "philip-iv-france", "verdict": "keep"}
+{"a": "rabban-bar-sauma", "b": "edward-i", "verdict": "keep"}
+{"a": "rabban-bar-sauma", "b": "nicholas-iv", "verdict": "keep"}
+{"a": "rabban-bar-sauma", "b": "yahballaha-iii", "verdict": "keep"}
+{"a": "yahballaha-iii", "b": "abaqa-khan", "verdict": "change", "kind": "source", "set": {"locator": "ch. 3"}, "why": "The audience closes chapter 3; chapter 4 starts after it."}
+{"a": "john-montecorvino", "b": "temur-khan", "verdict": "keep"}
+{"a": "john-montecorvino", "b": "nicholas-iv", "verdict": "keep"}
+{"a": "fifth-dalai-lama", "b": "shunzhi", "verdict": "keep"}
+{"a": "adam-schall", "b": "shunzhi", "verdict": "keep"}
+{"a": "matteo-ricci", "b": "xu-guangqi", "verdict": "keep"}
+{"a": "matteo-ricci", "b": "alessandro-valignano", "verdict": "keep"}
+{"a": "matteo-ricci", "b": "michele-ruggieri", "verdict": "keep"}
+{"a": "matteo-ripa", "b": "kangxi", "verdict": "keep"}
+{"a": "matteo-ripa", "b": "george-i", "verdict": "keep"}
+{"a": "shen-fuzong", "b": "louis-xiv", "verdict": "keep"}
+{"a": "shen-fuzong", "b": "james-ii-england", "verdict": "keep"}
+{"a": "shen-fuzong", "b": "thomas-hyde", "verdict": "keep"}
+{"a": "george-macartney", "b": "qianlong", "verdict": "change", "kind": "source", "set": {"locator": "ch. 11, Reception by the Emperor, p. 304"}, "why": "The page is in chapter 11, not 12."}
+{"a": "george-macartney", "b": "george-iii", "verdict": "change", "kind": "overstated", "set": {"explain": "Macartney went to the levee after the king’s illness and wrote to a friend that what George said to him was proper and guarded."}, "why": "The letter is to Sir George Staunton, not home."}
+{"a": "george-macartney", "b": "voltaire", "verdict": "keep"}
+{"a": "george-thomas-staunton", "b": "qianlong", "verdict": "keep"}
+{"a": "george-thomas-staunton", "b": "george-macartney", "verdict": "keep"}
+{"a": "george-thomas-staunton", "b": "william-amherst", "verdict": "keep"}
+{"a": "william-amherst", "b": "napoleon", "verdict": "keep"}
+{"a": "luis-frois", "b": "oda-nobunaga", "verdict": "keep"}
+{"a": "luis-frois", "b": "toyotomi-hideyoshi", "verdict": "keep"}
+{"a": "oda-nobunaga", "b": "toyotomi-hideyoshi", "verdict": "keep"}
+{"a": "alessandro-valignano", "b": "oda-nobunaga", "verdict": "change", "kind": "overstated", "set": {"explain": "Nobunaga marvelled at the tall Italian’s height, received him kindly and saw much of him during the two months he spent at Azuchi."}, "why": "Murdoch says Nobunaga laughed at Valignano's black servant, not at Valignano, and that Valignano followed him to Azuchi, not that he was invited to stay."}
+{"a": "alessandro-valignano", "b": "toyotomi-hideyoshi", "verdict": "change", "kind": "source", "set": {"locator": "ch. 10, p. 263"}, "why": "Page 263 is in chapter 10, not 11."}
+{"a": "alessandro-valignano", "b": "ito-mancio", "verdict": "keep"}
+{"a": "ito-mancio", "b": "gregory-xiii", "verdict": "keep"}
+{"a": "ito-mancio", "b": "philip-ii-spain", "verdict": "keep"}
+{"a": "toyotomi-hideyoshi", "b": "tokugawa-ieyasu", "verdict": "change", "kind": "source", "set": {"start": 1598, "end": 1598, "place": "Fushimi, near Kyoto", "locator": "ch. 13, p. 385", "explain": "The dying Hideyoshi called Ieyasu to his sickroom and asked him to look after his young son.", "terms": ["sick-room", "My son Hideyori is still young"]}, "why": "The cited line says only that Ieyasu went to Kyoto. The same book describes a face-to-face talk in 1598."}
+{"a": "william-adams", "b": "tokugawa-ieyasu", "verdict": "keep"}
+{"a": "john-saris", "b": "tokugawa-ieyasu", "verdict": "keep"}
+{"a": "john-saris", "b": "william-adams", "verdict": "keep"}
+{"a": "hasekura-tsunenaga", "b": "philip-iii-spain", "verdict": "change", "kind": "source", "set": {"locator": "ch. 20, p. 597"}, "why": "Page 597 is in chapter 20, not 19."}
+{"a": "hasekura-tsunenaga", "b": "paul-v", "verdict": "change", "kind": "source", "set": {"locator": "ch. 20, pp. 597–598"}, "why": "These pages are in chapter 20, not 19."}
+{"a": "engelbert-kaempfer", "b": "tokugawa-tsunayoshi", "verdict": "keep"}
+{"a": "francis-xavier", "b": "john-iii-portugal", "verdict": "change", "kind": "source", "set": {"locator": "ch. 3, p. 70"}, "why": "The passage comes before chapter 4 begins."}
+{"a": "phagpa", "b": "kublai-khan", "verdict": "change", "kind": "date", "set": {"end": 1275}, "why": "Rockhill has the lama go home to Sakya in 1275 and die there, so contact cannot run to 1280."}
+{"a": "mongke-khan", "b": "guillaume-boucher", "verdict": "keep"}
+{"a": "altan-khan", "b": "third-dalai-lama", "verdict": "change", "kind": "date", "set": {"start": 1578, "end": 1578, "place": "Near Lake Kokonor", "source": "50-tol-sonam", "locator": "whole article", "explain": "Altan Khan’s envoys brought the lama north, and when the two met the khan gave him the title that became Dalai Lama.", "terms": ["Upon meeting Altan Khan", "A second delegation arrived in 1577"]}, "why": "Rockhill's 1576 and Ordos are out of date. The second invitation came in 1577, the lama was still travelling in 1578, and modern historians (Goldstein, Kapstein) put the meeting in Amdo near Kokonor. The cited article does not name the spot."}
+{"a": "ferdinand-verbiest", "b": "kangxi", "verdict": "keep"}
+{"a": "ferdinand-verbiest", "b": "adam-schall", "verdict": "keep"}
+{"a": "jean-francois-gerbillon", "b": "kangxi", "verdict": "keep"}
+{"a": "joachim-bouvet", "b": "kangxi", "verdict": "keep"}
+{"a": "jean-francois-gerbillon", "b": "joachim-bouvet", "verdict": "keep"}
+{"a": "xuanzang", "b": "harsha", "verdict": "keep"}
+{"a": "xuanzang", "b": "emperor-taizong", "verdict": "keep"}
+{"a": "akbar", "b": "tansen", "verdict": "keep"}
+{"a": "akbar", "b": "rodolfo-acquaviva", "verdict": "keep"}
+{"a": "akbar", "b": "antonio-monserrate", "verdict": "keep"}
+{"a": "rodolfo-acquaviva", "b": "antonio-monserrate", "verdict": "keep"}
+{"a": "abul-fazl", "b": "rodolfo-acquaviva", "verdict": "change", "kind": "source", "set": {"start": 1580, "end": 1582, "locator": "pp. 53–57", "explain": "Abu’l-Fazl spoke up for the Christian view in a debate before Akbar, and Acquaviva complimented him on it.", "terms": ["Rudolf not only agreed", "seemed to be inspired by a divine earnestness"]}, "why": "Note 80 is an editor quoting a later article about 'the priests'. Monserrate's own text has the two men in the same debate, one praising the other."}
+{"a": "babur", "b": "humayun", "verdict": "keep"}
+{"a": "humayun", "b": "tahmasp-i", "verdict": "keep"}
+{"a": "humayun", "b": "akbar", "verdict": "keep"}
+{"a": "jahangir", "b": "shah-jahan", "verdict": "keep"}
+{"a": "jahangir", "b": "nur-jahan", "verdict": "keep"}
+{"a": "shah-jahan", "b": "dara-shikoh", "verdict": "keep"}
+{"a": "jahangir", "b": "william-hawkins", "verdict": "keep"}
+{"a": "jahangir", "b": "thomas-coryat", "verdict": "change", "kind": "source", "set": {"explain": "Coryat made a speech in Persian; the emperor warned him off going to Samarkand and threw him a hundred pieces of silver from a window.", "terms": ["sum of mony that he threw", "travell", "a hundred peeces of silver"]}, "why": "The stored words come from Terry's later second-hand account, which Foster calls unreliable. Coryat's own letter, at the page cited, describes the talk."}
+{"a": "jahangir", "b": "thomas-roe", "verdict": "keep"}
+{"a": "thomas-roe", "b": "thomas-coryat", "verdict": "keep"}
+{"a": "thomas-roe", "b": "shah-jahan", "verdict": "change", "kind": "source", "set": {"start": 1616, "end": 1616, "locator": "February 1616, pp. 135–137", "explain": "Roe visited the prince, refused to bow in the Mughal way, and argued with him over a promised trading order and rowdy English sailors.", "terms": ["I was very welcome", "the Prince smiled"]}, "why": "A bow across the court is thin evidence of contact. The same diary records a long conversation between them."}
+{"a": "thomas-roe", "b": "james-vi-i", "verdict": "keep"}
+{"a": "thomas-roe", "b": "elizabeth-i", "verdict": "keep"}
+{"a": "francois-bernier", "b": "dara-shikoh", "verdict": "keep"}
+{"a": "niccolao-manucci", "b": "shivaji", "verdict": "keep"}
+{"a": "stamford-raffles", "b": "napoleon", "verdict": "keep"}
+{"a": "stamford-raffles", "b": "george-iv", "verdict": "change", "kind": "source", "set": {"locator": "ch. 10, p. 319"}, "why": "The passage is in chapter 10, not on p. 311."}
+{"a": "stamford-raffles", "b": "lord-minto", "verdict": "keep"}
+{"a": "george-macartney", "b": "catherine-great", "verdict": "change", "kind": "source", "set": {"locator": "ch. 1, p. 16"}, "why": "The speech comes before chapter 2 begins."}
+{"a": "rammohun-roy", "b": "william-bentinck", "verdict": "change", "kind": "source", "set": {"locator": "ch. 7, p. 257, quoting Bentinck’s minute", "explain": "Bentinck wrote that Roy, though a firm opponent of widow-burning, warned him in conversation that a ban could stir up distrust.", "terms": ["mentioned to me in conversation", "that enlightened native"]}, "why": "The cited anecdote reached the author through a friend. Bentinck's own minute, quoted two pages on, records the conversation."}
+{"a": "rammohun-roy", "b": "robert-owen", "verdict": "change", "kind": "source", "set": {"place": "London", "locator": "ch. 8, p. 329", "explain": "Roy and Owen were guests of a Dr Arnott, and Owen argued hard but failed to win him over to socialism.", "terms": ["Robert Owen, the father of", "The religious and the econmnic reformers"]}, "why": "The stored words are from a later editors' note, not Collet. Her own text at p. 329 tells the story."}
+{"a": "ranjit-singh", "b": "william-bentinck", "verdict": "change", "kind": "overstated", "set": {"locator": "Introduction, pp. xxxvii–xxxviii", "explain": "The governor-general and the Sikh ruler met with great pomp, once Ranjit Singh had waved aside disputes over etiquette."}, "why": "The passage does not mention gifts at this meeting; it speaks of presents exchanged with British governors in general."}
+{"a": "ranjit-singh", "b": "lord-auckland", "verdict": "keep"}
+{"a": "ranjit-singh", "b": "duleep-singh", "verdict": "remove", "kind": "no-meeting", "why": "The passage only lists Duleep among the sons left at Ranjit Singh's death, when he was nine months old. Kinship alone; I found no source that puts the two together."}
+{"a": "duleep-singh", "b": "queen-victoria", "verdict": "keep"}
+{"a": "duleep-singh", "b": "prince-albert", "verdict": "keep"}
+{"a": "warren-hastings", "b": "george-iv", "verdict": "keep"}
+{"a": "warren-hastings", "b": "alexander-i", "verdict": "keep"}
+{"a": "warren-hastings", "b": "duke-wellington", "verdict": "keep"}
+{"a": "william-jones", "b": "samuel-johnson", "verdict": "keep"}
+{"a": "mongkut", "b": "anna-leonowens", "verdict": "keep"}
+{"a": "mongkut", "b": "john-bowring", "verdict": "keep"}
+{"a": "mongkut", "b": "townsend-harris", "verdict": "keep"}
+{"a": "john-bowring", "b": "jeremy-bentham", "verdict": "keep"}
+{"a": "john-bowring", "b": "louis-philippe", "verdict": "keep"}
+{"a": "townsend-harris", "b": "tokugawa-iesada", "verdict": "keep"}
+{"a": "shah-jahan", "b": "aurangzeb", "verdict": "change", "kind": "source", "set": {"locator": "ch. on Shah Jahan’s sons", "explain": "Manucci says Shah Jahan let only one son a day come before him to keep the peace, until Aurangzeb’s attack on his brother made him send the princes away.", "terms": ["only one prince should come", "But Aurangzeb, pricked by envy"]}, "why": "The beggar tale is hearsay from before Manucci arrived, and he says it was staged. The father and son tie at court carries the link, so near-certain stands."}
+{"a": "akbar", "b": "abul-fazl", "verdict": "change", "kind": "grade", "set": {"start": 1581, "end": 1581, "place": "On campaign, northern India", "grade": "documented", "locator": "p. 118", "explain": "On the march against his brother, Akbar had Abu’l-Fazl read him a Jesuit’s summary of the Passion and asked questions as he listened.", "terms": ["ordered Abdulfasilius to read it", "While the reading was going on"]}, "why": "Same book, better passage: Monserrate, who was there, describes the two together."}
+{"a": "william-rubruck", "b": "louis-ix", "verdict": "keep"}
+{"a": "john-plano-carpini", "b": "batu-khan", "verdict": "keep"}
+{"a": "akbar", "b": "jahangir", "verdict": "keep"}
+{"a": "niccolao-manucci", "b": "dara-shikoh", "verdict": "keep"}

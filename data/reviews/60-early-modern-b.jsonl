@@ -1,0 +1,65 @@
+{"a": "robert-boyle", "b": "hans-sloane", "verdict": "keep"}
+{"a": "christopher-wren", "b": "bernini", "verdict": "keep"}
+{"a": "christopher-wren", "b": "edmond-halley", "verdict": "keep"}
+{"a": "isaac-newton", "b": "edmond-halley", "verdict": "keep"}
+{"a": "edmond-halley", "b": "peter-great", "verdict": "change", "kind": "date", "set": {"start": 1698, "end": 1698, "place": "London"}, "why": "DNB's 1697 cannot be right: Peter only reached England in January 1698 (1697 old style). Alan Cook's Oxford DNB life independently says Halley met him."}
+{"a": "isaac-newton", "b": "queen-anne", "verdict": "keep"}
+{"a": "isaac-newton", "b": "huygens", "verdict": "keep"}
+{"a": "isaac-newton", "b": "caroline-ansbach", "verdict": "keep"}
+{"a": "hans-sloane", "b": "george-ii", "verdict": "change", "kind": "date", "set": {"start": 1727, "end": 1727}, "why": "1741 is the year Sloane left the Royal Society chair, not the end of his royal post; the passage dates only the 1727 appointment. No meeting is described, so near-certain is the ceiling."}
+{"a": "william-iii-england", "b": "charles-ii", "verdict": "keep"}
+{"a": "william-iii-england", "b": "peter-great", "verdict": "keep"}
+{"a": "samuel-johnson", "b": "queen-anne", "verdict": "keep"}
+{"a": "george-i", "b": "george-ii", "verdict": "change", "kind": "date", "set": {"start": 1714, "end": 1714, "place": "London", "grade": "documented", "locator": "Paragraph on the royal entry, September 1714", "explain": "George I made his ceremonial entry into London as the new king with his son, now Prince of Wales, beside him.", "terms": ["his royal entry into London", "with the Prince of Wales by his side"]}, "why": "The cited passage shows an order and a quarrel, not the two together, and does not say they shared the palace. The same article puts them side by side in 1714."}
+{"a": "george-i", "b": "robert-walpole", "verdict": "keep"}
+{"a": "george-i", "b": "handel", "verdict": "change", "kind": "legend", "set": {"start": 1710, "end": 1711, "circa": true, "place": "Hanover", "grade": "near-certain", "locator": "Paragraph on 1710", "explain": "Handel became master of music at the Hanover court of the elector, who was later King George I of Britain.", "terms": ["he received from the elector the title of", "Handel arrived in London near the end of 1710"]}, "why": "The Water Music forgiveness story is an 18th-century anecdote that historians now discount, and the passage reports no meeting. The court post at Hanover is sound but gives only a working relationship."}
+{"a": "robert-walpole", "b": "caroline-ansbach", "verdict": "keep"}
+{"a": "robert-walpole", "b": "queen-anne", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain", "explain": "While Marlborough was abroad it fell to Walpole, as secretary at war, to handle his army business with Queen Anne."}, "why": "The passage gives a duty that implies audiences but describes none."}
+{"a": "george-ii", "b": "george-iii", "verdict": "keep"}
+{"a": "leonardo-da-vinci", "b": "cesare-borgia", "verdict": "keep"}
+{"a": "leonardo-da-vinci", "b": "francis-i-france", "verdict": "change", "kind": "overstated", "set": {"start": 1516, "end": 1519, "circa": true, "place": "Amboise", "locator": "Paragraph on his last years at Cloux", "explain": "Leonardo spent his last years in a house the king gave him near Amboise, where the court often came and Francis enjoyed his company.", "terms": ["Castle of Cloux near Amboise", "the king delighted in his company"]}, "why": "No surviving record shows the Bologna presentation or the ride to Milan; biographers infer both. The years at Amboise are securely attested in the same article."}
+{"a": "machiavelli", "b": "cesare-borgia", "verdict": "keep"}
+{"a": "michelangelo", "b": "julius-ii", "verdict": "keep"}
+{"a": "michelangelo", "b": "vasari", "verdict": "keep"}
+{"a": "michelangelo", "b": "titian", "verdict": "keep"}
+{"a": "titian", "b": "vasari", "verdict": "keep"}
+{"a": "titian", "b": "paul-iii", "verdict": "keep"}
+{"a": "titian", "b": "charles-v", "verdict": "change", "kind": "grade", "set": {"start": 1547, "end": 1548, "place": "Augsburg", "grade": "near-certain", "locator": "Paragraph on 1547", "explain": "Titian was called from Venice to Augsburg to paint Charles V at his court.", "terms": ["summoned away from Venice in 1547 to paint Charles V"]}, "why": "A portrait is not proof of a sitting, and the 1532 Bologna likeness is often tied to another painter's portrait. The summons to court at Augsburg is firmer, but no meeting is described."}
+{"a": "titian", "b": "philip-ii-spain", "verdict": "change", "kind": "grade", "set": {"grade": "near-certain"}, "why": "The passage says Titian came to take Philip's likeness, but describes no sitting or meeting."}
+{"a": "cellini", "b": "michelangelo", "verdict": "keep"}
+{"a": "cellini", "b": "titian", "verdict": "change", "kind": "date", "set": {"start": 1545, "end": 1547, "circa": true, "locator": "Book 2, ch. 62, flight to Venice", "explain": "Cellini called on Titian in Venice, after leaving Florence to escape an enemy at court, and was warmly received.", "terms": ["paid visits to the admirable painter Titian", "received me with marked kindness"]}, "why": "Wrong journey: the passage is in Book 2, after his August 1545 return to Florence and before the 1547 flood, not the 1535 trip in Book 1."}
+{"a": "cellini", "b": "charles-v", "verdict": "keep"}
+{"a": "cellini", "b": "paul-iii", "verdict": "change", "kind": "overstated", "set": {"start": 1534, "end": 1535, "circa": true, "locator": "Book 1, ch. 75", "explain": "While Cellini was making the new pope's coins he was brought in to see him, and Paul told him he must be pardoned for a killing before he could have the mint post back.", "terms": ["used to introduce me to his Holiness", "I must first obtain pardon for the homicide"]}, "why": "In the cited passage Cellini is absent: a courtier explains he is in hiding, and the pope grants the safe-conduct without him. The next chapter has them face to face."}
+{"a": "durer", "b": "erasmus", "verdict": "keep"}
+{"a": "martin-luther", "b": "charles-v", "verdict": "keep"}
+{"a": "martin-luther", "b": "melanchthon", "verdict": "keep"}
+{"a": "martin-luther", "b": "cranach", "verdict": "keep"}
+{"a": "cranach", "b": "charles-v", "verdict": "keep"}
+{"a": "ignatius-loyola", "b": "francis-xavier", "verdict": "keep"}
+{"a": "ignatius-loyola", "b": "francis-borgia", "verdict": "keep"}
+{"a": "francis-borgia", "b": "charles-v", "verdict": "keep"}
+{"a": "teresa-avila", "b": "francis-borgia", "verdict": "keep"}
+{"a": "paul-iii", "b": "charles-v", "verdict": "keep"}
+{"a": "catherine-medici", "b": "henry-iv-france", "verdict": "keep"}
+{"a": "montaigne", "b": "henry-iv-france", "verdict": "keep"}
+{"a": "galileo", "b": "urban-viii", "verdict": "keep"}
+{"a": "bernini", "b": "urban-viii", "verdict": "keep"}
+{"a": "bernini", "b": "louis-xiv", "verdict": "keep"}
+{"a": "bernini", "b": "christina-sweden", "verdict": "keep"}
+{"a": "descartes", "b": "christina-sweden", "verdict": "change", "kind": "terms", "set": {"explain": "Christina brought Descartes to Stockholm for early morning philosophy lessons, and he last saw her when he handed over his plan for an academy ten days before he died.", "terms": ["an hour of philosophic instruction every morning at five", "he handed to her the statutes"]}, "why": "The cited words say only that she wanted lessons. The same paragraph records an actual meeting on 1 February 1650."}
+{"a": "descartes", "b": "pascal", "verdict": "keep"}
+{"a": "christina-sweden", "b": "mazarin", "verdict": "keep"}
+{"a": "christina-sweden", "b": "louis-xiv", "verdict": "keep"}
+{"a": "mazarin", "b": "louis-xiv", "verdict": "keep"}
+{"a": "moliere", "b": "louis-xiv", "verdict": "change", "kind": "grade", "set": {"grade": "documented", "explain": "After his company's first play before Louis XIV at the Louvre, Molière stepped forward and asked the king if they might add a short comedy.", "terms": ["appeared for the first time before Louis XIV", "came forward and asked the king's permission"]}, "why": "Acting before the king is only an audience, but the same paragraph has Molière address him and the king respond, which is direct contact."}
+{"a": "madame-sevigne", "b": "louis-xiv", "verdict": "keep"}
+{"a": "louis-xiv", "b": "james-ii-england", "verdict": "keep"}
+{"a": "leibniz", "b": "spinoza", "verdict": "change", "kind": "place", "set": {"place": "The Hague"}, "why": "The article's Amsterdam is wrong: Spinoza lived at The Hague, and Leibniz himself wrote that he showed Spinoza his argument 'when I was at the Hague'. The meeting itself is sound."}
+{"a": "leibniz", "b": "huygens", "verdict": "keep"}
+{"a": "leibniz", "b": "robert-boyle", "verdict": "keep"}
+{"a": "leibniz", "b": "peter-great", "verdict": "keep"}
+{"a": "voltaire", "b": "frederick-great", "verdict": "change", "kind": "date", "set": {"start": 1740, "end": 1740, "circa": false, "place": "Cleves", "source": "60-eb-voltaire", "locator": "Paragraph on September 1740", "explain": "After years of letters Voltaire and Frederick met for the first time at Cleves, and Voltaire later lived at his court for nearly three years.", "terms": ["in September 1740, master and pupil met for the first time at Cleves"]}, "why": "The cited article dates the move to Berlin to 1752, which contradicts the link's 1750. The Voltaire article gives a clear, correctly dated first meeting."}
+{"a": "voltaire", "b": "emilie-du-chatelet", "verdict": "change", "kind": "date", "set": {"start": 1734}, "why": "They grew close in 1733, but he moved to Cirey only after the 1734 warrant for his arrest."}
+{"a": "bach", "b": "frederick-great", "verdict": "keep"}
+{"a": "robert-walpole", "b": "george-ii", "verdict": "keep"}
+{"a": "caroline-ansbach", "b": "george-ii", "verdict": "keep"}

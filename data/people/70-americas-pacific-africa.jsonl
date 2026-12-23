@@ -51,13 +51,16 @@
 {"id": "mary-todd-lincoln", "name": "Mary Todd Lincoln", "wiki": "Mary Todd Lincoln", "born": 1818, "died": 1882, "region": "North America", "role": "First lady of the United States"}
 {"id": "sojourner-truth", "name": "Sojourner Truth", "wiki": "Sojourner Truth", "born": 1797, "died": 1883, "bornCirca": true, "region": "North America", "role": "Abolitionist and preacher"}
 {"id": "susan-b-anthony", "name": "Susan B. Anthony", "wiki": "Susan B. Anthony", "born": 1820, "died": 1906, "region": "North America", "role": "Campaigner for women's suffrage"}
+{"id": "booker-t-washington", "name": "Booker T. Washington", "wiki": "Booker T. Washington", "born": 1856, "died": 1915, "region": "North America", "role": "Educator, founder of Tuskegee"}
 {"id": "grover-cleveland", "name": "Grover Cleveland", "wiki": "Grover Cleveland", "born": 1837, "died": 1908, "region": "North America", "role": "Twice president of the United States"}
 {"id": "buffalo-bill", "name": "Buffalo Bill Cody", "wiki": "Buffalo Bill", "born": 1846, "died": 1917, "region": "North America", "role": "Scout and showman"}
 {"id": "annie-oakley", "name": "Annie Oakley", "wiki": "Annie Oakley", "born": 1860, "died": 1926, "region": "North America", "role": "Sharpshooter"}
 {"id": "sitting-bull", "name": "Sitting Bull", "wiki": "Sitting Bull", "born": 1831, "died": 1890, "bornCirca": true, "region": "North America", "role": "Hunkpapa Lakota leader"}
 {"id": "geronimo", "name": "Geronimo", "wiki": "Geronimo", "born": 1829, "died": 1909, "region": "North America", "role": "Apache leader"}
 {"id": "nelson-miles", "name": "Nelson A. Miles", "wiki": "Nelson A. Miles", "born": 1839, "died": 1925, "region": "North America", "role": "US Army general"}
+{"id": "alexander-graham-bell", "name": "Alexander Graham Bell", "wiki": "Alexander Graham Bell", "born": 1847, "died": 1922, "region": "North America", "role": "Inventor of the telephone"}
 {"id": "pedro-ii", "name": "Pedro II of Brazil", "wiki": "Pedro II of Brazil", "born": 1825, "died": 1891, "region": "Latin America", "role": "Last emperor of Brazil"}
+{"id": "helen-keller", "name": "Helen Keller", "wiki": "Helen Keller", "born": 1880, "died": 1968, "region": "North America", "role": "Deafblind author and campaigner"}
 {"id": "robert-louis-stevenson", "name": "Robert Louis Stevenson", "wiki": "Robert Louis Stevenson", "born": 1850, "died": 1894, "region": "Europe", "role": "Scottish novelist who settled in Samoa"}
 {"id": "meiji", "name": "Emperor Meiji", "wiki": "Emperor Meiji", "born": 1852, "died": 1912, "region": "East Asia", "role": "Emperor of Japan"}
 {"id": "omai", "name": "Mai (Omai)", "wiki": "Omai", "born": 1751, "died": 1780, "bornCirca": true, "diedCirca": true, "region": "Oceania", "role": "Ra'iatean who visited Britain"}

@@ -8,8 +8,8 @@ const get = async (u: string): Promise<any> => {
   for (let i = 0; ; i++) {
     const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(20000) })
     if (r.ok) return r.json()
-    if (i === 3) throw new Error(`HTTP ${r.status}`)
-    await new Promise(f => setTimeout(f, 1500 * (i + 1)))
+    if (i === 5) throw new Error(`HTTP ${r.status}`)
+    await new Promise(f => setTimeout(f, 4000 * (i + 1)))
   }
 }
 const chunk = <T>(xs: T[], n: number) => Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n))
@@ -18,7 +18,8 @@ const prefix = process.argv[2] ?? ''
 const people = (load().people as any[]).filter(p => p.file.startsWith(prefix))
 const todo = [...new Set(people.map(p => p.wiki))].filter(t => t && !wikidata[t])
 const qids = new Map<string, string>()
-await Promise.all(chunk(todo, 50).map(async titles => {
+// One request at a time: Wikimedia rate-limits parallel calls.
+for (const titles of chunk(todo, 50)) {
   const r = await get(`https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageprops&ppprop=wikibase_item&titles=${encodeURIComponent(titles.join('|'))}`)
   const alias = new Map<string, string>()
   for (const x of [...(r.query.normalized ?? []), ...(r.query.redirects ?? [])]) alias.set(x.from, x.to)
@@ -28,12 +29,12 @@ await Promise.all(chunk(todo, 50).map(async titles => {
     while (alias.has(x)) x = alias.get(x)!
     if (byTitle.get(x)) qids.set(t, byTitle.get(x))
   }
-}))
+}
 const years = (claims: any[] = []) => claims.filter(c => c.rank !== 'deprecated').flatMap(c => {
   const v = c.mainsnak.datavalue?.value
   return v && v.precision >= 7 ? [+v.time.slice(0, v.time.indexOf('-', 1))] : []
 })
-await Promise.all(chunk([...qids], 50).map(async part => {
+for (const part of chunk([...qids], 50)) {
   const r = await get(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${part.map(p => p[1]).join('|')}`)
   for (const [title, qid] of part) {
     const c = r.entities[qid]?.claims ?? {}
@@ -42,7 +43,7 @@ await Promise.all(chunk([...qids], 50).map(async part => {
       human: (c.P31 ?? []).some((x: any) => x.mainsnak.datavalue?.value?.id === 'Q5'),
     } satisfies WikidataRow
   }
-}))
+}
 const sorted = Object.fromEntries(Object.entries(wikidata).sort(([a], [b]) => a < b ? -1 : 1))
 if (!prefix) writeFileSync(new URL('../data/wikidata.json', import.meta.url), JSON.stringify(sorted, null, 0).replaceAll('},"', '},\n"') + '\n')
 
