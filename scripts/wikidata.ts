@@ -1,3 +1,4 @@
+// Usage: node scripts/wikidata.ts [file-prefix]. With a prefix it only prints, and saves nothing.
 // Looks up each person's Wikidata id and life dates, so ours can be cross-checked. Results are kept in data/wikidata.json.
 import { writeFileSync } from 'node:fs'
 import { load, wikidata, type WikidataRow } from './load.ts'
@@ -13,7 +14,8 @@ const get = async (u: string): Promise<any> => {
 }
 const chunk = <T>(xs: T[], n: number) => Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n))
 
-const { people } = load()
+const prefix = process.argv[2] ?? ''
+const people = (load().people as any[]).filter(p => p.file.startsWith(prefix))
 const todo = [...new Set(people.map(p => p.wiki))].filter(t => t && !wikidata[t])
 const qids = new Map<string, string>()
 await Promise.all(chunk(todo, 50).map(async titles => {
@@ -42,7 +44,7 @@ await Promise.all(chunk([...qids], 50).map(async part => {
   }
 }))
 const sorted = Object.fromEntries(Object.entries(wikidata).sort(([a], [b]) => a < b ? -1 : 1))
-writeFileSync(new URL('../data/wikidata.json', import.meta.url), JSON.stringify(sorted, null, 0).replaceAll('},"', '},\n"') + '\n')
+if (!prefix) writeFileSync(new URL('../data/wikidata.json', import.meta.url), JSON.stringify(sorted, null, 0).replaceAll('},"', '},\n"') + '\n')
 
 for (const p of people) {
   const w = wikidata[p.wiki]

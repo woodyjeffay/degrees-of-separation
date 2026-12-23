@@ -6,3 +6,4 @@ dist
 .DS_Store
 BLOCKERS.md
 *.log
+src/generated

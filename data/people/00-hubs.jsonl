@@ -1,0 +1,82 @@
+{"id":"julius-caesar","name":"Julius Caesar","wiki":"Julius Caesar","born":-100,"died":-44,"region":"Europe","role":"Roman general and dictator"}
+{"id":"cicero","name":"Cicero","wiki":"Cicero","born":-106,"died":-43,"region":"Europe","role":"Roman statesman and writer"}
+{"id":"tiberius","name":"Tiberius","wiki":"Tiberius","born":-42,"died":37,"region":"Europe","role":"Roman emperor"}
+{"id":"nero","name":"Nero","wiki":"Nero","born":37,"died":68,"region":"Europe","role":"Roman emperor"}
+{"id":"ambrose","name":"Ambrose","wiki":"Ambrose","born":339,"died":397,"region":"Europe","role":"Bishop of Milan"}
+{"id":"theodosius-ii","name":"Theodosius II","wiki":"Theodosius II","born":401,"died":450,"region":"Europe","role":"Eastern Roman emperor"}
+{"id":"theodoric","name":"Theodoric the Great","wiki":"Theodoric the Great","born":454,"died":526,"region":"Europe","role":"King of the Ostrogoths"}
+{"id":"alcuin","name":"Alcuin","wiki":"Alcuin","born":735,"bornCirca":true,"died":804,"region":"Europe","role":"Scholar and royal teacher"}
+{"id":"louis-pious","name":"Louis the Pious","wiki":"Louis the Pious","born":778,"died":840,"region":"Europe","role":"Frankish emperor"}
+{"id":"charles-bald","name":"Charles the Bald","wiki":"Charles the Bald","born":823,"died":877,"region":"Europe","role":"King of West Francia"}
+{"id":"alfred","name":"Alfred the Great","wiki":"Alfred the Great","born":847,"bornCirca":true,"died":899,"region":"Europe","role":"King of Wessex"}
+{"id":"otto-i","name":"Otto I","wiki":"Otto the Great","born":912,"died":973,"region":"Europe","role":"Holy Roman emperor"}
+{"id":"edward-confessor","name":"Edward the Confessor","wiki":"Edward the Confessor","born":1003,"bornCirca":true,"died":1066,"region":"Europe","role":"King of England"}
+{"id":"william-i","name":"William the Conqueror","wiki":"William the Conqueror","born":1028,"bornCirca":true,"died":1087,"region":"Europe","role":"King of England"}
+{"id":"henry-i-england","name":"Henry I of England","wiki":"Henry I of England","born":1068,"bornCirca":true,"died":1135,"region":"Europe","role":"King of England"}
+{"id":"anna-komnene","name":"Anna Komnene","wiki":"Anna Komnene","born":1083,"died":1153,"diedCirca":true,"region":"Europe","role":"Byzantine princess and historian"}
+{"id":"alexios-i","name":"Alexios I Komnenos","wiki":"Alexios I Komnenos","born":1057,"bornCirca":true,"died":1118,"region":"Europe","role":"Byzantine emperor"}
+{"id":"henry-ii-england","name":"Henry II of England","wiki":"Henry II of England","born":1133,"died":1189,"region":"Europe","role":"King of England"}
+{"id":"frederick-ii","name":"Frederick II","wiki":"Frederick II, Holy Roman Emperor","born":1194,"died":1250,"region":"Europe","role":"Holy Roman emperor"}
+{"id":"louis-ix","name":"Louis IX of France","wiki":"Louis IX","born":1214,"died":1270,"region":"Europe","role":"King of France"}
+{"id":"edward-i","name":"Edward I of England","wiki":"Edward I of England","born":1239,"died":1307,"region":"Europe","role":"King of England"}
+{"id":"edward-iii","name":"Edward III of England","wiki":"Edward III of England","born":1312,"died":1377,"region":"Europe","role":"King of England"}
+{"id":"saladin","name":"Saladin","wiki":"Saladin","born":1137,"bornCirca":true,"died":1193,"region":"West Asia","role":"Sultan of Egypt and Syria"}
+{"id":"harun-al-rashid","name":"Harun al-Rashid","wiki":"Harun al-Rashid","born":763,"bornCirca":true,"died":809,"region":"West Asia","role":"Abbasid caliph"}
+{"id":"timur","name":"Timur","wiki":"Timur","born":1336,"died":1405,"region":"Central Asia","role":"Conqueror and emir"}
+{"id":"ibn-battuta","name":"Ibn Battuta","wiki":"Ibn Battuta","born":1304,"died":1369,"diedCirca":true,"region":"North Africa","role":"Traveller"}
+{"id":"kublai-khan","name":"Kublai Khan","wiki":"Kublai Khan","born":1215,"died":1294,"region":"East Asia","role":"Mongol emperor of China"}
+{"id":"genghis-khan","name":"Genghis Khan","wiki":"Genghis Khan","born":1155,"bornCirca":true,"died":1227,"region":"East Asia","role":"Founder of the Mongol empire"}
+{"id":"mongke-khan","name":"Möngke Khan","wiki":"Möngke Khan","born":1209,"died":1259,"region":"East Asia","role":"Great Khan of the Mongols"}
+{"id":"william-rubruck","name":"William of Rubruck","wiki":"William of Rubruck","born":1210,"bornCirca":true,"died":1295,"diedCirca":true,"region":"Europe","role":"Franciscan traveller"}
+{"id":"mehmed-ii","name":"Mehmed II","wiki":"Mehmed II","born":1432,"died":1481,"region":"West Asia","role":"Ottoman sultan"}
+{"id":"suleiman","name":"Suleiman the Magnificent","wiki":"Suleiman the Magnificent","born":1494,"died":1566,"region":"West Asia","role":"Ottoman sultan"}
+{"id":"shah-abbas","name":"Shah Abbas I","wiki":"Abbas the Great","born":1571,"died":1629,"region":"West Asia","role":"Safavid shah of Iran"}
+{"id":"akbar","name":"Akbar","wiki":"Akbar","born":1542,"died":1605,"region":"South Asia","role":"Mughal emperor"}
+{"id":"jahangir","name":"Jahangir","wiki":"Jahangir","born":1569,"died":1627,"region":"South Asia","role":"Mughal emperor"}
+{"id":"matteo-ricci","name":"Matteo Ricci","wiki":"Matteo Ricci","born":1552,"died":1610,"region":"East Asia","role":"Jesuit missionary in China"}
+{"id":"kangxi","name":"Kangxi Emperor","wiki":"Kangxi Emperor","born":1654,"died":1722,"region":"East Asia","role":"Qing emperor of China"}
+{"id":"qianlong","name":"Qianlong Emperor","wiki":"Qianlong Emperor","born":1711,"died":1799,"region":"East Asia","role":"Qing emperor of China"}
+{"id":"tokugawa-ieyasu","name":"Tokugawa Ieyasu","wiki":"Tokugawa Ieyasu","born":1543,"died":1616,"region":"East Asia","role":"Shogun of Japan"}
+{"id":"henry-vii-england","name":"Henry VII of England","wiki":"Henry VII of England","born":1457,"died":1509,"region":"Europe","role":"King of England"}
+{"id":"henry-viii","name":"Henry VIII","wiki":"Henry VIII","born":1491,"died":1547,"region":"Europe","role":"King of England"}
+{"id":"charles-v","name":"Charles V","wiki":"Charles V, Holy Roman Emperor","born":1500,"died":1558,"region":"Europe","role":"Holy Roman emperor and king of Spain"}
+{"id":"philip-ii-spain","name":"Philip II of Spain","wiki":"Philip II of Spain","born":1527,"died":1598,"region":"Europe","role":"King of Spain"}
+{"id":"elizabeth-i","name":"Elizabeth I","wiki":"Elizabeth I","born":1533,"died":1603,"region":"Europe","role":"Queen of England"}
+{"id":"hernan-cortes","name":"Hernán Cortés","wiki":"Hernán Cortés","born":1485,"died":1547,"region":"Europe","role":"Conquistador"}
+{"id":"james-vi-i","name":"James VI and I","wiki":"James VI and I","born":1566,"died":1625,"region":"Europe","role":"King of Scotland and England"}
+{"id":"charles-i","name":"Charles I of England","wiki":"Charles I of England","born":1600,"died":1649,"region":"Europe","role":"King of England and Scotland"}
+{"id":"charles-ii","name":"Charles II of England","wiki":"Charles II of England","born":1630,"died":1685,"region":"Europe","role":"King of England and Scotland"}
+{"id":"louis-xiv","name":"Louis XIV","wiki":"Louis XIV","born":1638,"died":1715,"region":"Europe","role":"King of France"}
+{"id":"peter-great","name":"Peter the Great","wiki":"Peter the Great","born":1672,"died":1725,"region":"Europe","role":"Tsar of Russia"}
+{"id":"isaac-newton","name":"Isaac Newton","wiki":"Isaac Newton","born":1642,"died":1727,"region":"Europe","role":"Mathematician and physicist"}
+{"id":"hans-sloane","name":"Hans Sloane","wiki":"Hans Sloane","born":1660,"died":1753,"region":"Europe","role":"Physician and collector"}
+{"id":"george-ii","name":"George II of Great Britain","wiki":"George II of Great Britain","born":1683,"died":1760,"region":"Europe","role":"King of Great Britain"}
+{"id":"voltaire","name":"Voltaire","wiki":"Voltaire","born":1694,"died":1778,"region":"Europe","role":"Writer"}
+{"id":"benjamin-franklin","name":"Benjamin Franklin","wiki":"Benjamin Franklin","born":1706,"died":1790,"region":"North America","role":"Printer, scientist and diplomat"}
+{"id":"george-iii","name":"George III","wiki":"George III","born":1738,"died":1820,"region":"Europe","role":"King of Great Britain"}
+{"id":"samuel-johnson","name":"Samuel Johnson","wiki":"Samuel Johnson","born":1709,"died":1784,"region":"Europe","role":"Writer and dictionary maker"}
+{"id":"joseph-banks","name":"Joseph Banks","wiki":"Joseph Banks","born":1743,"died":1820,"region":"Europe","role":"Botanist and traveller"}
+{"id":"james-cook","name":"James Cook","wiki":"James Cook","born":1728,"died":1779,"region":"Europe","role":"Navigator"}
+{"id":"george-washington","name":"George Washington","wiki":"George Washington","born":1732,"died":1799,"region":"North America","role":"First president of the United States"}
+{"id":"thomas-jefferson","name":"Thomas Jefferson","wiki":"Thomas Jefferson","born":1743,"died":1826,"region":"North America","role":"President of the United States"}
+{"id":"lafayette","name":"Marquis de Lafayette","wiki":"Gilbert du Motier, Marquis de Lafayette","born":1757,"died":1834,"region":"Europe","role":"General and politician"}
+{"id":"marie-antoinette","name":"Marie Antoinette","wiki":"Marie Antoinette","born":1755,"died":1793,"region":"Europe","role":"Queen of France"}
+{"id":"mozart","name":"Wolfgang Amadeus Mozart","wiki":"Wolfgang Amadeus Mozart","born":1756,"died":1791,"region":"Europe","role":"Composer"}
+{"id":"goethe","name":"Johann Wolfgang von Goethe","wiki":"Johann Wolfgang von Goethe","born":1749,"died":1832,"region":"Europe","role":"Writer"}
+{"id":"napoleon","name":"Napoleon","wiki":"Napoleon","born":1769,"died":1821,"region":"Europe","role":"Emperor of the French"}
+{"id":"george-iv","name":"George IV","wiki":"George IV","born":1762,"died":1830,"region":"Europe","role":"King of the United Kingdom"}
+{"id":"duke-wellington","name":"Duke of Wellington","wiki":"Arthur Wellesley, 1st Duke of Wellington","born":1769,"died":1852,"region":"Europe","role":"General and prime minister"}
+{"id":"alexander-humboldt","name":"Alexander von Humboldt","wiki":"Alexander von Humboldt","born":1769,"died":1859,"region":"Europe","role":"Naturalist and explorer"}
+{"id":"queen-victoria","name":"Queen Victoria","wiki":"Queen Victoria","born":1819,"died":1901,"region":"Europe","role":"Queen of the United Kingdom"}
+{"id":"abraham-lincoln","name":"Abraham Lincoln","wiki":"Abraham Lincoln","born":1809,"died":1865,"region":"North America","role":"President of the United States"}
+{"id":"frederick-douglass","name":"Frederick Douglass","wiki":"Frederick Douglass","born":1817,"died":1895,"region":"North America","role":"Abolitionist and writer"}
+{"id":"charles-darwin","name":"Charles Darwin","wiki":"Charles Darwin","born":1809,"died":1882,"region":"Europe","role":"Naturalist"}
+{"id":"charles-dickens","name":"Charles Dickens","wiki":"Charles Dickens","born":1812,"died":1870,"region":"Europe","role":"Novelist"}
+{"id":"theodore-roosevelt","name":"Theodore Roosevelt","wiki":"Theodore Roosevelt","born":1858,"died":1919,"region":"North America","role":"President of the United States"}
+{"id":"edward-vii","name":"Edward VII","wiki":"Edward VII","born":1841,"died":1910,"region":"Europe","role":"King of the United Kingdom"}
+{"id":"mark-twain","name":"Mark Twain","wiki":"Mark Twain","born":1835,"died":1910,"region":"North America","role":"Writer"}
+{"id":"winston-churchill","name":"Winston Churchill","wiki":"Winston Churchill","born":1874,"died":1965,"region":"Europe","role":"Prime minister of the United Kingdom"}
+{"id":"elizabeth-ii","name":"Elizabeth II","wiki":"Elizabeth II","born":1926,"died":2022,"region":"Europe","role":"Queen of the United Kingdom"}
+{"id":"gandhi","name":"Mahatma Gandhi","wiki":"Mahatma Gandhi","born":1869,"died":1948,"region":"South Asia","role":"Leader of Indian independence"}
+{"id":"albert-einstein","name":"Albert Einstein","wiki":"Albert Einstein","born":1879,"died":1955,"region":"Europe","role":"Physicist"}
+{"id":"franklin-roosevelt","name":"Franklin D. Roosevelt","wiki":"Franklin D. Roosevelt","born":1882,"died":1945,"region":"North America","role":"President of the United States"}
