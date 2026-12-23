@@ -1,0 +1,17 @@
+{"a":"steve-coogan","b":"pope-francis","verdict":"keep"}
+{"a":"steve-coogan","b":"judi-dench","verdict":"keep"}
+{"a":"jamie-oliver","b":"tony-blair","verdict":"keep"}
+{"a":"jamie-oliver","b":"charles-iii","verdict":"keep"}
+{"a":"jo-brand","b":"ian-hislop","verdict":"keep"}
+{"a":"jo-brand","b":"paul-merton","verdict":"keep"}
+{"a":"franz-schubert","b":"antonio-salieri","verdict":"keep"}
+{"a":"franz-liszt","b":"antonio-salieri","verdict":"change","kind":"date","set":{"start":1822,"end":1823,"source":"d1r-yale-liszt","locator":"Paragraph on Liszt's childhood","explain":"Liszt's family moved to Vienna in 1822, and the boy had lessons in music theory from Salieri there before they left for Paris in 1823.","terms":["In 1822 the Liszt family moved to Vienna","music theory instruction from Antonio Salieri","In 1823 the Liszts moved to Paris"]},"why":"Britannica gives no year for the lessons. The Yale exhibition page gives the move to Vienna in 1822, the lessons and the departure in 1823."}
+{"a":"antonio-salieri","b":"joseph-ii","verdict":"keep"}
+{"a":"antonio-salieri","b":"gioachino-rossini","verdict":"keep"}
+{"a":"jean-baptiste-lamarck","b":"napoleon","verdict":"keep"}
+{"a":"emile-durkheim","b":"jean-jaures","verdict":"change","kind":"source","set":{"start":1879,"end":1881,"source":"d1r-sica-durkheim","locator":"First paragraph","explain":"The two were students together at the École normale supérieure, where Durkheim formed an early friendship with Jaurès.","terms":["(1879–1882)","formed an early friendship with Jean Jaur"]},"why":"Jones calls them life-long friends but does not say the friendship began at the school, or that it was small. Sica ties the friendship to Durkheim's years there. The 1911 Britannica has Jaurès taking his degree in 1881, which supports the end date. No meeting is described, so near-certain stays."}
+{"a":"jean-jaures","b":"rosa-luxemburg","verdict":"keep"}
+{"a":"michel-foucault","b":"noam-chomsky","verdict":"keep"}
+{"a":"ibn-hanbal","b":"al-mutasim","verdict":"keep"}
+{"a":"al-mutasim","b":"al-mamun","verdict":"keep"}
+{"a":"al-kindi","b":"al-mutasim","verdict":"change","kind":"overstated","set":{"circa":true,"explain":"Al-Kindi was attached to the caliph's court, taught his son Ahmad and dedicated his best known book to him. No meeting between them is described."},"why":"The Stanford article says only that he was associated with the court. Tutor to the caliph's son makes contact hard to doubt, so near-certain just holds, but the dates are the whole reign and no source found describes a meeting."}
