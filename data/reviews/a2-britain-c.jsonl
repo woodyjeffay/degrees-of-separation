@@ -1,3 +1,5 @@
 {"a": "louis-theroux", "b": "jamie-oliver", "verdict": "remove", "kind": "evidence", "why": "The programme notes do not say the two recorded in the same room, and a remote interview is not a meeting."}
 {"a": "louis-theroux", "b": "steve-coogan", "verdict": "remove", "kind": "evidence", "why": "The programme notes do not say the two recorded in the same room, and a remote interview is not a meeting."}
 {"a": "harry-hill", "b": "jack-dee", "verdict": "remove", "kind": "evidence", "why": "The programme notes do not say the two recorded in the same room, and a remote interview is not a meeting."}
+{"a": "benedict-cumberbatch", "b": "jimmy-fallon", "verdict": "change", "kind": "place", "set": {"place": "The Tonight Show, New York"}, "why": "Names the show, which is what the source gives, in the same form as the other links to its host."}
+{"a": "idris-elba", "b": "jimmy-fallon", "verdict": "change", "kind": "place", "set": {"place": "The Tonight Show, New York"}, "why": "Names the show, which is what the source gives, in the same form as the other links to its host."}
