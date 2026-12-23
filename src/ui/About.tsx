@@ -50,10 +50,16 @@ export function About() {
       {longest && (
         <section id="weakest">
           <h2>Where the long chain could break</h2>
-          <p>The chain from {name(DEFAULT.from)} to {name(DEFAULT.to)} has {longest.links.length} meetings. For most of them we know another way round. For {needed.length} we don’t: if one of these is wrong, the chain breaks there.</p>
-          <ul>
-            {needed.map(l => <li key={l.a + l.b}>{name(l.a)} and {name(l.b)}, {when(l)}</li>)}
-          </ul>
+          <p>The chain from {name(DEFAULT.from)} to {name(DEFAULT.to)} has {longest.links.length} meetings, and none is disputed. We expected it to break in the early Middle Ages, but Bede and the Frankish writers carry it through.</p>
+          <p>The thinnest stretch is the third century. The only undisputed way we found across it leaves Rome: Persia’s King Shapur I captured the emperor Valerian in 260, and Shapur’s great-grandson Hormizd later fled to the Roman court. The three steps from Shapur to that Hormizd are fathers and sons, graded near certain because no source describes them together.</p>
+          <p>If that fails, two people might bridge the gap. The philosopher Iamblichus may have studied under Porphyry, but the account was written about a century later and scholars disagree about it. A priest named Faustus suffered with Bishop Peter of Alexandria around 311, and a Faustus stood trial beside an earlier bishop in 257, but nobody can be sure they were the same man.</p>
+          <details>
+            <summary>See the {needed.length} meetings with no way round them</summary>
+            <p>If one of these is wrong, the chain breaks there.</p>
+            <ul>
+              {needed.map(l => <li key={l.a + l.b}>{name(l.a)} and {name(l.b)}, {when(l)}</li>)}
+            </ul>
+          </details>
         </section>
       )}
     </div>
