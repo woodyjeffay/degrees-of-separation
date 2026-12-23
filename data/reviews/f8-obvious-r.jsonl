@@ -1,0 +1,41 @@
+{"a":"robert-de-niro","b":"martin-scorsese","verdict":"change","kind":"overstated","set":{"explain":"Scorsese directed De Niro in Killers of the Flower Moon, where DiCaprio saw them communicate largely in nods."},"why":"The source says they communicate in nods, not that they settled scenes that way."}
+{"a":"robert-de-niro","b":"leonardo-dicaprio","verdict":"change","kind":"overstated","set":{"explain":"DiCaprio worked with De Niro on Killers of the Flower Moon and described watching him and Scorsese communicate."},"why":"The source says they worked on the film together; it does not describe them acting opposite each other."}
+{"a":"steven-spielberg","b":"harrison-ford","verdict":"keep"}
+{"a":"alfred-hitchcock","b":"cary-grant","verdict":"change","kind":"place","set":{"place":"Place not recorded"},"why":"The article names no location for the on-set exchange."}
+{"a":"alfred-hitchcock","b":"james-stewart","verdict":"change","kind":"source","set":{"source":"f8r-tcm-rear-window","locator":"Hitchcock and Stewart on set","place":"Paramount Studios","explain":"Making Rear Window, the two spoke little on set. Stewart recalled that Hitchcock would say no more than that a scene was tired.","terms":["communicated in unspoken glances","The most Hitchcock would say to Stewart"]},"why":"The old source took its quotation from the Express, a tabloid we do not use, and did not give the place. TCM reports Stewart himself and names the Paramount stage."}
+{"a":"john-ford","b":"john-wayne","verdict":"change","kind":"place","set":{"place":"Place not recorded"},"why":"The article gives no location for the scene."}
+{"a":"winston-churchill","b":"charles-de-gaulle","verdict":"change","kind":"source","set":{"source":"f8r-reardon-degaulle"},"why":"Same page, but the article is by Terry Reardon in Finest Hour 138, Spring 2008; 2010 is only the web posting date."}
+{"a":"angela-merkel","b":"vladimir-putin","verdict":"keep"}
+{"a":"napoleon","b":"alexander-i","verdict":"keep"}
+{"a":"leonardo-da-vinci","b":"michelangelo","verdict":"change","kind":"overstated","set":{"explain":"An anonymous Florentine manuscript says Michelangelo mocked Leonardo in front of others over a bronze horse he never cast. No other source has the story."},"why":"The page does not date the manuscript to the 16th century. Disputed is the right grade."}
+{"a":"mao-zedong","b":"deng-xiaoping","verdict":"change","kind":"overstated","set":{"explain":"Deng sat in when Mao received President Ford in Beijing, and Mao pointed to him while discussing that morning's strong language."},"why":"Mao says \"you criticized him\" while pointing to Deng; the record does not show him teasing Deng about his own tough talk."}
+{"a":"rafael-nadal","b":"novak-djokovic","verdict":"change","kind":"source","set":{"source":"f8r-cbs-djokovic","locator":"Match report, 29 January 2012","explain":"Djokovic beat Nadal in the 2012 Australian Open final, which lasted five hours and 53 minutes.","terms":["Novak Djokovic wore down Rafael Nadal","5 hours, 53 minutes"]},"why":"The old page is undated, so its year was a guess. The report from the day is dated and gives Melbourne."}
+{"a":"john-lennon","b":"bob-dylan","verdict":"keep"}
+{"a":"paul-mccartney","b":"bob-dylan","verdict":"keep"}
+{"a":"wayne-rooney","b":"david-beckham","verdict":"keep"}
+{"a":"martin-luther-king-jr","b":"rosa-parks","verdict":"change","kind":"source","set":{"grade":"documented","source":"f8r-achievement-parks","locator":"Interview, 2 June 1995","explain":"Parks said she met King in August 1955, when he was guest speaker at an NAACP meeting where she was secretary, and was struck by his friendliness.","terms":["when I first met him it was before I was arrested","I met him in August of 1955"]},"why":"The old source only put both at one meeting. Parks herself says she met him there."}
+{"a":"martin-luther-king-jr","b":"dwight-eisenhower","verdict":"keep"}
+{"a":"richard-nixon","b":"charles-de-gaulle","verdict":"keep"}
+{"a":"joe-biden","b":"emmanuel-macron","verdict":"keep"}
+{"a":"bill-clinton","b":"yitzhak-rabin","verdict":"keep"}
+{"a":"vladimir-putin","b":"joe-biden","verdict":"keep"}
+{"a":"john-f-kennedy","b":"nehru","verdict":"keep"}
+{"a":"richard-nixon","b":"khrushchev","verdict":"keep"}
+{"a":"margaret-thatcher","b":"gorbachev","verdict":"keep"}
+{"a":"gorbachev","b":"helmut-kohl","verdict":"keep"}
+{"a":"gorbachev","b":"boris-yeltsin","verdict":"keep"}
+{"a":"khrushchev","b":"yuri-gagarin","verdict":"keep"}
+{"a":"barack-obama","b":"george-w-bush","verdict":"keep"}
+{"a":"donald-trump","b":"kamala-harris","verdict":"keep"}
+{"a":"bernie-sanders","b":"hillary-clinton","verdict":"keep"}
+{"a":"john-lennon","b":"elton-john","verdict":"keep"}
+{"a":"george-harrison","b":"ravi-shankar","verdict":"keep"}
+{"a":"princess-diana","b":"mother-teresa","verdict":"keep"}
+{"a":"vladimir-putin","b":"xi-jinping","verdict":"keep"}
+{"a":"donald-trump","b":"volodymyr-zelenskyy","verdict":"keep"}
+{"a":"donald-trump","b":"keir-starmer","verdict":"change","kind":"overstated","set":{"explain":"Trump shook Starmer's hand as he arrived at the White House, and Starmer brought him an invitation from King Charles."},"why":"The old wording read as if Starmer received the invitation."}
+{"a":"donald-trump","b":"angela-merkel","verdict":"change","kind":"overstated","set":{"explain":"Trump welcomed Merkel to the White House and they sat together for photographs in the Oval Office."},"why":"The page does not say it was her first visit, and it reports a handshake on arrival, so the old wording misled."}
+{"a":"ryan-gosling","b":"emma-stone","verdict":"change","kind":"place","set":{"place":"Place not recorded"},"why":"The interview page does not say where they sat down together."}
+{"a":"marilyn-monroe","b":"clark-gable","verdict":"change","kind":"place","set":{"place":"Los Angeles"},"why":"The source puts the retakes at Paramount Studios during the Los Angeles filming."}
+{"a":"albert-einstein","b":"oppenheimer","verdict":"keep"}
+{"a":"steven-spielberg","b":"tom-cruise","verdict":"change","kind":"place","set":{"place":"Place not recorded"},"why":"The article gives no filming location."}

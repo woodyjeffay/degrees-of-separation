@@ -1,0 +1,55 @@
+{"a":"elizabeth-ii","b":"margaret-thatcher","verdict":"keep"}
+{"a":"elizabeth-ii","b":"tony-blair","verdict":"change","kind":"overstated","set":{"explain":"The Queen received Blair at Buckingham Palace after his third election win in 2005; he was her prime minister for ten years."},"why":"The cited page does not say he was her tenth prime minister."}
+{"a":"elizabeth-ii","b":"gordon-brown","verdict":"keep"}
+{"a":"elizabeth-ii","b":"david-cameron","verdict":"keep"}
+{"a":"charles-iii","b":"keir-starmer","verdict":"keep"}
+{"a":"george-vi","b":"clement-attlee","verdict":"change","kind":"overstated","set":{"explain":"Attlee went to the palace to be made prime minister; the two stood in silence until Attlee said he had won the election."},"why":"The page calls Attlee laconic and the King tongue-tied, not both shy."}
+{"a":"george-vi","b":"neville-chamberlain","verdict":"keep"}
+{"a":"george-v","b":"david-lloyd-george","verdict":"keep"}
+{"a":"edward-vii","b":"arthur-balfour","verdict":"keep"}
+{"a":"william-iv","b":"duke-wellington","verdict":"keep"}
+{"a":"william-iv","b":"robert-peel","verdict":"keep"}
+{"a":"wilhelm-i","b":"moltke","verdict":"change","kind":"source","set":{"source":"f7ra-welsh-koniggratz","locator":"Account of the battle, 3 July 1866","explain":"During the battle of Königgrätz the worried King asked Moltke, his chief of staff, about plans for a retreat; Moltke told him there would be none.","terms":["King Wilhelm inquired whether Moltke","Here there will be no retreat"]},"why":"The Wikipedia passage is only the caption of a painting; this account gives an exchange between them."}
+{"a":"wilhelm-ii","b":"otto-von-bismarck","verdict":"keep"}
+{"a":"hitler","b":"hermann-goring","verdict":"keep"}
+{"a":"hitler","b":"paul-von-hindenburg","verdict":"keep"}
+{"a":"stalin","b":"lenin","verdict":"keep"}
+{"a":"stalin","b":"vyacheslav-molotov","verdict":"keep"}
+{"a":"stalin","b":"georgy-zhukov","verdict":"keep"}
+{"a":"stalin","b":"khrushchev","verdict":"keep"}
+{"a":"winston-churchill","b":"clement-attlee","verdict":"keep"}
+{"a":"winston-churchill","b":"neville-chamberlain","verdict":"keep"}
+{"a":"winston-churchill","b":"david-lloyd-george","verdict":"keep"}
+{"a":"woodrow-wilson","b":"john-j-pershing","verdict":"change","kind":"source","set":{"source":"f7ra-pershing-experiences","locator":"My Experiences in the World War, chapter IV","explain":"Pershing, already chosen to command the American army in France, called on Wilson with the war secretary on 24 May 1917, their only meeting until after the armistice.","terms":["President Wilson until after the","difficult tasks these days"]},"why":"One interview is not a job that meant meeting often, so Wikipedia is not enough. Pershing's memoir dates it 24 May, after his selection, so the order was wrong too."}
+{"a":"franklin-roosevelt","b":"harry-truman","verdict":"keep"}
+{"a":"franklin-roosevelt","b":"george-marshall","verdict":"keep"}
+{"a":"harry-truman","b":"george-marshall","verdict":"keep"}
+{"a":"dwight-eisenhower","b":"richard-nixon","verdict":"change","kind":"place","set":{"place":"Chicago and Washington, D.C."},"why":"Chicago fits only the 1952 convention, not the vice presidency in the date range."}
+{"a":"john-f-kennedy","b":"lyndon-johnson","verdict":"change","kind":"place","set":{"place":"Los Angeles and Washington, D.C."},"why":"The 1960 offer was made in Los Angeles."}
+{"a":"lyndon-johnson","b":"robert-f-kennedy","verdict":"change","kind":"source","set":{"source":"f7ra-frus-1964-68v06-d176","start":1968,"end":1968,"locator":"Memorandum of conversation, 3 April 1968, 10 a.m.","place":"Washington, D.C.","explain":"Days after Johnson said he would not run again, Kennedy came to see him and asked whether he would oppose his own bid for president.","terms":["The President, Senator Robert F. Kennedy, Theodore Sorensen","10:00 a.m., April 3, 1968"]},"why":"Rivals in the same administration are not a close tie; the official record of a conversation replaces a photo caption on Wikipedia."}
+{"a":"richard-nixon","b":"gerald-ford","verdict":"keep"}
+{"a":"gerald-ford","b":"henry-kissinger","verdict":"keep"}
+{"a":"ronald-reagan","b":"george-h-w-bush","verdict":"keep"}
+{"a":"george-h-w-bush","b":"colin-powell","verdict":"keep"}
+{"a":"george-w-bush","b":"colin-powell","verdict":"keep"}
+{"a":"george-w-bush","b":"condoleezza-rice","verdict":"keep"}
+{"a":"barack-obama","b":"hillary-clinton","verdict":"keep"}
+{"a":"joe-biden","b":"kamala-harris","verdict":"keep"}
+{"a":"tony-blair","b":"gordon-brown","verdict":"keep"}
+{"a":"david-cameron","b":"theresa-may","verdict":"keep"}
+{"a":"theresa-may","b":"boris-johnson","verdict":"keep"}
+{"a":"vladimir-putin","b":"dmitry-medvedev","verdict":"keep"}
+{"a":"angela-merkel","b":"helmut-kohl","verdict":"keep"}
+{"a":"nelson-mandela","b":"thabo-mbeki","verdict":"change","kind":"place","set":{"place":"South Africa"},"why":"The article puts Mandela's office at Tuynhuys in Cape Town and does not place the two in Pretoria."}
+{"a":"yitzhak-rabin","b":"shimon-peres","verdict":"keep"}
+{"a":"yitzhak-rabin","b":"golda-meir","verdict":"keep"}
+{"a":"yitzhak-rabin","b":"moshe-dayan","verdict":"keep"}
+{"a":"nehru","b":"vallabhbhai-patel","verdict":"keep"}
+{"a":"nehru","b":"ambedkar","verdict":"keep"}
+{"a":"william-iv","b":"lord-melbourne","verdict":"keep"}
+{"a":"ben-gurion","b":"golda-meir","verdict":"keep"}
+{"a":"gamal-abdel-nasser","b":"anwar-sadat","verdict":"change","kind":"place","set":{"place":"Sudan and Egypt","circa":true,"explain":"They met as junior officers posted to Sudan and formed the Free Officers with others; Sadat was later Nasser's vice president and successor."},"why":"The article places their first meeting in Sudan and gives no exact year for it."}
+{"a":"zhou-enlai","b":"deng-xiaoping","verdict":"change","kind":"place","set":{"place":"France and China","circa":true},"why":"The range runs to 1976, long after Paris, and the article gives only Deng's age for the first meeting."}
+{"a":"stalin","b":"trotsky","verdict":"keep"}
+{"a":"queen-anne","b":"duke-marlborough","verdict":"keep"}
+{"a":"george-washington","b":"john-adams","verdict":"keep"}

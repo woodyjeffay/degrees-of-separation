@@ -1,0 +1,53 @@
+{"a": "george-w-bush", "b": "angela-merkel", "verdict": "keep"}
+{"a": "george-w-bush", "b": "manmohan-singh", "verdict": "keep"}
+{"a": "bill-clinton", "b": "tony-blair", "verdict": "keep"}
+{"a": "bill-clinton", "b": "yasser-arafat", "verdict": "change", "kind": "date", "set": {"end": 1994, "explain": "Clinton met Arafat and Egypt's president in Cairo."}, "why": "The cited row is Cairo 1994 only. The later meeting was at the Erez crossing (the page puts it on 14-15 December 1998), not shown as in Gaza itself."}
+{"a": "bill-clinton", "b": "helmut-kohl", "verdict": "change", "kind": "place", "set": {"place": "Germany", "explain": "Clinton met Kohl on a visit to Germany that took in Bonn, Oggersheim and Berlin."}, "why": "The row lists Bonn, Oggersheim and Berlin and does not say which of them the meeting was in."}
+{"a": "george-h-w-bush", "b": "margaret-thatcher", "verdict": "change", "kind": "date", "set": {"start": 1990}, "why": "The Bermuda meeting was in April 1990; the 1989 one was in London."}
+{"a": "george-h-w-bush", "b": "francois-mitterrand", "verdict": "keep"}
+{"a": "george-h-w-bush", "b": "boris-yeltsin", "verdict": "keep"}
+{"a": "gerald-ford", "b": "mao-zedong", "verdict": "keep"}
+{"a": "gerald-ford", "b": "deng-xiaoping", "verdict": "keep"}
+{"a": "jimmy-carter", "b": "leonid-brezhnev", "verdict": "keep"}
+{"a": "jimmy-carter", "b": "mohammad-reza-pahlavi", "verdict": "keep"}
+{"a": "harry-truman", "b": "winston-churchill", "verdict": "change", "kind": "overstated", "set": {"explain": "They took part in the Potsdam Conference, where Churchill lost office partway through."}, "why": "The page does not say this was their first meeting."}
+{"a": "stalin", "b": "clement-attlee", "verdict": "keep"}
+{"a": "ronald-reagan", "b": "francois-mitterrand", "verdict": "keep"}
+{"a": "ronald-reagan", "b": "helmut-kohl", "verdict": "change", "kind": "source", "set": {"place": "West Berlin", "locator": "Germany, West Berlin, June 11–12, 1987", "explain": "Kohl met Reagan in West Berlin on the visit when Reagan called for the Wall to be torn down."}, "why": "The cited words are in the West Berlin row, dated June 11-12; the June 12 row is Bonn. The row does not fix the meeting to the day of the speech."}
+{"a": "dwight-eisenhower", "b": "charles-de-gaulle", "verdict": "change", "kind": "overstated", "set": {"explain": "De Gaulle met Eisenhower in Paris when both were presidents."}, "why": "The page says nothing of the war, and saying they had worked together to free Paris smooths over their disagreement about it."}
+{"a": "dwight-eisenhower", "b": "konrad-adenauer", "verdict": "keep"}
+{"a": "john-f-kennedy", "b": "richard-nixon", "verdict": "keep"}
+{"a": "gerald-ford", "b": "jimmy-carter", "verdict": "keep"}
+{"a": "jimmy-carter", "b": "ronald-reagan", "verdict": "keep"}
+{"a": "george-h-w-bush", "b": "bill-clinton", "verdict": "keep"}
+{"a": "barack-obama", "b": "john-mccain", "verdict": "keep"}
+{"a": "donald-trump", "b": "hillary-clinton", "verdict": "keep"}
+{"a": "donald-trump", "b": "joe-biden", "verdict": "keep"}
+{"a": "vladimir-putin", "b": "emmanuel-macron", "verdict": "keep"}
+{"a": "jean-paul-sartre", "b": "raymond-aron", "verdict": "keep"}
+{"a": "simone-de-beauvoir", "b": "richard-wright", "verdict": "keep"}
+{"a": "wittgenstein", "b": "keynes", "verdict": "keep"}
+{"a": "claude-monet", "b": "auguste-renoir", "verdict": "keep"}
+{"a": "ralph-waldo-emerson", "b": "henry-david-thoreau", "verdict": "change", "kind": "date", "set": {"start": 1841, "end": 1843, "circa": false, "source": "b5ra-sanborn-thoreau", "locator": "Passage on his friendship with Emerson", "explain": "Thoreau lived in Emerson's house in Concord for two years, and looked after the garden.", "terms": ["Thoreau became an inmate of Mr. Emerson's house", "in the spring of 1843"]}, "why": "The Britannica entry gives no dates and the range covered the whole friendship. Sanborn dates a shared home to 1841-43."}
+{"a": "ralph-waldo-emerson", "b": "thomas-carlyle", "verdict": "keep"}
+{"a": "mark-antony", "b": "augustus", "verdict": "keep"}
+{"a": "julius-caesar", "b": "marcus-brutus", "verdict": "keep"}
+{"a": "aristotle", "b": "philip-ii", "verdict": "keep"}
+{"a": "john-keats", "b": "percy-shelley", "verdict": "keep"}
+{"a": "john-keats", "b": "william-wordsworth", "verdict": "change", "kind": "date", "set": {"end": 1818}, "why": "The entry places this in the winter of 1817-18, not in one year."}
+{"a": "isaac-newton", "b": "john-locke", "verdict": "change", "kind": "date", "set": {"start": 1695, "end": 1695, "circa": false}, "why": "The conferences cited are dated 1695; the earlier years covered the acquaintance, not this meeting."}
+{"a": "isaac-newton", "b": "christopher-wren", "verdict": "keep"}
+{"a": "edmund-burke", "b": "charles-james-fox", "verdict": "keep"}
+{"a": "william-pitt-younger", "b": "charles-james-fox", "verdict": "change", "kind": "overstated", "set": {"explain": "Fox attacked the young prime minister in the Commons in 1784, defeating his India bill and trying to force him to resign."}, "why": "The entry gives a series of votes and addresses, not speeches day after day."}
+{"a": "werner-heisenberg", "b": "wolfgang-pauli", "verdict": "keep"}
+{"a": "albert-einstein", "b": "werner-heisenberg", "verdict": "change", "kind": "date", "set": {"start": 1926, "end": 1926, "circa": true, "place": "Berlin", "source": "f7rc-heisenberg-audio", "locator": "Whole excerpt", "explain": "After Heisenberg gave a talk in Berlin, Einstein took him to his room and challenged his idea that a theory should use only what can be observed.", "terms": ["it was my first meeting with Einstein", "Einstein had taken me to his room"]}, "why": "Copenhagen in March 1924 is contradicted: Heisenberg himself placed his first meeting with Einstein in Berlin, about a year before the uncertainty principle of 1927, and the AIP chronology gives June 1924."}
+{"a": "albert-einstein", "b": "erwin-schrodinger", "verdict": "keep"}
+{"a": "richard-feynman", "b": "john-von-neumann", "verdict": "keep"}
+{"a": "frederick-douglass", "b": "sojourner-truth", "verdict": "keep"}
+{"a": "charles-dickens", "b": "henry-wadsworth-longfellow", "verdict": "keep"}
+{"a": "michael-jordan", "b": "magic-johnson", "verdict": "keep"}
+{"a": "michael-jordan", "b": "larry-bird", "verdict": "keep"}
+{"a": "roger-federer", "b": "novak-djokovic", "verdict": "keep"}
+{"a": "louis-armstrong", "b": "ella-fitzgerald", "verdict": "keep"}
+{"a": "martin-scorsese", "b": "leonardo-dicaprio", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded"}, "why": "The interview does not say where they talked."}
+{"a": "steven-spielberg", "b": "tom-hanks", "verdict": "keep"}

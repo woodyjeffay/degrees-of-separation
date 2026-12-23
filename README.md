@@ -4,7 +4,7 @@ Choose two well-known people, living or dead, and see the shortest chain of peop
 
 **Live site: https://degreesofseparation.vercel.app**
 
-2,288 people, 3,360 meetings, 2,357 sources. 445 of the people are living. The longest showcase chain runs from Cleopatra to Elizabeth II: 78 meetings, none disputed.
+2,288 people, 3,564 meetings, 2,512 sources. 445 of the people are living. The longest showcase chain runs from Cleopatra to Elizabeth II: 78 meetings, none disputed.
 
 ## The rule
 
@@ -34,20 +34,21 @@ Wikipedia suggested people. It counts as evidence only for close ties, such as s
 2. **Automatic checks.** `src/lib/validate.ts` rejects meetings outside either person's life, impossible lifespans, a year 0, missing fields, and Wikidata used as a source. Wikipedia is accepted only for close ties. An early source written more than 150 years after the event must be graded disputed. Life dates are compared with Wikidata, and so is whether someone is still alive. Fan sites and gossip sites are refused as sources.
 3. **Citation check.** `npm run verify` reopens every cited page and looks for the stored search terms close together. This shows that the passage exists, not that it is true. Four links cite books by their publisher or library page, which does not show the text, so this step skips them.
 4. **Disproof pass.** A second agent, which had not written the link, reopened the source and tried to break the claim. See [docs/REVIEW.md](docs/REVIEW.md). Every verdict is in `data/reviews/`.
-5. **Audit.** Links were then drawn at random and read against their sources one by one: 50 from the first set of people, and 50 from those added later. Every result is in `data/audit.json`.
+5. **Audit.** Links were then drawn at random and read against their sources one by one: 50 from the first set of people, 50 from those added later, and 50 from the well-known pairs added last. Every result is in `data/audit.json`.
 
-The disproof pass covered every link. It kept 2,377 as written, corrected 983 and removed 30. The commonest problems were a weak source, a detail the source does not give, and too high a grade.
+The disproof pass covered every link. It kept 2,531 as written, corrected 1,033 and removed 30. The commonest problems were a weak source, a detail the source does not give, and too high a grade.
 
 ### Audit result
 
-**3 of 100 links had a fault (3%).** In all 100, the source supported the meeting.
+**4 of 150 links had a fault (3%).** In all 150, the source supported the meeting.
 
 | Round | Sample | Faults | What was wrong | What was done about it |
 | --- | --- | --- | --- | --- |
 | First 1,322 links | 50 | 2 | Dates given too loosely | Every link with a long date range was checked, and two more were corrected |
 | Links added later | 50 | 1 | A place that was right but not in the source | Every new link was searched for the same fault. 53 were read again, and 24 were corrected |
+| Relatives, colleagues and other well-known pairs (440 links) | 50 | 1 | A place the source does not give | Every new link was searched for the same fault, and one more was corrected |
 
-The 277 links between relatives, spouses, teachers and pupils came after both rounds, so they have been through the disproof pass but not a random audit.
+The last 41 well-known pairs came after this round, so they have been through the disproof pass but not the audit.
 
 The samples and results are in `data/audit.json`. The second can be drawn again until the links change:
 

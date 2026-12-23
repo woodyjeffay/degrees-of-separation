@@ -31,7 +31,7 @@ export function About() {
 
       <section id="checked">
         <h2>How this was made</h2>
-        <p>AI agents found the meetings in named sources, and a second agent tried to disprove each one. No historian has checked them.</p>
+        <p>AI agents found the meetings in named sources, and a second agent tried to disprove each one. For relatives, spouses and close colleagues, the source may be Wikipedia. No historian has checked them.</p>
         <p>AI then reread {audited.length} random meetings against their sources. <strong>{faults.length} had a fault ({percent(faults.length)})</strong>{unfounded.length === 0
           ? ', such as a wrong or unsupported date or place. The sources supported every meeting.'
           : `, and in ${unfounded.length} the source did not support the meeting.`} We fixed those, but expect a similar share among the rest.</p>

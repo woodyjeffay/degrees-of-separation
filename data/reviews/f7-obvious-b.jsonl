@@ -1,0 +1,55 @@
+{"a": "george-washington", "b": "thomas-jefferson", "verdict": "keep"}
+{"a": "george-washington", "b": "james-madison", "verdict": "change", "kind": "overstated", "set": {"explain": "Madison was among those who persuaded Washington to attend the 1787 convention, and in 1792 warned him that retiring would make the split in his cabinet worse."}, "why": "The article says Madison and others persuaded him to attend, not that he helped him prepare."}
+{"a": "george-washington", "b": "benjamin-franklin", "verdict": "change", "kind": "source", "set": {"source": "f7rb-nps-may13", "locator": "Sunday, May 13, 1787", "start": 1787, "end": 1787, "place": "Philadelphia", "grade": "documented", "explain": "Washington called on Franklin, then president of Pennsylvania, as soon as he reached Philadelphia for the Constitutional Convention.", "terms": ["Washington paid a visit to Benjamin Franklin", "Doctr. Franklin as soon as I got to Town"]}, "why": "The cited claim is wrong: the National Park Service's May 25 account says Franklin was too ill to attend and Robert Morris made the nomination for him. Washington's visit on May 13 is a real meeting."}
+{"a": "thomas-jefferson", "b": "john-adams", "verdict": "change", "kind": "date", "set": {"start": 1776, "end": 1786, "place": "Philadelphia and England"}, "why": "The passages show 1776 in Philadelphia and 1786 in England; nothing cited covers 1775 or 1801."}
+{"a": "thomas-jefferson", "b": "benjamin-franklin", "verdict": "keep"}
+{"a": "thomas-jefferson", "b": "alexander-hamilton", "verdict": "keep"}
+{"a": "thomas-jefferson", "b": "aaron-burr", "verdict": "keep"}
+{"a": "gladstone", "b": "lord-palmerston", "verdict": "change", "kind": "overstated", "set": {"explain": "Gladstone was Palmerston's chancellor for six years, and clashed with him in 1860 over ending the tax on paper, which Palmerston wanted to keep to pay for arms."}, "why": "The passage shows one dispute, not frequent fights."}
+{"a": "gladstone", "b": "joseph-chamberlain", "verdict": "keep"}
+{"a": "john-lennon", "b": "george-harrison", "verdict": "keep"}
+{"a": "john-lennon", "b": "ringo-starr", "verdict": "keep"}
+{"a": "george-harrison", "b": "ringo-starr", "verdict": "keep"}
+{"a": "freddie-mercury", "b": "brian-may", "verdict": "keep"}
+{"a": "miles-davis", "b": "john-coltrane", "verdict": "keep"}
+{"a": "miles-davis", "b": "herbie-hancock", "verdict": "keep"}
+{"a": "john-cleese", "b": "michael-palin", "verdict": "keep"}
+{"a": "john-cleese", "b": "terry-jones", "verdict": "keep"}
+{"a": "michael-palin", "b": "eric-idle", "verdict": "keep"}
+{"a": "eric-idle", "b": "terry-jones", "verdict": "change", "kind": "overstated", "set": {"explain": "They were both at the meeting that agreed to form Monty Python, having already made the children's show Do Not Adjust Your Set together."}, "why": "The film roles are not in the cited article; the earlier shared show is."}
+{"a": "eric-idle", "b": "terry-gilliam", "verdict": "keep"}
+{"a": "terry-jones", "b": "terry-gilliam", "verdict": "keep"}
+{"a": "neil-armstrong", "b": "buzz-aldrin", "verdict": "keep"}
+{"a": "neil-armstrong", "b": "michael-collins-astronaut", "verdict": "keep"}
+{"a": "buzz-aldrin", "b": "michael-collins-astronaut", "verdict": "keep"}
+{"a": "david-beckham", "b": "alex-ferguson", "verdict": "keep"}
+{"a": "cristiano-ronaldo", "b": "alex-ferguson", "verdict": "keep"}
+{"a": "cristiano-ronaldo", "b": "jose-mourinho", "verdict": "keep"}
+{"a": "igor-stravinsky", "b": "sergei-diaghilev", "verdict": "keep"}
+{"a": "igor-stravinsky", "b": "vaslav-nijinsky", "verdict": "change", "kind": "source", "set": {"source": "f7rb-wiki-rite-of-spring", "locator": "Background", "start": 1909, "end": 1910, "place": "Place not recorded", "grade": "documented", "explain": "Stravinsky got to know Nijinsky while writing The Firebird, and thought him immature; Nijinsky later made the dances for his Rite of Spring.", "terms": ["Stravinsky made the acquaintance of Nijinsky", "Stravinsky was uncomplimentary when recording his first impressions of the dancer"]}, "why": "The cited passage shows only a shared credit. This article describes them getting to know each other in the winter of 1909-10."}
+{"a": "gladstone", "b": "robert-peel", "verdict": "keep"}
+{"a": "paul-mccartney", "b": "george-harrison", "verdict": "keep"}
+{"a": "thomas-jefferson", "b": "james-madison", "verdict": "keep"}
+{"a": "elizabeth-ii", "b": "john-f-kennedy", "verdict": "keep"}
+{"a": "elizabeth-ii", "b": "richard-nixon", "verdict": "keep"}
+{"a": "elizabeth-ii", "b": "george-h-w-bush", "verdict": "keep"}
+{"a": "elizabeth-ii", "b": "bill-clinton", "verdict": "change", "kind": "date", "set": {"start": 1995}, "why": "The sentence, locator and terms describe only November 1995."}
+{"a": "elizabeth-ii", "b": "george-w-bush", "verdict": "keep"}
+{"a": "elizabeth-ii", "b": "donald-trump", "verdict": "change", "kind": "source", "set": {"source": "f7rb-cbs-trump-queen", "locator": "July 13, 2018", "explain": "The Queen inspected a guard of honour with Trump at Windsor Castle, then gave him and his wife tea.", "terms": ["the queen inspected her guard of honor", "then walked inside for a private tea together"]}, "why": "The State Department list says London, not Windsor. This report confirms Windsor and describes the meeting."}
+{"a": "donald-trump", "b": "theresa-may", "verdict": "change", "kind": "overstated", "set": {"explain": "May met Trump when he came to Britain as president in July 2018."}, "why": "The source says nothing about her government or Brexit."}
+{"a": "donald-trump", "b": "xi-jinping", "verdict": "keep"}
+{"a": "donald-trump", "b": "vladimir-putin", "verdict": "keep"}
+{"a": "donald-trump", "b": "emmanuel-macron", "verdict": "keep"}
+{"a": "donald-trump", "b": "shinzo-abe", "verdict": "keep"}
+{"a": "donald-trump", "b": "narendra-modi", "verdict": "keep"}
+{"a": "donald-trump", "b": "benjamin-netanyahu", "verdict": "keep"}
+{"a": "donald-trump", "b": "pope-francis", "verdict": "keep"}
+{"a": "barack-obama", "b": "david-cameron", "verdict": "change", "kind": "overstated", "set": {"explain": "Cameron met Obama in London during the President's visit to Britain in May 2011."}, "why": "The source does not call it a state visit."}
+{"a": "barack-obama", "b": "vladimir-putin", "verdict": "keep"}
+{"a": "barack-obama", "b": "pope-francis", "verdict": "keep"}
+{"a": "barack-obama", "b": "narendra-modi", "verdict": "keep"}
+{"a": "barack-obama", "b": "aung-san-suu-kyi", "verdict": "change", "kind": "overstated", "set": {"explain": "Obama met Aung San Suu Kyi, then leader of the National League for Democracy, on a visit to Rangoon."}, "why": "The source does not mention her house arrest."}
+{"a": "joe-biden", "b": "xi-jinping", "verdict": "keep"}
+{"a": "joe-biden", "b": "volodymyr-zelenskyy", "verdict": "keep"}
+{"a": "george-w-bush", "b": "tony-blair", "verdict": "change", "kind": "date", "set": {"start": 2003, "explain": "Bush and Blair met in the Azores in March 2003 to discuss the crisis over Iraq."}, "why": "The place and passage cover only March 16, 2003; the source entry does not support the wider range."}
+{"a": "george-w-bush", "b": "vladimir-putin", "verdict": "change", "kind": "overstated", "set": {"explain": "Bush met Putin in Slovenia during his first year as president."}, "why": "The source does not say it was their first meeting."}

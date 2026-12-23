@@ -666,6 +666,364 @@
      "result": "right"
     }
    ]
+  },
+  {
+   "of": "from the 440 links between relatives, spouses, colleagues and other well-known pairs",
+   "date": "2026-12-23",
+   "seed": 20261223,
+   "method": "Simple random sample. Each was read against its source. Results describe the data before the audit corrections.",
+   "links": [
+    {
+     "a": "frederick-great",
+     "b": "george-i",
+     "names": "Frederick the Great and George I of Great Britain",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "nehru",
+     "b": "ambedkar",
+     "names": "Jawaharlal Nehru and B. R. Ambedkar",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "ptolemy-v",
+     "b": "ptolemy-viii",
+     "names": "Ptolemy V and Ptolemy VIII",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "hitler",
+     "b": "hermann-goring",
+     "names": "Adolf Hitler and Hermann Göring",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "george-w-bush",
+     "b": "colin-powell",
+     "names": "George W. Bush and Colin Powell",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "roger-federer",
+     "b": "novak-djokovic",
+     "names": "Roger Federer and Novak Djokovic",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "charles-valois",
+     "b": "philip-iv-france",
+     "names": "Charles of Valois and Philip IV of France",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "ralph-waldo-emerson",
+     "b": "thomas-carlyle",
+     "names": "Ralph Waldo Emerson and Thomas Carlyle",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "barack-obama",
+     "b": "aung-san-suu-kyi",
+     "names": "Barack Obama and Aung San Suu Kyi",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "edmund-i",
+     "b": "eadred",
+     "names": "Edmund I and Eadred",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "charles-iv-emperor",
+     "b": "charles-valois",
+     "names": "Charles IV and Charles of Valois",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "henry-viii",
+     "b": "margaret-beaufort",
+     "names": "Henry VIII and Margaret Beaufort",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "j-m-w-turner",
+     "b": "joshua-reynolds",
+     "names": "J. M. W. Turner and Joshua Reynolds",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "gladstone",
+     "b": "robert-peel",
+     "names": "William Gladstone and Robert Peel",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "winston-churchill",
+     "b": "clement-attlee",
+     "names": "Winston Churchill and Clement Attlee",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "george-w-bush",
+     "b": "vladimir-putin",
+     "names": "George W. Bush and Vladimir Putin",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "joe-biden",
+     "b": "volodymyr-zelenskyy",
+     "names": "Joe Biden and Volodymyr Zelenskyy",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "donald-trump",
+     "b": "joe-biden",
+     "names": "Donald Trump and Joe Biden",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "aisha",
+     "b": "fatima",
+     "names": "Aisha and Fatima",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "michael-jackson",
+     "b": "stevie-wonder",
+     "names": "Michael Jackson and Stevie Wonder",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "bill-clinton",
+     "b": "helmut-kohl",
+     "names": "Bill Clinton and Helmut Kohl",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "nikolai-rimsky-korsakov",
+     "b": "sergei-diaghilev",
+     "names": "Nikolai Rimsky-Korsakov and Sergei Diaghilev",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "george-iv",
+     "b": "william-iv",
+     "names": "George IV and William IV",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "elizabeth-ii",
+     "b": "prince-william",
+     "names": "Elizabeth II and William, Prince of Wales",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "caroline-ansbach",
+     "b": "george-i",
+     "names": "Caroline of Ansbach and George I of Great Britain",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "neil-armstrong",
+     "b": "michael-collins-astronaut",
+     "names": "Neil Armstrong and Michael Collins (astronaut)",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "nehru",
+     "b": "rajiv-gandhi",
+     "names": "Jawaharlal Nehru and Rajiv Gandhi",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "ralph-waldo-emerson",
+     "b": "henry-david-thoreau",
+     "names": "Ralph Waldo Emerson and Henry David Thoreau",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "miles-davis",
+     "b": "herbie-hancock",
+     "names": "Miles Davis and Herbie Hancock",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "fatima",
+     "b": "husayn",
+     "names": "Fatima and Husayn ibn Ali",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "george-iv",
+     "b": "queen-charlotte",
+     "names": "George IV and Queen Charlotte",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "catherine-great",
+     "b": "potemkin",
+     "names": "Catherine the Great and Grigory Potemkin",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "donald-trump",
+     "b": "hillary-clinton",
+     "names": "Donald Trump and Hillary Clinton",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "robert-koch",
+     "b": "rudolf-virchow",
+     "names": "Robert Koch and Rudolf Virchow",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "vladimir-putin",
+     "b": "emmanuel-macron",
+     "names": "Vladimir Putin and Emmanuel Macron",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "elizabeth-i",
+     "b": "henry-viii",
+     "names": "Elizabeth I and Henry VIII",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "michael-palin",
+     "b": "eric-idle",
+     "names": "Michael Palin and Eric Idle",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "stalin",
+     "b": "lenin",
+     "names": "Joseph Stalin and Vladimir Lenin",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "george-h-w-bush",
+     "b": "francois-mitterrand",
+     "names": "George H. W. Bush and François Mitterrand",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "edward-iii",
+     "b": "henry-iv-england",
+     "names": "Edward III of England and Henry IV of England",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "ronald-reagan",
+     "b": "george-h-w-bush",
+     "names": "Ronald Reagan and George H. W. Bush",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "prince-harry",
+     "b": "princess-diana",
+     "names": "Prince Harry, Duke of Sussex and Diana, Princess of Wales",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "freddie-mercury",
+     "b": "brian-may",
+     "names": "Freddie Mercury and Brian May",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "igor-stravinsky",
+     "b": "sergei-diaghilev",
+     "names": "Igor Stravinsky and Sergei Diaghilev",
+     "result": "detail",
+     "note": "The source does not say where they met, but the place was given as Paris. Corrected."
+    },
+    {
+     "a": "penelope-cruz",
+     "b": "tom-cruise",
+     "names": "Penélope Cruz and Tom Cruise",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "dmitri-shostakovich",
+     "b": "mstislav-rostropovich",
+     "names": "Dmitri Shostakovich and Mstislav Rostropovich",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "arghun",
+     "b": "ghazan-khan",
+     "names": "Arghun and Ghazan Khan",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "nadia-boulanger",
+     "b": "philip-glass",
+     "names": "Nadia Boulanger and Philip Glass",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "herod-agrippa",
+     "b": "herod-agrippa-ii",
+     "names": "Herod Agrippa I and Herod Agrippa II",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "henry-ii-england",
+     "b": "louis-vii-france",
+     "names": "Henry II of England and Louis VII of France",
+     "result": "right",
+     "note": ""
+    }
+   ]
   }
  ]
 }
