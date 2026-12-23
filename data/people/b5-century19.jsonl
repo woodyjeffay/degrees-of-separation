@@ -1,0 +1,60 @@
+{"id": "robert-burns", "name": "Robert Burns", "wiki": "Robert Burns", "born": 1759, "died": 1796, "region": "Europe", "role": "Scottish poet"}
+{"id": "charlotte-bronte", "name": "Charlotte Brontë", "wiki": "Charlotte Brontë", "born": 1816, "died": 1855, "region": "Europe", "role": "English novelist"}
+{"id": "elizabeth-gaskell", "name": "Elizabeth Gaskell", "wiki": "Elizabeth Gaskell", "born": 1810, "died": 1865, "region": "Europe", "role": "English novelist"}
+{"id": "alfred-tennyson", "name": "Alfred, Lord Tennyson", "wiki": "Alfred, Lord Tennyson", "born": 1809, "died": 1892, "region": "Europe", "role": "British poet laureate"}
+{"id": "robert-browning", "name": "Robert Browning", "wiki": "Robert Browning", "born": 1812, "died": 1889, "region": "Europe", "role": "English poet"}
+{"id": "elizabeth-barrett-browning", "name": "Elizabeth Barrett Browning", "wiki": "Elizabeth Barrett Browning", "born": 1806, "died": 1861, "region": "Europe", "role": "English poet"}
+{"id": "lewis-carroll", "name": "Lewis Carroll", "wiki": "Lewis Carroll", "born": 1832, "died": 1898, "region": "Europe", "role": "Author of Alice in Wonderland"}
+{"id": "oscar-wilde", "name": "Oscar Wilde", "wiki": "Oscar Wilde", "born": 1854, "died": 1900, "region": "Europe", "role": "Irish playwright and wit"}
+{"id": "thomas-hardy", "name": "Thomas Hardy", "wiki": "Thomas Hardy", "born": 1840, "died": 1928, "region": "Europe", "role": "English novelist and poet"}
+{"id": "ralph-waldo-emerson", "name": "Ralph Waldo Emerson", "wiki": "Ralph Waldo Emerson", "born": 1803, "died": 1882, "region": "North America", "role": "American essayist and philosopher"}
+{"id": "henry-david-thoreau", "name": "Henry David Thoreau", "wiki": "Henry David Thoreau", "born": 1817, "died": 1862, "region": "North America", "role": "Author of Walden"}
+{"id": "nathaniel-hawthorne", "name": "Nathaniel Hawthorne", "wiki": "Nathaniel Hawthorne", "born": 1804, "died": 1864, "region": "North America", "role": "American novelist"}
+{"id": "herman-melville", "name": "Herman Melville", "wiki": "Herman Melville", "born": 1819, "died": 1891, "region": "North America", "role": "Author of Moby-Dick"}
+{"id": "henry-wadsworth-longfellow", "name": "Henry Wadsworth Longfellow", "wiki": "Henry Wadsworth Longfellow", "born": 1807, "died": 1882, "region": "North America", "role": "American poet"}
+{"id": "walt-whitman", "name": "Walt Whitman", "wiki": "Walt Whitman", "born": 1819, "died": 1892, "region": "North America", "role": "American poet"}
+{"id": "louisa-may-alcott", "name": "Louisa May Alcott", "wiki": "Louisa May Alcott", "born": 1832, "died": 1888, "region": "North America", "role": "Author of Little Women"}
+{"id": "margaret-fuller", "name": "Margaret Fuller", "wiki": "Margaret Fuller", "born": 1810, "died": 1850, "region": "North America", "role": "American critic and women’s rights writer"}
+{"id": "edgar-allan-poe", "name": "Edgar Allan Poe", "wiki": "Edgar Allan Poe", "born": 1809, "died": 1849, "region": "North America", "role": "American poet and story writer"}
+{"id": "washington-irving", "name": "Washington Irving", "wiki": "Washington Irving", "born": 1783, "died": 1859, "region": "North America", "role": "Author of Rip Van Winkle"}
+{"id": "jacob-grimm", "name": "Jacob Grimm", "wiki": "Jacob Grimm", "born": 1785, "died": 1863, "region": "Europe", "role": "Folklorist, one of the Brothers Grimm"}
+{"id": "wilhelm-grimm", "name": "Wilhelm Grimm", "wiki": "Wilhelm Grimm", "born": 1786, "died": 1859, "region": "Europe", "role": "Folklorist, one of the Brothers Grimm"}
+{"id": "honore-de-balzac", "name": "Honoré de Balzac", "wiki": "Honoré de Balzac", "born": 1799, "died": 1850, "region": "Europe", "role": "French novelist"}
+{"id": "alexandre-dumas", "name": "Alexandre Dumas", "wiki": "Alexandre Dumas", "born": 1802, "died": 1870, "region": "Europe", "role": "Author of The Three Musketeers"}
+{"id": "gustave-flaubert", "name": "Gustave Flaubert", "wiki": "Gustave Flaubert", "born": 1821, "died": 1880, "region": "Europe", "role": "Author of Madame Bovary"}
+{"id": "emile-zola", "name": "Émile Zola", "wiki": "Émile Zola", "born": 1840, "died": 1902, "region": "Europe", "role": "French novelist"}
+{"id": "guy-de-maupassant", "name": "Guy de Maupassant", "wiki": "Guy de Maupassant", "born": 1850, "died": 1893, "region": "Europe", "role": "French short story writer"}
+{"id": "charles-baudelaire", "name": "Charles Baudelaire", "wiki": "Charles Baudelaire", "born": 1821, "died": 1867, "region": "Europe", "role": "French poet"}
+{"id": "paul-verlaine", "name": "Paul Verlaine", "wiki": "Paul Verlaine", "born": 1844, "died": 1896, "region": "Europe", "role": "French poet"}
+{"id": "arthur-rimbaud", "name": "Arthur Rimbaud", "wiki": "Arthur Rimbaud", "born": 1854, "died": 1891, "region": "Europe", "role": "French poet"}
+{"id": "jules-verne", "name": "Jules Verne", "wiki": "Jules Verne", "born": 1828, "died": 1905, "region": "Europe", "role": "French adventure novelist"}
+{"id": "stendhal", "name": "Stendhal", "wiki": "Stendhal", "born": 1783, "died": 1842, "region": "Europe", "role": "French novelist"}
+{"id": "fyodor-dostoevsky", "name": "Fyodor Dostoevsky", "wiki": "Fyodor Dostoevsky", "born": 1821, "died": 1881, "region": "Europe", "role": "Russian novelist"}
+{"id": "anton-chekhov", "name": "Anton Chekhov", "wiki": "Anton Chekhov", "born": 1860, "died": 1904, "region": "Europe", "role": "Russian playwright and story writer"}
+{"id": "henrik-ibsen", "name": "Henrik Ibsen", "wiki": "Henrik Ibsen", "born": 1828, "died": 1906, "region": "Europe", "role": "Norwegian playwright"}
+{"id": "august-strindberg", "name": "August Strindberg", "wiki": "August Strindberg", "born": 1849, "died": 1912, "region": "Europe", "role": "Swedish playwright"}
+{"id": "bjornstjerne-bjornson", "name": "Bjørnstjerne Bjørnson", "wiki": "Bjørnstjerne Bjørnson", "born": 1832, "died": 1910, "region": "Europe", "role": "Norwegian writer and Nobel laureate"}
+{"id": "sarah-bernhardt", "name": "Sarah Bernhardt", "wiki": "Sarah Bernhardt", "born": 1844, "died": 1923, "region": "Europe", "role": "French actress"}
+{"id": "franz-schubert", "name": "Franz Schubert", "wiki": "Franz Schubert", "born": 1797, "died": 1828, "region": "Europe", "role": "Austrian composer"}
+{"id": "robert-schumann", "name": "Robert Schumann", "wiki": "Robert Schumann", "born": 1810, "died": 1856, "region": "Europe", "role": "German composer"}
+{"id": "giuseppe-verdi", "name": "Giuseppe Verdi", "wiki": "Giuseppe Verdi", "born": 1813, "died": 1901, "region": "Europe", "role": "Italian opera composer"}
+{"id": "gioachino-rossini", "name": "Gioachino Rossini", "wiki": "Gioachino Rossini", "born": 1792, "died": 1868, "region": "Europe", "role": "Italian opera composer"}
+{"id": "hector-berlioz", "name": "Hector Berlioz", "wiki": "Hector Berlioz", "born": 1803, "died": 1869, "region": "Europe", "role": "French composer"}
+{"id": "niccolo-paganini", "name": "Niccolò Paganini", "wiki": "Niccolò Paganini", "born": 1782, "died": 1840, "region": "Europe", "role": "Italian violinist and composer"}
+{"id": "antonin-dvorak", "name": "Antonín Dvořák", "wiki": "Antonín Dvořák", "born": 1841, "died": 1904, "region": "Europe", "role": "Czech composer"}
+{"id": "edvard-grieg", "name": "Edvard Grieg", "wiki": "Edvard Grieg", "born": 1843, "died": 1907, "region": "Europe", "role": "Norwegian composer"}
+{"id": "camille-saint-saens", "name": "Camille Saint-Saëns", "wiki": "Camille Saint-Saëns", "born": 1835, "died": 1921, "region": "Europe", "role": "French composer"}
+{"id": "nikolai-rimsky-korsakov", "name": "Nikolai Rimsky-Korsakov", "wiki": "Nikolai Rimsky-Korsakov", "born": 1844, "died": 1908, "region": "Europe", "role": "Russian composer"}
+{"id": "modest-mussorgsky", "name": "Modest Mussorgsky", "wiki": "Modest Mussorgsky", "born": 1839, "died": 1881, "region": "Europe", "role": "Russian composer"}
+{"id": "jenny-lind", "name": "Jenny Lind", "wiki": "Jenny Lind", "born": 1820, "died": 1887, "region": "Europe", "role": "Swedish opera singer"}
+{"id": "p-t-barnum", "name": "P. T. Barnum", "wiki": "P. T. Barnum", "born": 1810, "died": 1891, "region": "North America", "role": "American showman"}
+{"id": "johann-strauss-ii", "name": "Johann Strauss II", "wiki": "Johann Strauss II", "born": 1825, "died": 1899, "region": "Europe", "role": "Austrian waltz composer"}
+{"id": "georges-bizet", "name": "Georges Bizet", "wiki": "Georges Bizet", "born": 1838, "died": 1875, "region": "Europe", "role": "Composer of Carmen"}
+{"id": "arthur-sullivan", "name": "Arthur Sullivan", "wiki": "Arthur Sullivan", "born": 1842, "died": 1900, "region": "Europe", "role": "English composer of comic operas"}
+{"id": "w-s-gilbert", "name": "W. S. Gilbert", "wiki": "W. S. Gilbert", "born": 1836, "died": 1911, "region": "Europe", "role": "English dramatist and librettist"}
+{"id": "jose-marti", "name": "José Martí", "wiki": "José Martí", "born": 1853, "died": 1895, "region": "Latin America", "role": "Cuban writer and independence leader"}
+{"id": "ruben-dario", "name": "Rubén Darío", "wiki": "Rubén Darío", "born": 1867, "died": 1916, "region": "Latin America", "role": "Nicaraguan poet"}
+{"id": "nikolai-gogol", "name": "Nikolai Gogol", "wiki": "Nikolai Gogol", "born": 1809, "died": 1852, "region": "Europe", "role": "Author of Dead Souls"}
+{"id": "alexander-pushkin", "name": "Alexander Pushkin", "wiki": "Alexander Pushkin", "born": 1799, "died": 1837, "region": "Europe", "role": "Russian poet"}
+{"id": "anton-bruckner", "name": "Anton Bruckner", "wiki": "Anton Bruckner", "born": 1824, "died": 1896, "region": "Europe", "role": "Austrian composer"}
+{"id": "jose-rizal", "name": "José Rizal", "wiki": "José Rizal", "born": 1861, "died": 1896, "region": "Southeast Asia", "role": "Filipino novelist and national hero"}

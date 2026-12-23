@@ -1,0 +1,40 @@
+{"a":"robert-burns","b":"walter-scott","verdict":"keep"}
+{"a":"charlotte-bronte","b":"thackeray","verdict":"keep"}
+{"a":"charlotte-bronte","b":"elizabeth-gaskell","verdict":"keep"}
+{"a":"lewis-carroll","b":"alfred-tennyson","verdict":"keep"}
+{"a":"robert-browning","b":"alfred-tennyson","verdict":"keep"}
+{"a":"elizabeth-barrett-browning","b":"william-wordsworth","verdict":"change","kind":"source","set":{"locator":"Letter to Mrs. Martin, 7 December 1836"},"why":"Holds: she says she saw him twice and rode with him to Chiswick. The locator was vague; the letter is dated 7 December 1836 and looks back to earlier that year."}
+{"a":"elizabeth-barrett-browning","b":"george-sand","verdict":"keep"}
+{"a":"margaret-fuller","b":"thomas-carlyle","verdict":"keep"}
+{"a":"margaret-fuller","b":"giuseppe-mazzini","verdict":"keep"}
+{"a":"margaret-fuller","b":"ralph-waldo-emerson","verdict":"keep"}
+{"a":"louisa-may-alcott","b":"ralph-waldo-emerson","verdict":"change","kind":"date","set":{"start":1879,"end":1879,"circa":false,"locator":"Journal, 31 December 1879","explain":"Emerson came to Alcott’s house with the telegram saying her sister May had died; finding her alone, he handed it over in tears and grasped her hand.","terms":["I was alone when Mr. E. came","he gave me the telegram","A telegram from Ernest to Mr. Emerson"]},"why":"The love-letter anecdote is undated, and 1857–82 was only a guess at the span. Her journal in the same book gives a dated face-to-face meeting."}
+{"a":"ralph-waldo-emerson","b":"william-wordsworth","verdict":"keep"}
+{"a":"nathaniel-hawthorne","b":"elizabeth-barrett-browning","verdict":"keep"}
+{"a":"nathaniel-hawthorne","b":"henry-david-thoreau","verdict":"keep"}
+{"a":"nathaniel-hawthorne","b":"herman-melville","verdict":"keep"}
+{"a":"herman-melville","b":"abraham-lincoln","verdict":"keep"}
+{"a":"henry-david-thoreau","b":"walt-whitman","verdict":"keep"}
+{"a":"henry-david-thoreau","b":"john-brown","verdict":"change","kind":"source","set":{"source":"b5ra-sanborn-thoreau","locator":"Ch. 7, Friends and Companions","explain":"Thoreau’s friend Frank Sanborn introduced the two in 1857, when Brown was a guest at Sanborn’s house in Concord.","terms":["I introduced John Brown to him","then a guest at my house"]},"why":"The cited note mentions the introduction in passing and gives no place. Sanborn, who made the introduction, describes it in his life of Thoreau, with Brown staying at his house."}
+{"a":"walt-whitman","b":"ralph-waldo-emerson","verdict":"change","kind":"source","set":{"locator":"A Visit, at the Last, to R. W. Emerson, September 1881","terms":["Several hours at E.","was the sight of E. himself"]},"why":"Holds. The evening and the dinner are told in this section; the next one, Other Concord Notations, only looks back at them."}
+{"a":"walt-whitman","b":"edgar-allan-poe","verdict":"keep"}
+{"a":"washington-irving","b":"charles-dickens","verdict":"keep"}
+{"a":"washington-irving","b":"walter-scott","verdict":"keep"}
+{"a":"henry-wadsworth-longfellow","b":"nathaniel-hawthorne","verdict":"keep"}
+{"a":"henry-wadsworth-longfellow","b":"queen-victoria","verdict":"change","kind":"terms","set":{"terms":["came an intimation that the Queen","without ceremony in one of the galleries"]},"why":"Holds. The stored terms included the scrap \"day was\"; these come from the sentences that show the meeting."}
+{"a":"henry-wadsworth-longfellow","b":"franz-liszt","verdict":"keep"}
+{"a":"henry-wadsworth-longfellow","b":"pedro-ii","verdict":"keep"}
+{"a":"hans-christian-andersen","b":"jacob-grimm","verdict":"keep"}
+{"a":"hans-christian-andersen","b":"wilhelm-grimm","verdict":"keep"}
+{"a":"hans-christian-andersen","b":"alexandre-dumas","verdict":"keep"}
+{"a":"hans-christian-andersen","b":"honore-de-balzac","verdict":"change","kind":"overstated","set":{"explain":"Andersen met Balzac at the Paris home of a countess he leaves unnamed."},"why":"He says plainly that he met Balzac there, so the link stands, but no drawing room is mentioned."}
+{"a":"hans-christian-andersen","b":"jenny-lind","verdict":"keep"}
+{"a":"sarah-bernhardt","b":"victor-hugo","verdict":"change","kind":"date","set":{"start":1871,"end":1872,"locator":"Ch. 20, Victor Hugo"},"why":"Holds. Her memoir puts the first reading on 6 December 1871 and the first night on 26 January 1872, so these rehearsals ran across both years."}
+{"a":"sarah-bernhardt","b":"alexandre-dumas","verdict":"change","kind":"date","set":{"start":1867,"end":1868,"circa":true,"locator":"Bernhardt’s early years at the Odéon, before Kean opened in February 1868"},"why":"Huret gives no year. A footnote in Bernhardt’s My Double Life dates the first night of Kean to 18 February 1868; this visit came while it was being cast, so late 1867 is possible."}
+{"a":"arthur-sullivan","b":"charles-dickens","verdict":"change","kind":"overstated","set":{"explain":"Sullivan went about Paris with Dickens: they dined with friends, saw a comic opera, and were both moved to tears by Gluck’s Orfeo.","terms":["We called upon Dickens, and then all dined together","Chorley, Dickens, and I went together"]},"why":"Sullivan’s letter says \"We called upon Dickens\" in Paris, so travelling out together is doubtful. The year holds: Lehmann’s Memories of Half a Century puts Dickens and the Lehmanns in Paris in November 1862."}
+{"a":"arthur-sullivan","b":"gioachino-rossini","verdict":"keep"}
+{"a":"arthur-sullivan","b":"w-s-gilbert","verdict":"change","kind":"date","set":{"start":1869,"end":1871,"circa":true,"explain":"The composer Frederic Clay introduced them at a German Reed entertainment; Sullivan’s biographer says 1871, but others put it a year or two earlier."},"why":"The year is disputed. Browne (1907) says a rehearsal of Ages Ago in 1871, yet that piece opened on 22 November 1869, and Jessie Bond’s memoirs say 1870."}
+{"a":"tchaikovsky","b":"edvard-grieg","verdict":"keep"}
+{"a":"tchaikovsky","b":"antonin-dvorak","verdict":"keep"}
+{"a":"tchaikovsky","b":"anton-chekhov","verdict":"keep"}
+{"a":"anton-chekhov","b":"leo-tolstoy","verdict":"keep"}

@@ -1,0 +1,40 @@
+{"a": "camille-saint-saens", "b": "victor-hugo", "verdict": "change", "kind": "date", "set": {"start": 1870, "end": 1877}, "why": "The passage puts the first visit after the Empire fell in 1870, and says he stopped calling after the talk about La Esmeralda. He was still visiting the day after the Emperor of Brazil called, which Hugo's diary dates to 22 May 1877. The range to 1885 covered years when he no longer went."}
+{"a": "camille-saint-saens", "b": "georges-bizet", "verdict": "change", "kind": "source", "set": {"start": 1864, "end": 1869, "circa": true, "place": "Le Vésinet, near Paris", "source": "b5rb-bizet-galabert", "locator": "Introduction by Galabert", "explain": "Unsure which house was Bizet’s, Saint-Saëns sang a song from The Pearl Fishers in the road until his friend came out, and they made music until he had to leave.", "terms": ["aperçut quelqu'un sur la route", "avait pensé à ce moyen", "faire de la musique jusqu'à l'heure du départ"]}, "why": "The memoir gives a friendship but no meeting or year. Bizet's pupil Galabert records an actual visit one summer evening, after The Pearl Fishers (1863) and in the years of Bizet's summers with his father at Le Vésinet."}
+{"a": "niccolo-paganini", "b": "hector-berlioz", "verdict": "keep"}
+{"a": "gioachino-rossini", "b": "george-iv", "verdict": "keep"}
+{"a": "gioachino-rossini", "b": "metternich", "verdict": "keep"}
+{"a": "charles-baudelaire", "b": "richard-wagner", "verdict": "keep"}
+{"a": "hector-berlioz", "b": "richard-wagner", "verdict": "keep"}
+{"a": "robert-schumann", "b": "johannes-brahms", "verdict": "change", "kind": "overstated", "set": {"explain": "Schumann came to Hanover to hear his music performed and spent the week with Brahms and Joachim; Brahms called the visit a high festival."}, "why": "The Schumanns came for concerts, not only to see the two friends."}
+{"a": "franz-schubert", "b": "beethoven", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "explain": "In a later letter Anselm Hüttenbrenner recalled that he and Schubert visited the sickroom about a week before Beethoven died, and that Beethoven asked for Schubert first."}, "why": "The only account is a letter written about thirty years later. Schindler, said to be present, never mentions it, Hüttenbrenner left it out of his own earlier memoir, and Schubert's close friend Spaun said the two never met."}
+{"a": "johann-strauss-ii", "b": "johannes-brahms", "verdict": "change", "kind": "source", "set": {"start": 1895, "end": 1895, "circa": false, "place": "Ischl, Austria", "grade": "documented", "locator": "Ch. 21", "explain": "On summer afternoons in Ischl Brahms would go on to a friend’s house, most often Strauss’s, where he was photographed sitting at ease in 1895.", "terms": ["most frequently that of Johann Strauss", "one afternoon in the summer of 1895"]}, "why": "The cited sentence gave only a friendship and no year. A later chapter of the same book describes regular visits to Strauss's house and dates one afternoon to 1895."}
+{"a": "jenny-lind", "b": "p-t-barnum", "verdict": "keep"}
+{"a": "jenny-lind", "b": "giuseppe-verdi", "verdict": "keep"}
+{"a": "p-t-barnum", "b": "queen-victoria", "verdict": "keep"}
+{"a": "edvard-grieg", "b": "franz-liszt", "verdict": "keep"}
+{"a": "edvard-grieg", "b": "henrik-ibsen", "verdict": "keep"}
+{"a": "edvard-grieg", "b": "bjornstjerne-bjornson", "verdict": "keep"}
+{"a": "august-strindberg", "b": "bjornstjerne-bjornson", "verdict": "keep"}
+{"a": "gustave-flaubert", "b": "george-sand", "verdict": "keep"}
+{"a": "gustave-flaubert", "b": "ivan-turgenev", "verdict": "keep"}
+{"a": "emile-zola", "b": "ivan-turgenev", "verdict": "change", "kind": "date", "set": {"start": 1875, "end": 1875, "locator": "25 January 1875", "explain": "At a dinner with Daudet and Goncourt, Zola called himself an outcast, and Turgenev answered with a teasing story."}, "why": "The record merged two dinners. The outcast exchange belongs to 25 January 1875, and that entry does not name the restaurant."}
+{"a": "guy-de-maupassant", "b": "gustave-flaubert", "verdict": "keep"}
+{"a": "fyodor-dostoevsky", "b": "ivan-turgenev", "verdict": "keep"}
+{"a": "paul-verlaine", "b": "victor-hugo", "verdict": "keep", "why": "The page says 1868; the circa range is acceptable."}
+{"a": "paul-verlaine", "b": "arthur-rimbaud", "verdict": "keep"}
+{"a": "jules-verne", "b": "alexandre-dumas", "verdict": "keep"}
+{"a": "stendhal", "b": "lord-byron", "verdict": "keep"}
+{"a": "hector-berlioz", "b": "franz-liszt", "verdict": "keep"}
+{"a": "nikolai-rimsky-korsakov", "b": "modest-mussorgsky", "verdict": "keep"}
+{"a": "nikolai-rimsky-korsakov", "b": "tchaikovsky", "verdict": "keep", "why": "The year is supported by Modeste Tchaikovsky's Life: none of the circle knew him personally until 1868, and he met them at Balakirev's at Easter."}
+{"a": "thomas-hardy", "b": "edward-viii", "verdict": "keep"}
+{"a": "thomas-hardy", "b": "t-e-lawrence", "verdict": "keep"}
+{"a": "oscar-wilde", "b": "walt-whitman", "verdict": "keep"}
+{"a": "ruben-dario", "b": "jose-marti", "verdict": "keep", "why": "The memoir gives no year, but El Independiente (24 May 2022) dates the night to 1893."}
+{"a": "ruben-dario", "b": "paul-verlaine", "verdict": "change", "kind": "date", "set": {"circa": true}, "why": "The memoir gives no year. It places the evening between his New York stop and his arrival in Buenos Aires as consul, after 1892 and before the death of Rafael Núñez in 1894."}
+{"a": "nikolai-gogol", "b": "ivan-turgenev", "verdict": "keep"}
+{"a": "nikolai-gogol", "b": "alexander-pushkin", "verdict": "keep", "why": "The page gives October of the single teaching year that ended in 1835."}
+{"a": "anton-bruckner", "b": "richard-wagner", "verdict": "keep"}
+{"a": "jose-rizal", "b": "rudolf-virchow", "verdict": "change", "kind": "terms", "set": {"explain": "In Berlin Rizal came to know Virchow, head of the Anthropological Society, who took to him and sponsored him as a member.", "terms": ["there became acquainted with a number of men", "Under Virchow's sponsorship"]}, "why": "The page says Rizal became acquainted with Virchow in Berlin, which is the evidence of contact, so the terms and wording now rest on that. No particular meeting is described, so near-certain is right."}
+{"a": "robert-browning", "b": "elizabeth-barrett-browning", "verdict": "change", "kind": "date", "set": {"start": 1846, "end": 1846, "place": "London", "explain": "They married in strict privacy at St Pancras Church in September 1846 and left for the Continent a week later.", "terms": ["They were married, with strict privacy", "St. Pancras Church"]}, "why": "The stored range covered the whole marriage, and the terms missed the wedding itself."}
+{"a": "alexander-pushkin", "b": "nicholas-i", "verdict": "change", "kind": "overstated", "set": {"explain": "Called back from exile, Pushkin told the tsar that he would have joined the Decembrist revolt had he been in Petersburg; Nicholas was lenient and said he would be his censor."}, "why": "The page says he answered yes when asked whether he would have taken part, not that he might have."}
