@@ -1,0 +1,48 @@
+{"id": "muhammad", "name": "Muhammad", "wiki": "Muhammad", "born": 570, "died": 632, "region": "West Asia", "role": "Prophet of Islam", "bornCirca": true}
+{"id": "abu-bakr", "name": "Abu Bakr", "wiki": "Abu Bakr", "born": 573, "died": 634, "region": "West Asia", "role": "First caliph", "bornCirca": true}
+{"id": "umar", "name": "Umar", "wiki": "Umar", "born": 582, "died": 644, "region": "West Asia", "role": "Second caliph", "bornCirca": true}
+{"id": "uthman", "name": "Uthman", "wiki": "Uthman", "born": 573, "died": 656, "region": "West Asia", "role": "Third caliph", "bornCirca": true}
+{"id": "ali", "name": "Ali", "wiki": "Ali", "born": 600, "died": 661, "region": "West Asia", "role": "Fourth caliph and first Shia imam", "bornCirca": true}
+{"id": "aisha", "name": "Aisha", "wiki": "Aisha", "born": 613, "died": 678, "region": "West Asia", "role": "Wife of Muhammad and teacher of tradition", "bornCirca": true}
+{"id": "khadija", "name": "Khadija", "wiki": "Khadija bint Khuwaylid", "born": 555, "died": 619, "region": "West Asia", "role": "Merchant and first wife of Muhammad", "bornCirca": true, "diedCirca": true}
+{"id": "fatima", "name": "Fatima", "wiki": "Fatima", "born": 604, "died": 632, "region": "West Asia", "role": "Daughter of Muhammad", "bornCirca": true}
+{"id": "husayn", "name": "Husayn ibn Ali", "wiki": "Husayn ibn Ali", "born": 626, "died": 680, "region": "West Asia", "role": "Grandson of Muhammad and Shia imam"}
+{"id": "muawiya-i", "name": "Mu'awiya I", "wiki": "Mu'awiya I", "born": 597, "died": 680, "region": "West Asia", "role": "Founder of the Umayyad caliphate", "bornCirca": true}
+{"id": "khalid-ibn-al-walid", "name": "Khalid ibn al-Walid", "wiki": "Khalid ibn al-Walid", "born": 585, "died": 642, "region": "West Asia", "role": "Arab general", "bornCirca": true}
+{"id": "amr-ibn-al-as", "name": "Amr ibn al-As", "wiki": "Amr ibn al-As", "born": 573, "died": 664, "region": "North Africa", "role": "Arab conqueror of Egypt", "bornCirca": true}
+{"id": "cyrus-alexandria", "name": "Cyrus of Alexandria", "wiki": "Cyrus of Alexandria", "born": 570, "died": 642, "region": "North Africa", "role": "Patriarch and governor of Egypt", "bornCirca": true}
+{"id": "heraclius", "name": "Heraclius", "wiki": "Heraclius", "born": 575, "died": 641, "region": "West Asia", "role": "Byzantine emperor", "bornCirca": true}
+{"id": "jafar-al-sadiq", "name": "Ja'far al-Sadiq", "wiki": "Ja'far al-Sadiq", "born": 699, "died": 765, "region": "West Asia", "role": "Shia imam and scholar", "bornCirca": true}
+{"id": "malik-ibn-anas", "name": "Malik ibn Anas", "wiki": "Malik ibn Anas", "born": 708, "died": 795, "region": "West Asia", "role": "Jurist of Medina", "bornCirca": true}
+{"id": "al-shafii", "name": "Al-Shafi'i", "wiki": "Al-Shafi'i", "born": 767, "died": 820, "region": "West Asia", "role": "Jurist"}
+{"id": "ibn-hanbal", "name": "Ahmad ibn Hanbal", "wiki": "Ahmad ibn Hanbal", "born": 780, "died": 855, "region": "West Asia", "role": "Jurist and collector of traditions"}
+{"id": "al-kindi", "name": "Al-Kindi", "wiki": "Al-Kindi", "born": 796, "died": 873, "region": "West Asia", "role": "Philosopher", "bornCirca": true, "diedCirca": true}
+{"id": "omar-khayyam", "name": "Omar Khayyam", "wiki": "Omar Khayyam", "born": 1048, "died": 1131, "region": "Central Asia", "role": "Mathematician, astronomer and poet"}
+{"id": "charles-martel", "name": "Charles Martel", "wiki": "Charles Martel", "born": 686, "died": 741, "region": "Europe", "role": "Ruler of the Franks", "bornCirca": true}
+{"id": "alaric-i", "name": "Alaric I", "wiki": "Alaric I", "born": 370, "died": 411, "region": "Europe", "role": "King of the Visigoths", "bornCirca": true, "diedCirca": true}
+{"id": "gaiseric", "name": "Gaiseric", "wiki": "Gaiseric", "born": 389, "died": 477, "region": "North Africa", "role": "King of the Vandals", "bornCirca": true}
+{"id": "hypatia", "name": "Hypatia", "wiki": "Hypatia", "born": 350, "died": 415, "region": "North Africa", "role": "Philosopher and mathematician", "bornCirca": true}
+{"id": "synesius", "name": "Synesius", "wiki": "Synesius", "born": 370, "died": 414, "region": "North Africa", "role": "Philosopher and bishop", "bornCirca": true, "diedCirca": true}
+{"id": "theophilus-alexandria", "name": "Theophilus of Alexandria", "wiki": "Theophilus I of Alexandria", "born": 345, "died": 412, "region": "North Africa", "role": "Patriarch of Alexandria", "bornCirca": true}
+{"id": "cyril-alexandria", "name": "Cyril of Alexandria", "wiki": "Cyril of Alexandria", "born": 370, "died": 444, "region": "North Africa", "role": "Patriarch of Alexandria", "bornCirca": true}
+{"id": "gregory-nyssa", "name": "Gregory of Nyssa", "wiki": "Gregory of Nyssa", "born": 330, "died": 395, "region": "West Asia", "role": "Bishop and theologian", "bornCirca": true, "diedCirca": true}
+{"id": "james-brother-of-jesus", "name": "James, brother of Jesus", "wiki": "James, brother of Jesus", "born": -6, "died": 69, "region": "West Asia", "role": "Leader of the church in Jerusalem", "bornCirca": true, "diedCirca": true}
+{"id": "plutarch", "name": "Plutarch", "wiki": "Plutarch", "born": 45, "died": 125, "region": "Europe", "role": "Biographer and essayist", "bornCirca": true, "diedCirca": true}
+{"id": "favorinus", "name": "Favorinus", "wiki": "Favorinus", "born": 80, "died": 160, "region": "Europe", "role": "Sophist and philosopher", "bornCirca": true, "diedCirca": true}
+{"id": "demonax", "name": "Demonax", "wiki": "Demonax", "born": 70, "died": 170, "region": "Europe", "role": "Cynic philosopher", "bornCirca": true, "diedCirca": true}
+{"id": "epictetus", "name": "Epictetus", "wiki": "Epictetus", "born": 50, "died": 138, "region": "Europe", "role": "Stoic philosopher", "bornCirca": true, "diedCirca": true}
+{"id": "lucian", "name": "Lucian", "wiki": "Lucian", "born": 120, "died": 192, "region": "West Asia", "role": "Satirist", "bornCirca": true, "diedCirca": true}
+{"id": "virgil", "name": "Virgil", "wiki": "Virgil", "born": -70, "died": -19, "region": "Europe", "role": "Roman poet"}
+{"id": "horace", "name": "Horace", "wiki": "Horace", "born": -65, "died": -8, "region": "Europe", "role": "Roman poet"}
+{"id": "ovid", "name": "Ovid", "wiki": "Ovid", "born": -43, "died": 18, "region": "Europe", "role": "Roman poet", "diedCirca": true}
+{"id": "maecenas", "name": "Maecenas", "wiki": "Gaius Maecenas", "born": -70, "died": -8, "region": "Europe", "role": "Adviser to Augustus and patron of poets", "bornCirca": true}
+{"id": "livy", "name": "Livy", "wiki": "Livy", "born": -64, "died": 17, "region": "Europe", "role": "Roman historian", "bornCirca": true}
+{"id": "atticus", "name": "Atticus", "wiki": "Titus Pomponius Atticus", "born": -110, "died": -32, "region": "Europe", "role": "Roman banker and man of letters"}
+{"id": "cato-younger", "name": "Cato the Younger", "wiki": "Cato the Younger", "born": -95, "died": -46, "region": "Europe", "role": "Roman senator"}
+{"id": "crassus", "name": "Marcus Licinius Crassus", "wiki": "Marcus Licinius Crassus", "born": -115, "died": -53, "region": "Europe", "role": "Roman general and politician", "bornCirca": true}
+{"id": "vercingetorix", "name": "Vercingetorix", "wiki": "Vercingetorix", "born": -82, "died": -46, "region": "Europe", "role": "Leader of the Gauls against Caesar", "bornCirca": true}
+{"id": "mithridates-vi", "name": "Mithridates VI Eupator", "wiki": "Mithridates VI Eupator", "born": -135, "died": -63, "region": "West Asia", "role": "King of Pontus", "bornCirca": true}
+{"id": "tigranes-great", "name": "Tigranes the Great", "wiki": "Tigranes the Great", "born": -140, "died": -55, "region": "West Asia", "role": "King of Armenia", "bornCirca": true, "diedCirca": true}
+{"id": "sophocles", "name": "Sophocles", "wiki": "Sophocles", "born": -497, "died": -405, "region": "Europe", "role": "Athenian playwright", "bornCirca": true, "diedCirca": true}
+{"id": "aristophanes", "name": "Aristophanes", "wiki": "Aristophanes", "born": -450, "died": -385, "region": "Europe", "role": "Athenian comic playwright", "bornCirca": true, "diedCirca": true}
+{"id": "aspasia", "name": "Aspasia", "wiki": "Aspasia", "born": -470, "died": -400, "region": "Europe", "role": "Teacher and companion of Pericles in Athens", "bornCirca": true, "diedCirca": true}
