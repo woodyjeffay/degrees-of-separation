@@ -56,7 +56,7 @@ export function App() {
   return (
     <>
       <header className="top">
-        <h1><a href="/">Same Room</a></h1>
+        <h1><a href="/">Degrees of Separation</a></h1>
         <a href="#checked">How this was made</a>
       </header>
       <main>
@@ -81,7 +81,7 @@ export function App() {
           {q.from === q.to ? <h2>Pick two different people</h2>
             : path ? (
               <>
-                <h2>{n === 1 ? 'They met' : `${n} meetings apart`}</h2>
+                <h2>{n === 1 ? 'They met' : `${n} degrees of separation`}</h2>
                 <Cascade path={path} onPick={jump} />
                 <Chain path={path} />
               </>

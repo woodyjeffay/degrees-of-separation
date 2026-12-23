@@ -1,8 +1,8 @@
-# Same Room
+# Degrees of Separation
 
 Choose two well-known people, living or dead, and see the shortest chain of people who met in person, with the evidence for every meeting.
 
-**Live site: https://in-the-same-room.vercel.app**
+**Live site: https://degreesofseparation.vercel.app**
 
 2,288 people, 3,083 meetings, 2,200 sources. 445 of the people are living. The longest showcase chain runs from Elizabeth II to Cleopatra: 87 meetings, none disputed.
 
