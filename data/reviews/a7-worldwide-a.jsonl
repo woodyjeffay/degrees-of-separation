@@ -1,0 +1,42 @@
+{"a":"nadine-gordimer","b":"carl-xvi-gustaf","verdict":"keep"}
+{"a":"j-m-coetzee","b":"carl-xvi-gustaf","verdict":"keep"}
+{"a":"orhan-pamuk","b":"carl-xvi-gustaf","verdict":"keep"}
+{"a":"mario-vargas-llosa","b":"carl-xvi-gustaf","verdict":"keep"}
+{"a":"mo-yan","b":"carl-xvi-gustaf","verdict":"keep"}
+{"a":"octavio-paz","b":"carl-xvi-gustaf","verdict":"keep"}
+{"a":"han-kang","b":"carl-xvi-gustaf","verdict":"keep"}
+{"a":"a-p-j-abdul-kalam","b":"dalai-lama-14","verdict":"keep"}
+{"a":"manmohan-singh","b":"dalai-lama-14","verdict":"keep"}
+{"a":"shirin-ebadi","b":"dalai-lama-14","verdict":"keep"}
+{"a":"f-w-de-klerk","b":"dalai-lama-14","verdict":"keep"}
+{"a":"rigoberta-menchu","b":"dalai-lama-14","verdict":"keep"}
+{"a":"aamir-khan","b":"dalai-lama-14","verdict":"keep"}
+{"a":"leymah-gbowee","b":"dalai-lama-14","verdict":"keep"}
+{"a":"shah-rukh-khan","b":"amitabh-bachchan","verdict":"change","kind":"place","set":{"source":"a7ra-bs-kbc","locator":"Opening paragraphs, report from Mumbai, 11 October 2014","terms":["appeared on the Amitabh Bachchan hosted","shared on his blog"]},"why":"The cited copy gives no place or date. The same agency report in Business Standard is filed from Mumbai on 11 October 2014."}
+{"a":"shah-rukh-khan","b":"rajinikanth","verdict":"keep"}
+{"a":"shah-rukh-khan","b":"deepika-padukone","verdict":"change","kind":"place","set":{"place":"Shah Rukh Khan's home"},"why":"The page says only 'home', not Mumbai. It puts the visit before Om Shanti Om, her 2007 Hindi debut, so 2006 to 2007 stays marked as an estimate."}
+{"a":"priyanka-chopra","b":"narendra-modi","verdict":"keep"}
+{"a":"priyanka-chopra","b":"malala-yousafzai","verdict":"keep"}
+{"a":"rajinikanth","b":"narendra-modi","verdict":"keep"}
+{"a":"amitabh-bachchan","b":"oprah-winfrey","verdict":"keep"}
+{"a":"aishwarya-rai-bachchan","b":"oprah-winfrey","verdict":"change","kind":"source","set":{"source":"a7ra-tribune-oprah","locator":"Paragraphs on the visit to the Bachchan residence","explain":"Winfrey spent over an hour at the Bachchan home, and Aishwarya, her husband and her father-in-law then drove her to a party.","terms":["drove her to the party","Bachchan-Oprah connection goes back to 2005"]},"why":"The cited page says Aishwarya lives in the house but never that she was there. The Express Tribune puts her with Winfrey."}
+{"a":"a-r-rahman","b":"mick-jagger","verdict":"keep"}
+{"a":"lata-mangeshkar","b":"nehru","verdict":"keep"}
+{"a":"ravi-shankar","b":"philip-glass","verdict":"keep"}
+{"a":"satyajit-ray","b":"ravi-shankar","verdict":"change","kind":"place","set":{"place":"Place not recorded"},"why":"The page describes the joint session and heads it 1955, but does not say where the recording was made."}
+{"a":"satyajit-ray","b":"akira-kurosawa","verdict":"change","kind":"source","set":{"source":"a7ra-ray-kurosawa","locator":"Extract from the essay 'Tokyo, Kyoto and Kurosawa'"},"why":"The source record gave 2010, the year of the reprint. A longer extract online labels the essay 1967 and has Kurosawa planning Runaway Train for Joe Levine, so 1966 to 1967 stays as an estimate. No firm source for the exact year was found."}
+{"a":"raj-kapoor","b":"nehru","verdict":"keep"}
+{"a":"arundhati-roy","b":"edward-snowden","verdict":"change","kind":"date","set":{"locator":"Opening photo caption; the publisher's notice for the book 'Things That Can and Cannot Be Said' dates the trip to late 2014"},"why":"The cited page gives no year for the meeting. The Haymarket blurb at openroadmedia.com says late 2014."}
+{"a":"manmohan-singh","b":"barack-obama","verdict":"keep"}
+{"a":"atal-bihari-vajpayee","b":"bill-clinton","verdict":"keep"}
+{"a":"ryuichi-sakamoto","b":"david-bowie","verdict":"change","kind":"source","set":{"source":"a7ra-roberts-dandies","locator":"Passage on the interviews with the cast; NZ On Screen dates Bowie's work on the film to 1982","explain":"Sakamoto and Bowie acted together in \"Merry Christmas, Mr. Lawrence\", and played rock and roll standards at the local bar after a day's filming.","terms":["playing rock’n’roll standards with Bowie","initial scouting visit to Rarotonga"]},"why":"The cited obituary gives neither Rarotonga nor any contact beyond the shared film. This paper gives both."}
+{"a":"shigeru-miyamoto","b":"jimmy-fallon","verdict":"change","kind":"place","set":{"locator":"Whole item, 8 December 2016; NBC's own guide to the show puts its studio at 30 Rockefeller Plaza, New York"},"why":"The item does not name the city. NBC Insider confirms it."}
+{"a":"hideo-kojima","b":"guillermo-del-toro","verdict":"change","kind":"place","set":{"locator":"Opening paragraphs, 18 February 2016; Anime News Network, 3 February 2016, gives the venue as Las Vegas"},"why":"The report does not name the city. The Anime News Network notice does."}
+{"a":"gong-li","b":"zhang-yimou","verdict":"change","kind":"place","set":{"place":"Place not recorded","circa":true},"why":"The interview supports the work together but gives no place or filming date. The film came out in 2006."}
+{"a":"jet-li","b":"zhang-yimou","verdict":"change","kind":"date","set":{"circa":true,"locator":"Zhang's answers on the cast; Li says they spent six months shooting in China"},"why":"The interview confirms China but gives no year. 2001 to 2002 is worked back from the 2002 release."}
+{"a":"jet-li","b":"jackie-chan","verdict":"change","kind":"date","set":{"place":"Hengdian, China","source":"a7ra-npr-forbidden","locator":"Report from the set, 14 August 2007","explain":"On the set of \"The Forbidden Kingdom\", Chan said he and Li fought so fast that the crew asked them to repeat it more slowly.","terms":["Jackie talks about fighting","Fighting with Jet Li is incredibly fast"]},"why":"The 2008 article gives no filming year. This report from the set in 2007 gives date, place and contact."}
+{"a":"michelle-yeoh","b":"jackie-chan","verdict":"keep"}
+{"a":"michelle-yeoh","b":"joe-biden","verdict":"keep"}
+{"a":"donnie-yen","b":"jet-li","verdict":"change","kind":"date","set":{"start":2001,"end":2002,"circa":true,"place":"China","source":"a7ra-eagle-yen","locator":"Yen's comments on 'Hero'; Li says in Eye For Film (2005) that it was shot in China","explain":"Yen said he and Li spent more than 20 days filming their duel for \"Hero\", about ten years after their first screen fight.","terms":["more than 20 days with Jet Li filming their fight","battles Nameless, played by Jet Li"]},"why":"Time says they trained together in the late 1970s, but Yen himself says they first met about ten years before Hero. Their filmed fight is firm. The dates are worked back from the 2002 release."}
+{"a":"jack-ma","b":"barack-obama","verdict":"keep"}
+{"a":"yao-ming","b":"prince-william","verdict":"keep"}
