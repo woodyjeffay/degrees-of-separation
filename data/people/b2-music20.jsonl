@@ -1,0 +1,67 @@
+{"id": "john-lennon", "name": "John Lennon", "wiki": "John Lennon", "born": 1940, "died": 1980, "region": "Europe", "role": "Singer and songwriter"}
+{"id": "george-harrison", "name": "George Harrison", "wiki": "George Harrison", "born": 1943, "died": 2001, "region": "Europe", "role": "Guitarist and songwriter"}
+{"id": "freddie-mercury", "name": "Freddie Mercury", "wiki": "Freddie Mercury", "born": 1946, "died": 1991, "region": "Europe", "role": "Singer of Queen"}
+{"id": "jimi-hendrix", "name": "Jimi Hendrix", "wiki": "Jimi Hendrix", "born": 1942, "died": 1970, "region": "North America", "role": "Guitarist and singer"}
+{"id": "janis-joplin", "name": "Janis Joplin", "wiki": "Janis Joplin", "born": 1943, "died": 1970, "region": "North America", "role": "Rock and blues singer"}
+{"id": "bob-marley", "name": "Bob Marley", "wiki": "Bob Marley", "born": 1945, "died": 1981, "region": "Latin America", "role": "Reggae singer and songwriter"}
+{"id": "aretha-franklin", "name": "Aretha Franklin", "wiki": "Aretha Franklin", "born": 1942, "died": 2018, "region": "North America", "role": "Soul singer"}
+{"id": "james-brown", "name": "James Brown", "wiki": "James Brown", "born": 1933, "died": 2006, "region": "North America", "role": "Soul and funk singer"}
+{"id": "ray-charles", "name": "Ray Charles", "wiki": "Ray Charles", "born": 1930, "died": 2004, "region": "North America", "role": "Soul singer and pianist"}
+{"id": "chuck-berry", "name": "Chuck Berry", "wiki": "Chuck Berry", "born": 1926, "died": 2017, "region": "North America", "role": "Rock and roll guitarist"}
+{"id": "johnny-cash", "name": "Johnny Cash", "wiki": "Johnny Cash", "born": 1932, "died": 2003, "region": "North America", "role": "Country singer"}
+{"id": "woody-guthrie", "name": "Woody Guthrie", "wiki": "Woody Guthrie", "born": 1912, "died": 1967, "region": "North America", "role": "Folk singer"}
+{"id": "pete-seeger", "name": "Pete Seeger", "wiki": "Pete Seeger", "born": 1919, "died": 2014, "region": "North America", "role": "Folk singer and activist"}
+{"id": "joan-baez", "name": "Joan Baez", "wiki": "Joan Baez", "born": 1941, "living": true, "region": "North America", "role": "Folk singer and activist"}
+{"id": "leonard-cohen", "name": "Leonard Cohen", "wiki": "Leonard Cohen", "born": 1934, "died": 2016, "region": "North America", "role": "Singer and poet"}
+{"id": "frank-sinatra", "name": "Frank Sinatra", "wiki": "Frank Sinatra", "born": 1915, "died": 1998, "region": "North America", "role": "Singer and actor"}
+{"id": "ella-fitzgerald", "name": "Ella Fitzgerald", "wiki": "Ella Fitzgerald", "born": 1917, "died": 1996, "region": "North America", "role": "Jazz singer"}
+{"id": "billie-holiday", "name": "Billie Holiday", "wiki": "Billie Holiday", "born": 1915, "died": 1959, "region": "North America", "role": "Jazz singer"}
+{"id": "duke-ellington", "name": "Duke Ellington", "wiki": "Duke Ellington", "born": 1899, "died": 1974, "region": "North America", "role": "Jazz composer and bandleader"}
+{"id": "count-basie", "name": "Count Basie", "wiki": "Count Basie", "born": 1904, "died": 1984, "region": "North America", "role": "Jazz pianist and bandleader"}
+{"id": "benny-goodman", "name": "Benny Goodman", "wiki": "Benny Goodman", "born": 1909, "died": 1986, "region": "North America", "role": "Clarinettist and bandleader"}
+{"id": "miles-davis", "name": "Miles Davis", "wiki": "Miles Davis", "born": 1926, "died": 1991, "region": "North America", "role": "Jazz trumpeter"}
+{"id": "john-coltrane", "name": "John Coltrane", "wiki": "John Coltrane", "born": 1926, "died": 1967, "region": "North America", "role": "Jazz saxophonist"}
+{"id": "charlie-parker", "name": "Charlie Parker", "wiki": "Charlie Parker", "born": 1920, "died": 1955, "region": "North America", "role": "Jazz saxophonist"}
+{"id": "dizzy-gillespie", "name": "Dizzy Gillespie", "wiki": "Dizzy Gillespie", "born": 1917, "died": 1993, "region": "North America", "role": "Jazz trumpeter"}
+{"id": "thelonious-monk", "name": "Thelonious Monk", "wiki": "Thelonious Monk", "born": 1917, "died": 1982, "region": "North America", "role": "Jazz pianist"}
+{"id": "bb-king", "name": "B. B. King", "wiki": "B.B. King", "born": 1925, "died": 2015, "region": "North America", "role": "Blues guitarist"}
+{"id": "edith-piaf", "name": "Édith Piaf", "wiki": "Édith Piaf", "born": 1915, "died": 1963, "region": "Europe", "role": "Singer"}
+{"id": "charles-aznavour", "name": "Charles Aznavour", "wiki": "Charles Aznavour", "born": 1924, "died": 2018, "region": "Europe", "role": "Singer and songwriter"}
+{"id": "django-reinhardt", "name": "Django Reinhardt", "wiki": "Django Reinhardt", "born": 1910, "died": 1953, "region": "Europe", "role": "Jazz guitarist"}
+{"id": "george-gershwin", "name": "George Gershwin", "wiki": "George Gershwin", "born": 1898, "died": 1937, "region": "North America", "role": "Composer"}
+{"id": "leonard-bernstein", "name": "Leonard Bernstein", "wiki": "Leonard Bernstein", "born": 1918, "died": 1990, "region": "North America", "role": "Conductor and composer"}
+{"id": "stephen-sondheim", "name": "Stephen Sondheim", "wiki": "Stephen Sondheim", "born": 1930, "died": 2021, "region": "North America", "role": "Musical theatre composer"}
+{"id": "aaron-copland", "name": "Aaron Copland", "wiki": "Aaron Copland", "born": 1900, "died": 1990, "region": "North America", "role": "Composer"}
+{"id": "igor-stravinsky", "name": "Igor Stravinsky", "wiki": "Igor Stravinsky", "born": 1882, "died": 1971, "region": "Europe", "role": "Composer"}
+{"id": "sergei-prokofiev", "name": "Sergei Prokofiev", "wiki": "Sergei Prokofiev", "born": 1891, "died": 1953, "region": "Europe", "role": "Composer"}
+{"id": "dmitri-shostakovich", "name": "Dmitri Shostakovich", "wiki": "Dmitri Shostakovich", "born": 1906, "died": 1975, "region": "Europe", "role": "Composer"}
+{"id": "sergei-rachmaninoff", "name": "Sergei Rachmaninoff", "wiki": "Sergei Rachmaninoff", "born": 1873, "died": 1943, "region": "Europe", "role": "Composer and pianist"}
+{"id": "bela-bartok", "name": "Béla Bartók", "wiki": "Béla Bartók", "born": 1881, "died": 1945, "region": "Europe", "role": "Composer"}
+{"id": "arnold-schoenberg", "name": "Arnold Schoenberg", "wiki": "Arnold Schoenberg", "born": 1874, "died": 1951, "region": "Europe", "role": "Composer"}
+{"id": "maurice-ravel", "name": "Maurice Ravel", "wiki": "Maurice Ravel", "born": 1875, "died": 1937, "region": "Europe", "role": "Composer"}
+{"id": "claude-debussy", "name": "Claude Debussy", "wiki": "Claude Debussy", "born": 1862, "died": 1918, "region": "Europe", "role": "Composer"}
+{"id": "erik-satie", "name": "Erik Satie", "wiki": "Erik Satie", "born": 1866, "died": 1925, "region": "Europe", "role": "Composer"}
+{"id": "benjamin-britten", "name": "Benjamin Britten", "wiki": "Benjamin Britten", "born": 1913, "died": 1976, "region": "Europe", "role": "Composer"}
+{"id": "edward-elgar", "name": "Edward Elgar", "wiki": "Edward Elgar", "born": 1857, "died": 1934, "region": "Europe", "role": "Composer"}
+{"id": "jean-sibelius", "name": "Jean Sibelius", "wiki": "Jean Sibelius", "born": 1865, "died": 1957, "region": "Europe", "role": "Composer"}
+{"id": "richard-strauss", "name": "Richard Strauss", "wiki": "Richard Strauss", "born": 1864, "died": 1949, "region": "Europe", "role": "Composer and conductor"}
+{"id": "gustav-mahler", "name": "Gustav Mahler", "wiki": "Gustav Mahler", "born": 1860, "died": 1911, "region": "Europe", "role": "Composer and conductor"}
+{"id": "giacomo-puccini", "name": "Giacomo Puccini", "wiki": "Giacomo Puccini", "born": 1858, "died": 1924, "region": "Europe", "role": "Opera composer"}
+{"id": "enrico-caruso", "name": "Enrico Caruso", "wiki": "Enrico Caruso", "born": 1873, "died": 1921, "region": "Europe", "role": "Opera singer"}
+{"id": "arturo-toscanini", "name": "Arturo Toscanini", "wiki": "Arturo Toscanini", "born": 1867, "died": 1957, "region": "Europe", "role": "Conductor"}
+{"id": "maria-callas", "name": "Maria Callas", "wiki": "Maria Callas", "born": 1923, "died": 1977, "region": "Europe", "role": "Opera singer"}
+{"id": "luciano-pavarotti", "name": "Luciano Pavarotti", "wiki": "Luciano Pavarotti", "born": 1935, "died": 2007, "region": "Europe", "role": "Opera singer"}
+{"id": "yehudi-menuhin", "name": "Yehudi Menuhin", "wiki": "Yehudi Menuhin", "born": 1916, "died": 1999, "region": "Europe", "role": "Violinist"}
+{"id": "pablo-casals", "name": "Pablo Casals", "wiki": "Pablo Casals", "born": 1876, "died": 1973, "region": "Europe", "role": "Cellist"}
+{"id": "mstislav-rostropovich", "name": "Mstislav Rostropovich", "wiki": "Mstislav Rostropovich", "born": 1927, "died": 2007, "region": "Europe", "role": "Cellist and conductor"}
+{"id": "vladimir-horowitz", "name": "Vladimir Horowitz", "wiki": "Vladimir Horowitz", "born": 1903, "died": 1989, "region": "North America", "role": "Pianist"}
+{"id": "glenn-gould", "name": "Glenn Gould", "wiki": "Glenn Gould", "born": 1932, "died": 1982, "region": "North America", "role": "Pianist"}
+{"id": "nadia-boulanger", "name": "Nadia Boulanger", "wiki": "Nadia Boulanger", "born": 1887, "died": 1979, "region": "Europe", "role": "Composition teacher"}
+{"id": "olivier-messiaen", "name": "Olivier Messiaen", "wiki": "Olivier Messiaen", "born": 1908, "died": 1992, "region": "Europe", "role": "Composer"}
+{"id": "pierre-boulez", "name": "Pierre Boulez", "wiki": "Pierre Boulez", "born": 1925, "died": 2016, "region": "Europe", "role": "Composer and conductor"}
+{"id": "john-cage", "name": "John Cage", "wiki": "John Cage", "born": 1912, "died": 1992, "region": "North America", "role": "Composer"}
+{"id": "antonio-carlos-jobim", "name": "Antônio Carlos Jobim", "wiki": "Antônio Carlos Jobim", "born": 1927, "died": 1994, "region": "Latin America", "role": "Bossa nova composer"}
+{"id": "tupac-shakur", "name": "Tupac Shakur", "wiki": "Tupac Shakur", "born": 1971, "died": 1996, "region": "North America", "role": "Rapper"}
+{"id": "kurt-cobain", "name": "Kurt Cobain", "wiki": "Kurt Cobain", "born": 1967, "died": 1994, "region": "North America", "role": "Singer of Nirvana"}
+{"id": "amy-winehouse", "name": "Amy Winehouse", "wiki": "Amy Winehouse", "born": 1983, "died": 2011, "region": "Europe", "role": "Singer and songwriter"}
+{"id": "sammy-davis-jr", "name": "Sammy Davis Jr.", "wiki": "Sammy Davis Jr.", "born": 1925, "died": 1990, "region": "North America", "role": "Singer, dancer and actor"}

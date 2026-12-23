@@ -60,6 +60,8 @@ Only edit files that start with your own cluster prefix. One JSON object per lin
 `data/sources/<prefix>.jsonl`
 `{"id":"41-ricci-journals","title":"China in the Sixteenth Century","author":"Matteo Ricci, translated by L. J. Gallagher","kind":"primary","written":1615,"url":"https://…"}`
 
+Copy a source's `title` exactly from the page or title page, in its own language. Never describe the page instead: a made-up title is a made-up citation.
+
 - Start each id with your cluster number. `written` is when the text was finished (the event's own era), not when it was translated or put online.
 - `kind` is `primary` (a participant or early historian) or `scholarly` (modern reference work or history).
 - For a reference work with many articles, use one source per article.

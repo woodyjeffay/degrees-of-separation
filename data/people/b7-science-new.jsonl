@@ -1,0 +1,64 @@
+{"id":"pierre-curie","name":"Pierre Curie","wiki":"Pierre Curie","born":1859,"died":1906,"region":"Europe","role":"Physicist and pioneer of radioactivity"}
+{"id":"henri-becquerel","name":"Henri Becquerel","wiki":"Henri Becquerel","born":1852,"died":1908,"region":"Europe","role":"Physicist who discovered radioactivity"}
+{"id":"ernest-rutherford","name":"Ernest Rutherford","wiki":"Ernest Rutherford","born":1871,"died":1937,"region":"Europe","role":"Physicist who discovered the atomic nucleus"}
+{"id":"j-j-thomson","name":"J. J. Thomson","wiki":"J. J. Thomson","born":1856,"died":1940,"region":"Europe","role":"Physicist who discovered the electron"}
+{"id":"max-planck","name":"Max Planck","wiki":"Max Planck","born":1858,"died":1947,"region":"Europe","role":"Physicist who founded quantum theory"}
+{"id":"max-born","name":"Max Born","wiki":"Max Born","born":1882,"died":1970,"region":"Europe","role":"Physicist and founder of quantum mechanics"}
+{"id":"werner-heisenberg","name":"Werner Heisenberg","wiki":"Werner Heisenberg","born":1901,"died":1976,"region":"Europe","role":"Physicist of the uncertainty principle"}
+{"id":"erwin-schrodinger","name":"Erwin Schrödinger","wiki":"Erwin Schrödinger","born":1887,"died":1961,"region":"Europe","role":"Physicist of the wave equation"}
+{"id":"wolfgang-pauli","name":"Wolfgang Pauli","wiki":"Wolfgang Pauli","born":1900,"died":1958,"region":"Europe","role":"Physicist of the exclusion principle"}
+{"id":"paul-dirac","name":"Paul Dirac","wiki":"Paul Dirac","born":1902,"died":1984,"region":"Europe","role":"Physicist who predicted antimatter"}
+{"id":"louis-de-broglie","name":"Louis de Broglie","wiki":"Louis de Broglie","born":1892,"died":1987,"region":"Europe","role":"Physicist who proposed matter waves"}
+{"id":"enrico-fermi","name":"Enrico Fermi","wiki":"Enrico Fermi","born":1901,"died":1954,"region":"North America","role":"Physicist who built the first nuclear reactor"}
+{"id":"hendrik-lorentz","name":"Hendrik Lorentz","wiki":"Hendrik Lorentz","born":1853,"died":1928,"region":"Europe","role":"Physicist"}
+{"id":"lise-meitner","name":"Lise Meitner","wiki":"Lise Meitner","born":1878,"died":1968,"region":"Europe","role":"Physicist who explained nuclear fission"}
+{"id":"otto-hahn","name":"Otto Hahn","wiki":"Otto Hahn","born":1879,"died":1968,"region":"Europe","role":"Chemist who discovered nuclear fission"}
+{"id":"fritz-haber","name":"Fritz Haber","wiki":"Fritz Haber","born":1868,"died":1934,"region":"Europe","role":"Chemist who synthesised ammonia"}
+{"id":"leo-szilard","name":"Leo Szilard","wiki":"Leo Szilard","born":1898,"died":1964,"region":"North America","role":"Physicist who conceived the nuclear chain reaction"}
+{"id":"edward-teller","name":"Edward Teller","wiki":"Edward Teller","born":1908,"died":2003,"region":"North America","role":"Physicist and hydrogen bomb designer"}
+{"id":"hans-bethe","name":"Hans Bethe","wiki":"Hans Bethe","born":1906,"died":2005,"region":"North America","role":"Physicist who explained how stars shine"}
+{"id":"ernest-lawrence","name":"Ernest Lawrence","wiki":"Ernest Lawrence","born":1901,"died":1958,"region":"North America","role":"Physicist who invented the cyclotron"}
+{"id":"richard-feynman","name":"Richard Feynman","wiki":"Richard Feynman","born":1918,"died":1988,"region":"North America","role":"Physicist"}
+{"id":"freeman-dyson","name":"Freeman Dyson","wiki":"Freeman Dyson","born":1923,"died":2020,"region":"North America","role":"Physicist and mathematician"}
+{"id":"john-von-neumann","name":"John von Neumann","wiki":"John von Neumann","born":1903,"died":1957,"region":"North America","role":"Mathematician and computing pioneer"}
+{"id":"kurt-godel","name":"Kurt Gödel","wiki":"Kurt Gödel","born":1906,"died":1978,"region":"North America","role":"Logician of the incompleteness theorems"}
+{"id":"david-hilbert","name":"David Hilbert","wiki":"David Hilbert","born":1862,"died":1943,"region":"Europe","role":"Mathematician"}
+{"id":"emmy-noether","name":"Emmy Noether","wiki":"Emmy Noether","born":1882,"died":1935,"region":"Europe","role":"Mathematician"}
+{"id":"hermann-weyl","name":"Hermann Weyl","wiki":"Hermann Weyl","born":1885,"died":1955,"region":"Europe","role":"Mathematician"}
+{"id":"g-h-hardy","name":"G. H. Hardy","wiki":"G. H. Hardy","born":1877,"died":1947,"region":"Europe","role":"Mathematician"}
+{"id":"srinivasa-ramanujan","name":"Srinivasa Ramanujan","wiki":"Srinivasa Ramanujan","born":1887,"died":1920,"region":"South Asia","role":"Mathematician"}
+{"id":"claude-shannon","name":"Claude Shannon","wiki":"Claude Shannon","born":1916,"died":2001,"region":"North America","role":"Mathematician and founder of information theory"}
+{"id":"norbert-wiener","name":"Norbert Wiener","wiki":"Norbert Wiener","born":1894,"died":1964,"region":"North America","role":"Mathematician and founder of cybernetics"}
+{"id":"grace-hopper","name":"Grace Hopper","wiki":"Grace Hopper","born":1906,"died":1992,"region":"North America","role":"Computer scientist and US Navy admiral"}
+{"id":"paul-erdos","name":"Paul Erdős","wiki":"Paul Erdős","born":1913,"died":1996,"region":"Europe","role":"Mathematician"}
+{"id":"alfred-tarski","name":"Alfred Tarski","wiki":"Alfred Tarski","born":1901,"died":1983,"region":"North America","role":"Logician"}
+{"id":"edwin-hubble","name":"Edwin Hubble","wiki":"Edwin Hubble","born":1889,"died":1953,"region":"North America","role":"Astronomer of the expanding universe"}
+{"id":"georges-lemaitre","name":"Georges Lemaître","wiki":"Georges Lemaître","born":1894,"died":1966,"region":"Europe","role":"Priest and cosmologist of the Big Bang"}
+{"id":"arthur-eddington","name":"Arthur Eddington","wiki":"Arthur Eddington","born":1882,"died":1944,"region":"Europe","role":"Astronomer"}
+{"id":"carl-sagan","name":"Carl Sagan","wiki":"Carl Sagan","born":1934,"died":1996,"region":"North America","role":"Astronomer and broadcaster"}
+{"id":"satyendra-nath-bose","name":"Satyendra Nath Bose","wiki":"Satyendra Nath Bose","born":1894,"died":1974,"region":"South Asia","role":"Physicist of quantum statistics"}
+{"id":"c-v-raman","name":"C. V. Raman","wiki":"C. V. Raman","born":1888,"died":1970,"region":"South Asia","role":"Physicist who studied the scattering of light"}
+{"id":"homi-bhabha","name":"Homi J. Bhabha","wiki":"Homi J. Bhabha","born":1909,"died":1966,"region":"South Asia","role":"Physicist who led India’s atomic programme"}
+{"id":"abdus-salam","name":"Abdus Salam","wiki":"Abdus Salam","born":1926,"died":1996,"region":"South Asia","role":"Physicist who unified two forces of nature"}
+{"id":"chien-shiung-wu","name":"Chien-Shiung Wu","wiki":"Chien-Shiung Wu","born":1912,"died":1997,"region":"North America","role":"Experimental physicist"}
+{"id":"yang-chen-ning","name":"Yang Chen-Ning","wiki":"Yang Chen-Ning","born":1922,"died":2025,"region":"East Asia","role":"Physicist"}
+{"id":"francis-crick","name":"Francis Crick","wiki":"Francis Crick","born":1916,"died":2004,"region":"Europe","role":"Biologist who co-discovered the structure of DNA"}
+{"id":"rosalind-franklin","name":"Rosalind Franklin","wiki":"Rosalind Franklin","born":1920,"died":1958,"region":"Europe","role":"Chemist whose X-ray images revealed DNA’s form"}
+{"id":"dorothy-hodgkin","name":"Dorothy Hodgkin","wiki":"Dorothy Hodgkin","born":1910,"died":1994,"region":"Europe","role":"Chemist who mapped penicillin and insulin"}
+{"id":"max-perutz","name":"Max Perutz","wiki":"Max Perutz","born":1914,"died":2002,"region":"Europe","role":"Molecular biologist"}
+{"id":"barbara-mcclintock","name":"Barbara McClintock","wiki":"Barbara McClintock","born":1902,"died":1992,"region":"North America","role":"Geneticist who discovered jumping genes"}
+{"id":"jonas-salk","name":"Jonas Salk","wiki":"Jonas Salk","born":1914,"died":1995,"region":"North America","role":"Virologist who developed a polio vaccine"}
+{"id":"norman-borlaug","name":"Norman Borlaug","wiki":"Norman Borlaug","born":1914,"died":2009,"region":"North America","role":"Agronomist of the Green Revolution"}
+{"id":"alfred-adler","name":"Alfred Adler","wiki":"Alfred Adler","born":1870,"died":1937,"region":"Europe","role":"Psychologist"}
+{"id":"anna-freud","name":"Anna Freud","wiki":"Anna Freud","born":1895,"died":1982,"region":"Europe","role":"Psychoanalyst of children"}
+{"id":"william-james","name":"William James","wiki":"William James","born":1842,"died":1910,"region":"North America","role":"Psychologist and philosopher"}
+{"id":"margaret-mead","name":"Margaret Mead","wiki":"Margaret Mead","born":1901,"died":1978,"region":"North America","role":"Anthropologist"}
+{"id":"franz-boas","name":"Franz Boas","wiki":"Franz Boas","born":1858,"died":1942,"region":"North America","role":"Anthropologist"}
+{"id":"bronislaw-malinowski","name":"Bronisław Malinowski","wiki":"Bronisław Malinowski","born":1884,"died":1942,"region":"Europe","role":"Anthropologist"}
+{"id":"claude-levi-strauss","name":"Claude Lévi-Strauss","wiki":"Claude Lévi-Strauss","born":1908,"died":2009,"region":"Europe","role":"Anthropologist"}
+{"id":"andrei-sakharov","name":"Andrei Sakharov","wiki":"Andrei Sakharov","born":1921,"died":1989,"region":"Europe","role":"Physicist and Soviet dissident"}
+{"id":"wernher-von-braun","name":"Wernher von Braun","wiki":"Wernher von Braun","born":1912,"died":1977,"region":"North America","role":"Rocket engineer"}
+{"id":"guglielmo-marconi","name":"Guglielmo Marconi","wiki":"Guglielmo Marconi","born":1874,"died":1937,"region":"Europe","role":"Radio pioneer"}
+{"id":"george-washington-carver","name":"George Washington Carver","wiki":"George Washington Carver","born":1864,"died":1943,"region":"North America","role":"Agricultural scientist"}
+{"id":"jacques-cousteau","name":"Jacques Cousteau","wiki":"Jacques Cousteau","born":1910,"died":1997,"region":"Europe","role":"Undersea explorer and film-maker"}
+{"id":"paul-ehrlich","name":"Paul Ehrlich","wiki":"Paul Ehrlich","born":1854,"died":1915,"region":"Europe","role":"Physician and founder of chemotherapy"}
