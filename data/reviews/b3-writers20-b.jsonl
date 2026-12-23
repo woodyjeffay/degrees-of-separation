@@ -1,0 +1,26 @@
+{"a": "w-b-yeats", "b": "tagore", "verdict": "keep"}
+{"a": "bernard-shaw", "b": "tagore", "verdict": "keep"}
+{"a": "w-b-yeats", "b": "oscar-wilde", "verdict": "change", "kind": "date", "set": {"start": 1887, "end": 1891, "circa": true}, "why": "Yeats gives no year. The chapter is headed “Four Years: 1887-1891”, so the range is widened to that."}
+{"a": "muhammad-iqbal", "b": "nehru", "verdict": "change", "kind": "place", "set": {"circa": true, "place": "India"}, "why": "Nehru says only “a few months before his death” (Iqbal died in April 1938) and names no town, so the place is widened and the year marked as an estimate. A 2017 column in The Nation (Pakistan) gives Lahore, 24 January 1938, but it is weaker than Nehru's own account."}
+{"a": "jack-london", "b": "liliuokalani", "verdict": "keep"}
+{"a": "jean-paul-sartre", "b": "albert-camus", "verdict": "keep"}
+{"a": "simone-de-beauvoir", "b": "albert-camus", "verdict": "keep"}
+{"a": "simone-de-beauvoir", "b": "jean-paul-sartre", "verdict": "keep"}
+{"a": "bernard-shaw", "b": "helen-keller", "verdict": "keep", "why": "Shaw's account gives Cliveden but no year. The American Foundation for the Blind (afb.org/node/13140) dates its portrait of Keller with Shaw and Lady Astor “circa 1932”, which supports the estimate."}
+{"a": "bernard-shaw", "b": "winston-churchill", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded"}, "why": "Churchill does not say where the lunch was. The year follows from his own “1897” and “four or five years passed”."}
+{"a": "bernard-shaw", "b": "lu-xun", "verdict": "keep"}
+{"a": "langston-hughes", "b": "lu-xun", "verdict": "change", "kind": "grade", "set": {"grade": "disputed", "source": "b3rb-jazz", "locator": "Passage on Hughes in Shanghai, summer 1933", "explain": "Hughes stopped in Shanghai in the summer of 1933 on his way home from Moscow, and is said to have met Lu Xun, one of China’s best-known writers.", "terms": ["He also met the renowned author Lu Xun", "Hughes had lunch with Soong Ching-ling"]}, "why": "No page I could open describes the meeting. In a 1933 letter to the magazine Wenxue (zh.wikisource.org, 給文學社信) Lu Xun protests that he was never told of the reception for Hughes and so was not there, and mentions no other meeting. The first source's date of 2020 was also a guess: the page cites a 2021 book. Replaced by a dated, signed article."}
+{"a": "thomas-mann", "b": "eleanor-roosevelt", "verdict": "change", "kind": "overstated", "set": {"explain": "Back in Washington off the midnight train, Roosevelt was delighted to find the exiled novelist, his wife and their daughter, who were her guests, at breakfast."}, "why": "The column records no talk over breakfast."}
+{"a": "dorothy-parker", "b": "eleanor-roosevelt", "verdict": "keep"}
+{"a": "dylan-thomas", "b": "charlie-chaplin", "verdict": "keep"}
+{"a": "dylan-thomas", "b": "arthur-miller", "verdict": "keep"}
+{"a": "evelyn-waugh", "b": "graham-greene", "verdict": "keep"}
+{"a": "john-steinbeck", "b": "franklin-roosevelt", "verdict": "change", "kind": "overstated", "set": {"explain": "Alarmed by German propaganda in Latin America, Steinbeck was received by the president, and that August wrote to him again with another idea."}, "why": "The August letter does not thank Roosevelt; it only recalls being received. The June 1940 letter from Washington and the president's note to see him “tomorrow” support the year and place."}
+{"a": "john-steinbeck", "b": "charlie-chaplin", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded", "explain": "Steinbeck told a friend that when he last saw Chaplin, the film star asked to come to his ranch and talk quietly about how lonely he was."}, "why": "The letter does not say where they met, and the old wording went beyond it."}
+{"a": "james-joyce", "b": "ezra-pound", "verdict": "keep"}
+{"a": "t-s-eliot", "b": "bertrand-russell", "verdict": "change", "kind": "overstated", "set": {"explain": "Russell ran into Eliot in a London street early in the war. They became great friends, and he later lent Eliot and his wife a bedroom in his flat."}, "why": "The passage does not say Eliot was his former student."}
+{"a": "joseph-conrad", "b": "bertrand-russell", "verdict": "keep"}
+{"a": "w-b-yeats", "b": "virginia-woolf", "verdict": "change", "kind": "place", "set": {"place": "Place not recorded"}, "why": "The diary says only “the other day” and names no place."}
+{"a": "simone-de-beauvoir", "b": "pablo-picasso", "verdict": "keep"}
+{"a": "federico-garcia-lorca", "b": "salvador-dali", "verdict": "change", "kind": "date", "set": {"start": 1923, "end": 1923, "circa": false, "source": "b3rb-reina", "locator": "Text on the painting", "explain": "Dalí met Lorca at the Residencia de Estudiantes, the Madrid student residence, in March 1923, and an intense friendship and exchange of ideas began.", "terms": ["In March 1923 he met Federico García Lorca at the Residence", "an intense intellectual, artistic and personal relationship"]}, "why": "Dalí's memoir gives no year for the meeting. The Reina Sofía museum dates it to March 1923. Its text is undated, so `written` is the copyright year on the page."}
+{"a": "evelyn-waugh", "b": "igor-stravinsky", "verdict": "keep"}

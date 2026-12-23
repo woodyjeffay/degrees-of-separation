@@ -1,357 +1,629 @@
 {
- "date": "2026-12-23",
- "seed": 20261223,
- "method": "Simple random sample within two groups, in proportion to their size: links reviewed first, and links added last. Each was read against its source. Results describe the data before the audit corrections.",
- "links": [
+ "rounds": [
   {
-   "a": "ambrose",
-   "b": "augustine",
-   "names": "Ambrose and Augustine of Hippo",
-   "result": "right",
-   "note": ""
+   "of": "from the first 1,322",
+   "date": "2026-12-23",
+   "seed": 20261223,
+   "method": "Simple random sample within two groups, in proportion to their size: links reviewed first, and links added last. Each was read against its source. Results describe the data before the audit corrections.",
+   "links": [
+    {
+     "a": "ambrose",
+     "b": "augustine",
+     "names": "Ambrose and Augustine of Hippo",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "chaim-weizmann",
+     "b": "albert-einstein",
+     "names": "Chaim Weizmann and Albert Einstein",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "john-evelyn",
+     "b": "samuel-pepys",
+     "names": "John Evelyn and Samuel Pepys",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "gertrude-stein",
+     "b": "hemingway",
+     "names": "Gertrude Stein and Ernest Hemingway",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "joachim-bouvet",
+     "b": "kangxi",
+     "names": "Joachim Bouvet and Kangxi Emperor",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "odoacer",
+     "b": "theodoric",
+     "names": "Odoacer and Theodoric the Great",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "annie-oakley",
+     "b": "sitting-bull",
+     "names": "Annie Oakley and Sitting Bull",
+     "result": "detail",
+     "note": "The ceremony was in 1884, but the date was given as 1884–1885. Corrected."
+    },
+    {
+     "a": "henry-wotton",
+     "b": "john-milton",
+     "names": "Henry Wotton and John Milton",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "agesilaus",
+     "b": "pharnabazus",
+     "names": "Agesilaus II and Pharnabazus",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "usama",
+     "b": "fulk",
+     "names": "Usama ibn Munqidh and Fulk of Jerusalem",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "francis-xavier",
+     "b": "john-iii-portugal",
+     "names": "Francis Xavier and John III of Portugal",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "bennelong",
+     "b": "arthur-phillip",
+     "names": "Bennelong and Arthur Phillip",
+     "result": "detail",
+     "note": "The talk described was in September 1790, but the date was given as 1789–1792. Corrected."
+    },
+    {
+     "a": "robert-sherley",
+     "b": "charles-i",
+     "names": "Robert Shirley and Charles I of England",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "eleanor-roosevelt",
+     "b": "winston-churchill",
+     "names": "Eleanor Roosevelt and Winston Churchill",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "arcadius",
+     "b": "pulcheria",
+     "names": "Arcadius and Pulcheria",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "henry-viii",
+     "b": "francis-i-france",
+     "names": "Henry VIII and Francis I of France",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "tiberius",
+     "b": "caligula",
+     "names": "Tiberius and Caligula",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "edmond-halley",
+     "b": "peter-great",
+     "names": "Edmond Halley and Peter the Great",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "niccolao-manucci",
+     "b": "shivaji",
+     "names": "Niccolao Manucci and Shivaji",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "pliny-younger",
+     "b": "trajan",
+     "names": "Pliny the Younger and Trajan",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "henry-iii-england",
+     "b": "edward-i",
+     "names": "Henry III of England and Edward I of England",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "robert-sherley",
+     "b": "shah-abbas",
+     "names": "Robert Shirley and Shah Abbas I",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "hans-christian-andersen",
+     "b": "clara-schumann",
+     "names": "Hans Christian Andersen and Clara Schumann",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "william-laud",
+     "b": "charles-i",
+     "names": "William Laud and Charles I of England",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "john-plano-carpini",
+     "b": "innocent-iv",
+     "names": "John of Plano Carpini and Innocent IV",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "powhatan",
+     "b": "pocahontas",
+     "names": "Powhatan and Pocahontas",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "gallienus",
+     "b": "valerian",
+     "names": "Gallienus and Valerian",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "gerald-wales",
+     "b": "innocent-iii",
+     "names": "Gerald of Wales and Innocent III",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "shen-fuzong",
+     "b": "james-ii-england",
+     "names": "Michael Shen Fuzong and James II of England",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "hans-christian-andersen",
+     "b": "victor-hugo",
+     "names": "Hans Christian Andersen and Victor Hugo",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "william-iv",
+     "b": "horatio-nelson",
+     "names": "William IV and Horatio Nelson",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "porphyry",
+     "b": "iamblichus",
+     "names": "Porphyry and Iamblichus",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "queen-victoria",
+     "b": "richard-wagner",
+     "names": "Queen Victoria and Richard Wagner",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "walter-scott",
+     "b": "mary-somerville",
+     "names": "Walter Scott and Mary Somerville",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "elizabeth-i",
+     "b": "robert-cecil",
+     "names": "Elizabeth I and Robert Cecil, Earl of Salisbury",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "francisco-pizarro",
+     "b": "charles-v",
+     "names": "Francisco Pizarro and Charles V",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "ulysses-grant",
+     "b": "li-hongzhang",
+     "names": "Ulysses S. Grant and Li Hongzhang",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "benedict-biscop",
+     "b": "wilfrid",
+     "names": "Benedict Biscop and Wilfrid",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "al-ghazali",
+     "b": "malik-shah",
+     "names": "Al-Ghazali and Malik-Shah I",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "edward-iv-england",
+     "b": "richard-iii-england",
+     "names": "Edward IV of England and Richard III of England",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "alexander-great",
+     "b": "ptolemy-i",
+     "names": "Alexander the Great and Ptolemy I",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "clavijo",
+     "b": "timur",
+     "names": "Ruy González de Clavijo and Timur",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "charlemagne",
+     "b": "einhard",
+     "names": "Charlemagne and Einhard",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "xenophon",
+     "b": "cyrus-younger",
+     "names": "Xenophon and Cyrus the Younger",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "roger-williams",
+     "b": "john-milton",
+     "names": "Roger Williams and John Milton",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "mountbatten",
+     "b": "jinnah",
+     "names": "Lord Mountbatten and Muhammad Ali Jinnah",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "mountbatten",
+     "b": "gandhi",
+     "names": "Lord Mountbatten and Mahatma Gandhi",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "nelson-mandela",
+     "b": "elizabeth-ii",
+     "names": "Nelson Mandela and Elizabeth II",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "dallam",
+     "b": "paul-pindar",
+     "names": "Thomas Dallam and Paul Pindar",
+     "result": "right",
+     "note": ""
+    },
+    {
+     "a": "ghazan-khan",
+     "b": "yahballaha-iii",
+     "names": "Ghazan Khan and Yahballaha III",
+     "result": "right",
+     "note": ""
+    }
+   ]
   },
   {
-   "a": "chaim-weizmann",
-   "b": "albert-einstein",
-   "names": "Chaim Weizmann and Albert Einstein",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "john-evelyn",
-   "b": "samuel-pepys",
-   "names": "John Evelyn and Samuel Pepys",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "gertrude-stein",
-   "b": "hemingway",
-   "names": "Gertrude Stein and Ernest Hemingway",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "joachim-bouvet",
-   "b": "kangxi",
-   "names": "Joachim Bouvet and Kangxi Emperor",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "odoacer",
-   "b": "theodoric",
-   "names": "Odoacer and Theodoric the Great",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "annie-oakley",
-   "b": "sitting-bull",
-   "names": "Annie Oakley and Sitting Bull",
-   "result": "detail",
-   "note": "The ceremony was in 1884, but the date was given as 1884–1885. Corrected."
-  },
-  {
-   "a": "henry-wotton",
-   "b": "john-milton",
-   "names": "Henry Wotton and John Milton",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "agesilaus",
-   "b": "pharnabazus",
-   "names": "Agesilaus II and Pharnabazus",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "usama",
-   "b": "fulk",
-   "names": "Usama ibn Munqidh and Fulk of Jerusalem",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "francis-xavier",
-   "b": "john-iii-portugal",
-   "names": "Francis Xavier and John III of Portugal",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "bennelong",
-   "b": "arthur-phillip",
-   "names": "Bennelong and Arthur Phillip",
-   "result": "detail",
-   "note": "The talk described was in September 1790, but the date was given as 1789–1792. Corrected."
-  },
-  {
-   "a": "robert-sherley",
-   "b": "charles-i",
-   "names": "Robert Shirley and Charles I of England",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "eleanor-roosevelt",
-   "b": "winston-churchill",
-   "names": "Eleanor Roosevelt and Winston Churchill",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "arcadius",
-   "b": "pulcheria",
-   "names": "Arcadius and Pulcheria",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "henry-viii",
-   "b": "francis-i-france",
-   "names": "Henry VIII and Francis I of France",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "tiberius",
-   "b": "caligula",
-   "names": "Tiberius and Caligula",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "edmond-halley",
-   "b": "peter-great",
-   "names": "Edmond Halley and Peter the Great",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "niccolao-manucci",
-   "b": "shivaji",
-   "names": "Niccolao Manucci and Shivaji",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "pliny-younger",
-   "b": "trajan",
-   "names": "Pliny the Younger and Trajan",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "henry-iii-england",
-   "b": "edward-i",
-   "names": "Henry III of England and Edward I of England",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "robert-sherley",
-   "b": "shah-abbas",
-   "names": "Robert Shirley and Shah Abbas I",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "hans-christian-andersen",
-   "b": "clara-schumann",
-   "names": "Hans Christian Andersen and Clara Schumann",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "william-laud",
-   "b": "charles-i",
-   "names": "William Laud and Charles I of England",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "john-plano-carpini",
-   "b": "innocent-iv",
-   "names": "John of Plano Carpini and Innocent IV",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "powhatan",
-   "b": "pocahontas",
-   "names": "Powhatan and Pocahontas",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "gallienus",
-   "b": "valerian",
-   "names": "Gallienus and Valerian",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "gerald-wales",
-   "b": "innocent-iii",
-   "names": "Gerald of Wales and Innocent III",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "shen-fuzong",
-   "b": "james-ii-england",
-   "names": "Michael Shen Fuzong and James II of England",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "hans-christian-andersen",
-   "b": "victor-hugo",
-   "names": "Hans Christian Andersen and Victor Hugo",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "william-iv",
-   "b": "horatio-nelson",
-   "names": "William IV and Horatio Nelson",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "porphyry",
-   "b": "iamblichus",
-   "names": "Porphyry and Iamblichus",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "queen-victoria",
-   "b": "richard-wagner",
-   "names": "Queen Victoria and Richard Wagner",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "walter-scott",
-   "b": "mary-somerville",
-   "names": "Walter Scott and Mary Somerville",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "elizabeth-i",
-   "b": "robert-cecil",
-   "names": "Elizabeth I and Robert Cecil, Earl of Salisbury",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "francisco-pizarro",
-   "b": "charles-v",
-   "names": "Francisco Pizarro and Charles V",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "ulysses-grant",
-   "b": "li-hongzhang",
-   "names": "Ulysses S. Grant and Li Hongzhang",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "benedict-biscop",
-   "b": "wilfrid",
-   "names": "Benedict Biscop and Wilfrid",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "al-ghazali",
-   "b": "malik-shah",
-   "names": "Al-Ghazali and Malik-Shah I",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "edward-iv-england",
-   "b": "richard-iii-england",
-   "names": "Edward IV of England and Richard III of England",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "alexander-great",
-   "b": "ptolemy-i",
-   "names": "Alexander the Great and Ptolemy I",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "clavijo",
-   "b": "timur",
-   "names": "Ruy González de Clavijo and Timur",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "charlemagne",
-   "b": "einhard",
-   "names": "Charlemagne and Einhard",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "xenophon",
-   "b": "cyrus-younger",
-   "names": "Xenophon and Cyrus the Younger",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "roger-williams",
-   "b": "john-milton",
-   "names": "Roger Williams and John Milton",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "mountbatten",
-   "b": "jinnah",
-   "names": "Lord Mountbatten and Muhammad Ali Jinnah",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "mountbatten",
-   "b": "gandhi",
-   "names": "Lord Mountbatten and Mahatma Gandhi",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "nelson-mandela",
-   "b": "elizabeth-ii",
-   "names": "Nelson Mandela and Elizabeth II",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "dallam",
-   "b": "paul-pindar",
-   "names": "Thomas Dallam and Paul Pindar",
-   "result": "right",
-   "note": ""
-  },
-  {
-   "a": "ghazan-khan",
-   "b": "yahballaha-iii",
-   "names": "Ghazan Khan and Yahballaha III",
-   "result": "right",
-   "note": ""
+   "of": "from the meetings added since",
+   "date": "2026-12-23",
+   "seed": 20261224,
+   "method": "Simple random sample within two groups, in proportion to their size: links reviewed first, and links added last. Each was read against its source. Results describe the data before the audit corrections.",
+   "links": [
+    {
+     "a": "billie-eilish",
+     "b": "joe-biden",
+     "names": "Billie Eilish and Joe Biden",
+     "result": "right"
+    },
+    {
+     "a": "john-dewey",
+     "b": "jane-addams",
+     "names": "John Dewey and Jane Addams",
+     "result": "right"
+    },
+    {
+     "a": "paul-verlaine",
+     "b": "victor-hugo",
+     "names": "Paul Verlaine and Victor Hugo",
+     "result": "right"
+    },
+    {
+     "a": "tim-cook",
+     "b": "donald-trump",
+     "names": "Tim Cook and Donald Trump",
+     "result": "right"
+    },
+    {
+     "a": "harry-hill",
+     "b": "grayson-perry",
+     "names": "Harry Hill and Grayson Perry",
+     "result": "right"
+    },
+    {
+     "a": "muhammad-ali",
+     "b": "george-foreman",
+     "names": "Muhammad Ali and George Foreman",
+     "result": "right"
+    },
+    {
+     "a": "james-mcneill-whistler",
+     "b": "gustave-courbet",
+     "names": "James McNeill Whistler and Gustave Courbet",
+     "result": "right"
+    },
+    {
+     "a": "jimmy-fallon",
+     "b": "tina-fey",
+     "names": "Jimmy Fallon and Tina Fey",
+     "result": "right"
+    },
+    {
+     "a": "wangari-maathai",
+     "b": "barack-obama",
+     "names": "Wangari Maathai and Barack Obama",
+     "result": "right"
+    },
+    {
+     "a": "paul-verlaine",
+     "b": "arthur-rimbaud",
+     "names": "Paul Verlaine and Arthur Rimbaud",
+     "result": "right"
+    },
+    {
+     "a": "pablo-casals",
+     "b": "john-f-kennedy",
+     "names": "Pablo Casals and John F. Kennedy",
+     "result": "right"
+    },
+    {
+     "a": "peggy-guggenheim",
+     "b": "jackson-pollock",
+     "names": "Peggy Guggenheim and Jackson Pollock",
+     "result": "right"
+    },
+    {
+     "a": "hans-christian-andersen",
+     "b": "honore-de-balzac",
+     "names": "Hans Christian Andersen and Honoré de Balzac",
+     "result": "right"
+    },
+    {
+     "a": "muhammad",
+     "b": "umar",
+     "names": "Muhammad and Umar",
+     "result": "right"
+    },
+    {
+     "a": "erwin-schrodinger",
+     "b": "hermann-weyl",
+     "names": "Erwin Schrödinger and Hermann Weyl",
+     "result": "right"
+    },
+    {
+     "a": "leonard-bernstein",
+     "b": "glenn-gould",
+     "names": "Leonard Bernstein and Glenn Gould",
+     "result": "right"
+    },
+    {
+     "a": "atticus",
+     "b": "marcus-brutus",
+     "names": "Atticus and Marcus Brutus",
+     "result": "right"
+    },
+    {
+     "a": "barack-obama",
+     "b": "prince-william",
+     "names": "Barack Obama and William, Prince of Wales",
+     "result": "right"
+    },
+    {
+     "a": "nikolai-gogol",
+     "b": "alexander-pushkin",
+     "names": "Nikolai Gogol and Alexander Pushkin",
+     "result": "right"
+    },
+    {
+     "a": "clint-eastwood",
+     "b": "morgan-freeman",
+     "names": "Clint Eastwood and Morgan Freeman",
+     "result": "right"
+    },
+    {
+     "a": "sonia-sotomayor",
+     "b": "joe-biden",
+     "names": "Sonia Sotomayor and Joe Biden",
+     "result": "right"
+    },
+    {
+     "a": "bruce-forsyth",
+     "b": "ronnie-corbett",
+     "names": "Bruce Forsyth and Ronnie Corbett",
+     "result": "detail",
+     "note": "The place was right, but the source does not name it. Corrected."
+    },
+    {
+     "a": "john-cage",
+     "b": "pierre-boulez",
+     "names": "John Cage and Pierre Boulez",
+     "result": "right"
+    },
+    {
+     "a": "moltke",
+     "b": "otto-von-bismarck",
+     "names": "Helmuth von Moltke the Elder and Otto von Bismarck",
+     "result": "right"
+    },
+    {
+     "a": "stendhal",
+     "b": "lord-byron",
+     "names": "Stendhal and Lord Byron",
+     "result": "right"
+    },
+    {
+     "a": "bernard-montgomery",
+     "b": "georgy-zhukov",
+     "names": "Bernard Montgomery and Georgy Zhukov",
+     "result": "right"
+    },
+    {
+     "a": "charles-iii",
+     "b": "andy-murray",
+     "names": "Charles III and Andy Murray",
+     "result": "right"
+    },
+    {
+     "a": "d-w-griffith",
+     "b": "charlie-chaplin",
+     "names": "D. W. Griffith and Charlie Chaplin",
+     "result": "right"
+    },
+    {
+     "a": "sophocles",
+     "b": "pericles",
+     "names": "Sophocles and Pericles",
+     "result": "right"
+    },
+    {
+     "a": "shakira",
+     "b": "barack-obama",
+     "names": "Shakira and Barack Obama",
+     "result": "right"
+    },
+    {
+     "a": "william-silent",
+     "b": "philip-ii-spain",
+     "names": "William the Silent and Philip II of Spain",
+     "result": "right"
+    },
+    {
+     "a": "james-watt",
+     "b": "adam-smith",
+     "names": "James Watt and Adam Smith",
+     "result": "right"
+    },
+    {
+     "a": "abdelkader",
+     "b": "richard-burton",
+     "names": "Emir Abdelkader and Richard Francis Burton",
+     "result": "right"
+    },
+    {
+     "a": "auguste-rodin",
+     "b": "victor-hugo",
+     "names": "Auguste Rodin and Victor Hugo",
+     "result": "right"
+    },
+    {
+     "a": "ed-sheeran",
+     "b": "andrea-bocelli",
+     "names": "Ed Sheeran and Andrea Bocelli",
+     "result": "right"
+    },
+    {
+     "a": "alex-ferguson",
+     "b": "wayne-rooney",
+     "names": "Alex Ferguson and Wayne Rooney",
+     "result": "right"
+    },
+    {
+     "a": "livy",
+     "b": "claudius",
+     "names": "Livy and Claudius",
+     "result": "right"
+    },
+    {
+     "a": "ida-b-wells",
+     "b": "susan-b-anthony",
+     "names": "Ida B. Wells and Susan B. Anthony",
+     "result": "right"
+    },
+    {
+     "a": "carl-gauss",
+     "b": "alexander-humboldt",
+     "names": "Carl Friedrich Gauss and Alexander von Humboldt",
+     "result": "right"
+    },
+    {
+     "a": "bahadur-shah-i",
+     "b": "aurangzeb",
+     "names": "Bahadur Shah I and Aurangzeb",
+     "result": "right"
+    },
+    {
+     "a": "friedrich-hayek",
+     "b": "ronald-reagan",
+     "names": "Friedrich Hayek and Ronald Reagan",
+     "result": "right"
+    },
+    {
+     "a": "akira-kurosawa",
+     "b": "george-lucas",
+     "names": "Akira Kurosawa and George Lucas",
+     "result": "right"
+    },
+    {
+     "a": "billie-holiday",
+     "b": "quincy-jones",
+     "names": "Billie Holiday and Quincy Jones",
+     "result": "right"
+    }
+   ]
   }
  ]
 }

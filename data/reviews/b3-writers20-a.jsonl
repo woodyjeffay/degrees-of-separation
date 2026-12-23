@@ -1,0 +1,26 @@
+{"a": "stefan-zweig", "b": "sigmund-freud", "verdict": "keep"}
+{"a": "stefan-zweig", "b": "james-joyce", "verdict": "keep"}
+{"a": "stefan-zweig", "b": "h-g-wells", "verdict": "keep"}
+{"a": "stefan-zweig", "b": "rainer-maria-rilke", "verdict": "change", "kind": "overstated", "set": {"explain": "Both poets served at the war archives in Vienna, and in that lonely time Rilke was the only person there with whom Zweig could sometimes talk intimately."}, "why": "Zweig says only Rilke, not one of a few. He gives no year, but Austria-Forum says Rilke was moved to the war archive and released from service in 1916, so circa 1916 stands."}
+{"a": "stefan-zweig", "b": "maxim-gorky", "verdict": "keep"}
+{"a": "h-g-wells", "b": "lenin", "verdict": "keep"}
+{"a": "h-g-wells", "b": "maxim-gorky", "verdict": "keep"}
+{"a": "h-g-wells", "b": "stalin", "verdict": "keep"}
+{"a": "h-g-wells", "b": "franklin-roosevelt", "verdict": "change", "kind": "terms", "set": {"terms": ["swept away again in 1934", "afterwards I sat and talked to him and Mrs"], "locator": "Ch. 9, pp. 794–795, visit to the White House in 1934"}, "why": "The stored passage is about W. E. Henley: it was he who banged a paperweight on his table, and Roosevelt is only a passing comparison. Pp. 794-795 describe dinner and talk with Roosevelt at the White House, with the year."}
+{"a": "h-g-wells", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "h-g-wells", "b": "henry-james", "verdict": "keep"}
+{"a": "joseph-conrad", "b": "henry-james", "verdict": "keep"}
+{"a": "arthur-conan-doyle", "b": "oscar-wilde", "verdict": "keep"}
+{"a": "arthur-conan-doyle", "b": "rudyard-kipling", "verdict": "change", "kind": "source", "set": {"locator": "Ch. 23, “Some Notable People”", "explain": "Doyle spent two days at Kipling’s home in Vermont, where Kipling read him a new poem and Doyle gave him golf lessons in a field while the neighbours stared."}, "why": "Wrong locator: the passage is in ch. 23, not the American tour chapter. The old wording did not make clear who was taught golf."}
+{"a": "arthur-conan-doyle", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "rudyard-kipling", "b": "theodore-roosevelt", "verdict": "keep"}
+{"a": "rudyard-kipling", "b": "mark-twain", "verdict": "change", "kind": "source", "set": {"locator": "Ch. 169, “The Coming of Kipling”"}, "why": "Wrong locator: the visit is in ch. 169, not 168. The chapter gives summer 1889 and Elmira."}
+{"a": "maxim-gorky", "b": "mark-twain", "verdict": "change", "kind": "overstated", "set": {"locator": "Ch. 241, “Gorky, Howells, and Mark Twain”", "explain": "Twain went to a dinner for the visiting Gorky at a club on Fifth Avenue and introduced him to the other diners."}, "why": "Wrong locator (ch. 241, not 243). The passage does not call the dinner small, and Twain's support for the revolution was in a letter for another meeting. The next chapter opens on 19 April 1906, which fits the year."}
+{"a": "rainer-maria-rilke", "b": "leo-tolstoy", "verdict": "keep"}
+{"a": "rainer-maria-rilke", "b": "bernard-shaw", "verdict": "keep"}
+{"a": "andre-gide", "b": "oscar-wilde", "verdict": "change", "kind": "source", "set": {"source": "b3ra-gide-wilde", "locator": "Section on January 1895", "explain": "Gide ran into Wilde while travelling in Algeria, and one evening in Algiers Wilde told him he had put his genius into his life and only his talent into his works.", "terms": ["On one of those last evenings in Algiers", "I have put my genius into my life"]}, "why": "The cited pages of If It Die give no year, and that evening ends in a sexual encounter that the old explanation hinted at. Gide's earlier study dates the meeting to January 1895 and reports a conversation in Algiers."}
+{"a": "andre-gide", "b": "marcel-proust", "verdict": "keep"}
+{"a": "andre-gide", "b": "thomas-mann", "verdict": "keep"}
+{"a": "jean-cocteau", "b": "pablo-picasso", "verdict": "keep"}
+{"a": "t-s-eliot", "b": "gertrude-stein", "verdict": "keep"}
+{"a": "ezra-pound", "b": "robert-frost", "verdict": "keep"}
